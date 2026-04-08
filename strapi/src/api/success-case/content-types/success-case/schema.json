@@ -1,0 +1,36 @@
+{
+  "kind": "collectionType",
+  "collectionName": "success_cases",
+  "info": {
+    "singularName": "success-case",
+    "pluralName": "success-cases",
+    "displayName": "SuccessCase(成功案例）"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "companyType": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "achievements": {
+      "type": "json"
+    },
+    "strategy": {
+      "type": "text"
+    },
+    "feedback": {
+      "type": "string"
+    },
+    "feedbackAuthor": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_run_alongside_page_contracts",
+  "info": {
+    "displayName": "contract",
+    "icon": "doctor"
+  },
+  "options": {},
+  "attributes": {
+    "compare_title": {
+      "type": "string"
+    },
+    "compare_subtitle": {
+      "type": "string"
+    },
+    "compare_rows": {
+      "type": "json"
+    }
+  },
+  "config": {}
+}

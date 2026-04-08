@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_ai_go_page_contract_tables",
+  "info": {
+    "displayName": "contractTable",
+    "icon": "brush"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "leftColLabel": {
+      "type": "string"
+    },
+    "rightColLabel": {
+      "type": "string"
+    },
+    "tableList": {
+      "type": "component",
+      "component": "home-page.qa",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

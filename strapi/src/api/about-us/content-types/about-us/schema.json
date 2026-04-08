@@ -1,0 +1,50 @@
+{
+  "kind": "singleType",
+  "collectionName": "about_uses",
+  "info": {
+    "singularName": "about-us",
+    "pluralName": "about-uses",
+    "displayName": "关于我们aboutUs"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "banner": {
+      "type": "component",
+      "component": "about-us-page.banner",
+      "repeatable": false
+    },
+    "overView": {
+      "type": "component",
+      "component": "about-us-page.over-view",
+      "repeatable": false
+    },
+    "founderConfig": {
+      "type": "component",
+      "component": "about-us-page.founder-conifig",
+      "repeatable": false
+    },
+    "business": {
+      "type": "component",
+      "component": "about-us-page.business",
+      "repeatable": false
+    },
+    "advantages": {
+      "type": "component",
+      "component": "about-us-page.advantages",
+      "repeatable": false
+    },
+    "team": {
+      "type": "component",
+      "component": "about-us-page.team",
+      "repeatable": false
+    },
+    "ctaConfig": {
+      "type": "component",
+      "component": "about-us-page.cta-config",
+      "repeatable": false
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_ai_plus_page_role_descs",
+  "info": {
+    "displayName": "roleDesc"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "abilityList": {
+      "type": "json"
+    },
+    "valueQuantification": {
+      "type": "string"
+    },
+    "result": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>关于我们 - 顺佳出海 Go Global Plus | 跨国人才与AI出海咨询双赛道服务商</title>
+    <meta name="description"
+          content="顺佳出海成立于2010年，专注跨国人才Relocation与AI出海咨询双赛道，拥有16年服务经验，累计服务50+企业，依托全球30+国政商资源，助力中国企业高效出海。">
+    <meta name="keywords" content="顺佳出海,关于我们,公司介绍,出海咨询,跨国人才服务,企业出海,国际化团队,出口咨询">
+    <link rel="canonical" href="https://www.goglobalplus.com/about-us">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="关于我们 - 顺佳出海 Go Global Plus">
+    <meta property="og:description" content="16年出海服务经验，跨国人才+AI咨询双赛道，全球30+国资源网络">
+    <meta property="og:type" content="profile">
+    <meta property="og:url" content="https://www.goglobalplus.com/about-us">
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "AboutPage",
+            "mainEntity": {
+                "@type": "Organization",
+                "name": "顺佳出海 Go Global Plus",
+                "foundingDate": "2010",
+                "description": "聚焦跨国人才Relocation与AI出海咨询双赛道，兼具全球资源与本土经验的出海服务伙伴",
+                "url": "https://www.goglobalplus.com/about-us",
+                "logo": "https://www.goglobalplus.com/images/logo.png",
+                "founder": [
+                    {
+                        "@type": "Person",
+                        "name": "傅振宁",
+                        "jobTitle": "创始人/CEO",
+                        "description": "前华为国际市场拓荒者，华为澳大利亚代表处组建者"
+                    }
+                ],
+                "areaServed": [
+                    "东南亚",
+                    "澳洲",
+                    "北美",
+                    "欧洲",
+                    "中东"
+                ],
+                "hasOfferCatalog": {
+                    "@type": "OfferCatalog",
+                    "name": "核心业务",
+                    "itemListElement": [
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "跨国人才Relocation服务"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "AI驱动出海咨询服务"
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    </script>
+    <script src="../../globalConfig.js"></script>
+    <script src="../js/loadHeader.js"></script>
+
+    <link rel="stylesheet" href="../output.css">
+    <link rel="stylesheet" href="../style/header.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --color-primary: #dc2626;
+            --color-primary-dark: #b91c1c;
+            --color-secondary: #065f46;
+            --color-accent: #3b82f6;
+            --color-success: #10b981;
+        }
+
+        body {
+            font-family: Inter, "PingFang SC", "Microsoft YaHei", sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #3b82f6, #10b981);
+            border-radius: 3px;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.6s ease-out backwards;
+        }
+
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        .btn-click:active {
+            transform: scale(0.98);
+        }
+
+        .video-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: -1;
+        }
+
+        .video-container video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: saturate(0.7) brightness(0.9);
+        }
+
+        .video-fallback {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #1e3a8a 0%, #065f46 100%);
+            z-index: -2;
+        }
+
+        #anchor-nav {
+            position: sticky;
+            top: calc(var(--header-height, 80px) + 1rem); /* 默认80px + 16px间距 */
+            z-index: 40;
+            transition: all 0.3s ease;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+
+        /*#anchor-nav {*/
+        /*    transition: all 0.3s ease;*/
+        /*}*/
+
+        .anchor-link {
+            margin: 0 20px;
+            border: none;
+        }
+
+        .anchor-link.active {
+            color: #dc2626;
+            border-bottom-color: #dc2626;
+        }
+
+        .back-to-top {
+            position: fixed;
+            right: 24px;
+            bottom: 80px;
+            width: 48px;
+            height: 48px;
+            background-color: var(--color-primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 30;
+        }
+
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background-color: var(--color-primary-dark);
+            transform: translateY(-3px);
+        }
+
+        .navbar-scrolled {
+            background-color: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .dropdown-menu {
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+        }
+
+        .group:hover .dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .mobile-dropdown-content {
+            transition: all 0.3s ease;
+        }
+
+        /* CTA Section Styles - Added */
+        .cta-section {
+            background: linear-gradient(135deg, #ffebeb 0%, #fff5f5 100%);
+            border-radius: 12px;
+            padding: 32px;
+            text-align: center;
+            margin: 48px auto;
+            border: 1px solid #fecaca;
+            max-width: 1200px;
+        }
+
+        /* ===== 面包屑导航 ===== */
+        .breadcrumb-nav {
+            background-color: #f3f4f6;
+            padding: 12px 0;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .breadcrumb-list {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .breadcrumb-item {
+            font-size: 14px;
+        }
+
+        .breadcrumb-link {
+            color: #6b7280;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .breadcrumb-link:hover {
+            color: #dc2626;
+        }
+
+        .breadcrumb-separator {
+            color: #9ca3af;
+            margin: 0 10px;
+            font-size: 10px;
+        }
+
+        .breadcrumb-item.active {
+            color: #111827;
+            font-weight: 500;
+        }
+
+        /* 移动端隐藏面包屑 */
+        @media (max-width: 768px) {
+            .breadcrumb-nav {
+                display: none;
+            }
+        }
+
+        .btn {
+            padding: 10px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 16px;
+            min-width: 140px;
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: var(--color-primary, #dc2626);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--color-primary-dark, #b91c1c);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 6px -1px rgba(220, 38, 38, 0.2);
+        }
+
+        .btn-icon {
+            margin-left: 8px;
+            font-size: 14px;
+        }
+
+        .delay-2 {
+            animation-delay: 0.2s;
+        }
+
+        @media (max-width: 768px) {
+            .cta-section {
+                margin: 32px 16px;
+                padding: 24px;
+            }
+
+            .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+<div id="header-container"></div>
+
+<!-- 锚点导航栏（页面内导航） -->
+<nav class="sticky top-20 z-40 bg-white/95 backdrop-blur-md border-b border-gray-100 hidden md:block" id="anchor-nav">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-center space-x-8 py-4">
+            <a href="#about-us"
+               class="anchor-link text-gray-600 hover:text-red-600 font-medium transition-colors py-2 border-b-2 border-transparent hover:border-red-600"
+               data-section="about-us">公司概况</a>
+            <a href="#core-business"
+               class="anchor-link text-gray-600 hover:text-red-600 font-medium transition-colors py-2 border-b-2 border-transparent hover:border-red-600"
+               data-section="core-business">核心业务</a>
+            <a href="#core-advantages"
+               class="anchor-link text-gray-600 hover:text-red-600 font-medium transition-colors py-2 border-b-2 border-transparent hover:border-red-600"
+               data-section="core-advantages">核心优势</a>
+            <a href="#team"
+               class="anchor-link text-gray-600 hover:text-red-600 font-medium transition-colors py-2 border-b-2 border-transparent hover:border-red-600"
+               data-section="team">团队介绍</a>
+        </div>
+    </div>
+</nav>
+
+<main>
+    <!-- 全屏沉浸式Banner -->
+    <section id="about-us-banner" class="relative w-full min-h-screen flex items-center justify-center overflow-hidden">
+        <div class="video-container">
+            <video id="video" autoplay muted loop playsinline poster="/images/about/video-fallback.jpg">
+                <source src="/videos/about-hero.mp4" type="video/mp4">
+            </video>
+        </div>
+        <!-- 渐变后备层 -->
+        <div class="video-fallback" id="video-fallback"></div>
+
+        <!-- 遮罩层 -->
+        <div class="absolute inset-0 bg-black/40 z-0"></div>
+
+        <!-- Banner内容 -->
+        <div class="relative z-10 text-center px-4 max-w-5xl mx-auto">
+            <div class="inline-block px-4 py-2 bg-red-600/90 text-white rounded-full text-sm font-semibold mb-6 fade-in-up">
+                成立于2010年 · 16年专注出海服务
+            </div>
+
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6 drop-shadow-lg fade-in-up"
+                style="animation-delay: 0.1s;">
+                连接全球资源，赋能中国企业出海
+            </h1>
+
+            <p class="text-xl md:text-2xl text-gray-200 mb-4 drop-shadow-md fade-in-up" style="animation-delay: 0.2s;">
+                跨国人才Relocation × AI出海咨询 双赛道协同
+            </p>
+
+            <p class="text-lg text-gray-300 mb-10 max-w-3xl mx-auto drop-shadow-md fade-in-up"
+               style="animation-delay: 0.3s;">
+                我们不仅是咨询顾问，更是您的海外落地伙伴。依托为全球500强企业服务的16年经验，构建覆盖30+国家的政商资源网络，让出海少走弯路。
+            </p>
+
+            <!-- CTA按钮组 -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center fade-in-up" style="animation-delay: 0.4s;">
+                <a href="#core-business"
+                   class="btn-click bg-red-600 hover:bg-red-700 text-white font-semibold rounded-xl px-8 py-4 text-lg transition-all shadow-lg hover:shadow-xl w-full sm:w-auto text-center">
+                    了解核心业务
+                </a>
+                <a href="#team"
+                   class="btn-click border-2 border-red-600 bg-transparent hover:bg-red-50 text-red-600 font-semibold rounded-xl px-8 py-4 text-lg transition-all shadow-lg hover:shadow-xl w-full sm:w-auto text-center">
+                    认识核心团队
+                </a>
+            </div>
+        </div>
+
+        <!-- 滚动提示 -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce z-10">
+            <div class="text-white text-center">
+                <p class="text-sm mb-2 opacity-80">向下滚动探索</p>
+                <i class="fas fa-chevron-down text-white text-2xl opacity-70"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- 面包屑导航 -->
+    <nav class="breadcrumb-nav" aria-label="面包屑导航">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <ol class="breadcrumb-list" itemscope itemtype="https://schema.org/BreadcrumbList">
+                <li class="breadcrumb-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <a href="/" class="breadcrumb-link" itemprop="item">
+                        <span itemprop="name">首页</span>
+                    </a>
+                    <meta itemprop="position" content="1"/>
+                </li>
+                <li class="breadcrumb-separator">
+                    <i class="fas fa-chevron-right"></i>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page" itemprop="itemListElement" itemscope
+                    itemtype="https://schema.org/ListItem">
+                    <span itemprop="name">关于我们</span>
+                    <meta itemprop="position" content="2"/>
+                </li>
+            </ol>
+        </div>
+    </nav>
+
+    <!-- 公司概况板块 -->
+    <section class="py-20 px-4 md:px-8 lg:px-16 max-w-7xl mx-auto bg-white scroll-mt-20">
+        <div id="overview" class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <!-- 左侧视觉：主图 -->
+            <div class="relative fade-in-up min-h-[480px] flex items-center justify-center">
+                <!-- 主图 -->
+                <div class="relative w-full h-full rounded-2xl overflow-hidden shadow-2xl" style="min-height:420px;">
+                    <img
+                            src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=80"
+                            alt="顺佳出海团队商务合作"
+                            class="w-full h-full object-cover"
+                            style="min-height:420px;"
+                    >
+                    <!-- 渐变遮罩 -->
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                    <!-- 底部品牌标签 -->
+                    <div class="absolute bottom-6 left-6 right-6">
+                        <div class="text-white">
+                            <div class="text-2xl font-bold mb-1">
+                                <span class="text-red-400">顺佳出海</span>
+                                <span class="text-gray-300 mx-2">|</span>
+                                <span class="text-emerald-300">Go Global Plus</span>
+                            </div>
+                            <p class="text-gray-300 text-sm">Est. 2010 · 总部：青岛</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 悬浮徽章：16年经验 -->
+                <div class="absolute top-6 left-6 bg-white rounded-2xl shadow-lg px-4 py-3 flex items-center gap-3">
+                    <div class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center">
+                        <i class="fas fa-award text-red-600"></i>
+                    </div>
+                    <div>
+                        <div class="text-xl font-bold text-red-600">16年+</div>
+                        <div class="text-xs text-gray-500">专注出海服务</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 右侧内容 -->
+            <div class="fade-in-up" style="animation-delay: 0.2s;">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">公司概况</h2>
+
+                <p class="text-xl text-gray-700 font-medium mb-6 leading-relaxed">
+                    聚焦"跨国人才Relocation+ AI出海咨询"双赛道，是兼具全球资源与本土经验的出海服务伙伴
+                </p>
+
+                <div class="grid grid-cols-2 gap-6 mt-8">
+                    <div class="flex items-start gap-3">
+                        <i class="fas fa-calendar-alt text-red-600 text-2xl mt-1"></i>
+                        <div>
+                            <h4 class="font-bold text-gray-900">成立时间</h4>
+                            <p class="text-gray-600 text-sm">2010年成立</p>
+                            <p class="text-red-600 font-semibold text-sm">16年+运营服务经验</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-3">
+                        <i class="fas fa-map-marker-alt text-red-600 text-2xl mt-1"></i>
+                        <div>
+                            <h4 class="font-bold text-gray-900">总部地点</h4>
+                            <p class="text-gray-600 text-sm">总部青岛</p>
+                            <p class="text-red-600 font-semibold text-sm">辐射全球市场</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-3">
+                        <i class="fas fa-globe-asia text-red-600 text-2xl mt-1"></i>
+                        <div>
+                            <h4 class="font-bold text-gray-900">服务地域</h4>
+                            <p class="text-gray-600 text-sm">东南亚、澳洲、北美</p>
+                            <p class="text-gray-600 text-sm">欧洲和中东</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-3">
+                        <i class="fas fa-bullseye text-red-600 text-2xl mt-1"></i>
+                        <div>
+                            <h4 class="font-bold text-gray-900">核心使命</h4>
+                            <p class="text-gray-600 text-sm">助力中国企业高效出海</p>
+                            <p class="text-red-600 font-semibold text-sm">促进国际人才双向流通</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 成就数据 -->
+                <div class="mt-10 pt-10 border-t border-gray-100 grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-red-600 mb-1">50+家</div>
+                        <div class="text-gray-600 text-sm">服务企业</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-red-600 mb-1">世界500强</div>
+                        <div class="text-gray-600 text-sm">合作资源</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-red-600 mb-1">多行业</div>
+                        <div class="text-gray-600 text-sm">AI硬件、新能源、高端制造等</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-red-600 mb-1">16年+</div>
+                        <div class="text-gray-600 text-sm">经验沉淀</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 创始人寄语板块（About Us专属） -->
+    <section id="founder-message"
+             class="py-16 px-4 md:px-8 lg:px-16 bg-gradient-to-br from-slate-900 to-emerald-950 relative overflow-hidden scroll-mt-20">
+    </section>
+
+    <!-- 核心业务板块 -->
+    <section id="core-business"
+             class="py-20 px-4 md:px-8 lg:px-16 bg-gradient-to-br from-gray-50 to-blue-50/30 scroll-mt-20">
+    </section>
+
+    <!-- 核心优势板块 -->
+    <section id="advantages" class="py-20 px-4 md:px-8 lg:px-16 max-w-7xl mx-auto bg-white scroll-mt-20">
+        <!-- 板块标题 -->
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">我们的核心优势 ·
+                为什么选择我们</h2>
+            <p class="text-xl text-gray-600">差异化竞争力，转化客户价值</p>
+        </div>
+
+        <!-- 四栏卡片网格 -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+            <!-- 优势1：AI技术深度驱动 -->
+            <div class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden border-t-4 border-blue-500 fade-in-up">
+                <div class="bg-blue-500 text-white p-6 text-center rounded-t-2xl">
+                    <i class="fas fa-microchip text-4xl mb-3"></i>
+                    <h3 class="text-xl font-bold">AI技术深度驱动</h3>
+                </div>
+                <div class="p-6">
+                    <div class="bg-gray-50 rounded-lg p-4 mb-4 space-y-3">
+                        <div class="flex items-start gap-2 text-sm">
+                            <i class="fas fa-times-circle text-gray-400 mt-1"></i>
+                            <div class="text-gray-600">
+                                <p class="line-through">依赖个人经验</p>
+                                <p class="line-through">信息碎片化</p>
+                                <p class="line-through">风险靠感觉判断</p>
+                            </div>
+                        </div>
+                        <div class="border-t border-gray-200 pt-2 flex items-start gap-2 text-sm">
+                            <i class="fas fa-check-circle text-blue-500 mt-1"></i>
+                            <div class="text-gray-800 font-medium">
+                                <p>AI辅助分析真实市场数据</p>
+                                <p>提前识别风险和限制条件</p>
+                                <p>顾问给出可执行方案</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-blue-50 p-3 rounded-lg">
+                        <p class="text-sm font-semibold text-gray-800">决策更科学，大幅降低"拍脑袋出海"的试错成本</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 优势2：全球人脉资源独家 -->
+            <div class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden border-t-4 border-emerald-500 fade-in-up"
+                 style="animation-delay: 0.1s;">
+                <div class="bg-emerald-500 text-white p-6 text-center rounded-t-2xl">
+                    <i class="fas fa-globe text-4xl mb-3"></i>
+                    <h3 class="text-xl font-bold">全球人脉资源独家</h3>
+                </div>
+                <div class="p-6">
+                    <ul class="space-y-2 text-sm text-gray-700 mb-4">
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-emerald-500"></i>
+                            <span>全球30+国家海外人脉</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-emerald-500"></i>
+                            <span>世界500强合作资源</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-emerald-500"></i>
+                            <span>海外合规机构直连</span>
+                        </li>
+                    </ul>
+                    <div class="bg-emerald-50 p-3 rounded-lg">
+                        <p class="text-emerald-900 font-semibold text-sm">
+                            降低海外试错成本，快速对接本地资源，合规风险降至最低</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 优势3：专业团队+全程陪跑 -->
+            <div class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden border-t-4 border-purple-500 fade-in-up"
+                 style="animation-delay: 0.2s;">
+                <div class="bg-purple-500 text-white p-6 text-center rounded-t-2xl">
+                    <i class="fas fa-running text-4xl mb-3"></i>
+                    <h3 class="text-xl font-bold">专业团队+全程陪跑</h3>
+                </div>
+                <div class="p-6">
+                    <p class="text-gray-700 text-sm mb-4">从战略制定到执行落地，长期陪跑服务，确保策略转化为实际业绩</p>
+                    <div class="bg-purple-50 p-3 rounded-lg">
+                        <p class="text-purple-900 font-semibold text-sm">
+                            方案可落地、效果可追溯、问题可及时解决，不做"一次性咨询"</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 优势4：中外融合国际化专业团队 -->
+            <div class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden border-t-4 border-orange-500 fade-in-up"
+                 style="animation-delay: 0.3s;">
+                <div class="bg-orange-500 text-white p-6 text-center rounded-t-2xl">
+                    <i class="fas fa-user-friends text-4xl mb-3"></i>
+                    <h3 class="text-xl font-bold">中外融合国际化专业团队</h3>
+                </div>
+                <div class="p-6">
+                    <p class="text-gray-700 text-sm mb-4">
+                        汇聚出自华为、青建集团等企业的国际化人才，拥有海外常驻与全球市场拓展一线经验</p>
+                    <div class="bg-orange-50 p-3 rounded-lg">
+                        <p class="text-orange-900 font-semibold text-sm">出海策略更精准，执行效率更高，成功概率更大</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 团队介绍板块 -->
+    <section id="team" class="py-20 px-4 md:px-8 lg:px-16 bg-gradient-to-br from-gray-50 to-blue-50/30 scroll-mt-20">
+    </section>
+
+    <!-- CTA行动号召区 -->
+    <section id="ctaSection" class="cta-section fade-in-up delay-2">
+        <h2 class="text-2xl font-bold mb-4">准备好开启您的出海之旅了吗？</h2>
+        <p class="mb-6 max-w-2xl mx-auto">
+            无论您是计划首次出海，还是希望突破现有瓶颈，顺佳出海都能为您提供量身定制的解决方案。</p>
+        <a href="/contact/" class="btn btn-primary">立即预约免费咨询<i class="fa fa-arrow-right btn-icon"></i></a>
+    </section>
+
+</main>
+
+<div id="footer-container"></div>
+
+<!-- 返回顶部按钮 -->
+<button id="back-to-top" class="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- JavaScript 交互逻辑 -->
+<script>
+    function setHeaderHeight() {
+        const navbar = document.getElementById('navbar');
+        if (navbar) {
+            document.documentElement.style.setProperty('--header-height', `${navbar.offsetHeight}px`);
+        }
+    }
+
+    // 页面加载和窗口变化时更新
+    document.addEventListener('DOMContentLoaded', setHeaderHeight);
+    window.addEventListener('resize', debounce(setHeaderHeight, 100));
+    // 锚点导航激活状态
+    const sections = document.querySelectorAll('section[id]');
+    const anchorLinks = document.querySelectorAll('.anchor-link');
+
+    const observerOptions = {
+        root: null,
+        rootMargin: '-20% 0px -80% 0px',
+        threshold: 0
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const id = entry.target.getAttribute('id');
+                anchorLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('data-section') === id) {
+                        link.classList.add('active');
+                    }
+                });
+            }
+        });
+    }, observerOptions);
+
+    sections.forEach(section => observer.observe(section));
+
+    // 平滑滚动偏移
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href');
+            if (targetId === '#') return;
+
+            const target = document.querySelector(targetId);
+            if (target) {
+                const offsetTop = target.offsetTop - 100;
+                window.scrollTo({
+                    top: offsetTop,
+                    behavior: 'smooth'
+                });
+
+                // 关闭移动端菜单
+                if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                    const icon = mobileMenuBtn.querySelector('i');
+                    if (icon) {
+                        icon.classList.remove('fa-times');
+                        icon.classList.add('fa-bars');
+                    }
+                }
+            }
+        });
+    });
+
+    // 入场动画观察器
+    const fadeElements = document.querySelectorAll('.fade-in-up');
+    const fadeObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.opacity = '1';
+                entry.target.style.transform = 'translateY(0)';
+                fadeObserver.unobserve(entry.target);
+            }
+        });
+    }, {threshold: 0.1});
+
+    fadeElements.forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+        fadeObserver.observe(el);
+    });
+
+    // 视频加载失败处理
+    const heroVideo = document.getElementById('video');
+    const heroFallback = document.getElementById('video-fallback');
+
+    if (heroVideo) {
+        heroVideo.addEventListener('error', function () {
+            this.parentElement.style.display = 'none';
+            if (heroFallback) {
+                heroFallback.style.backgroundImage = 'url(/images/about/video-fallback.jpg)';
+                heroFallback.style.backgroundSize = 'cover';
+                heroFallback.style.backgroundPosition = 'center';
+            }
+        });
+    }
+
+    function fetchProtectedApi() {
+        const token = getGlobalToken();
+        // 使用获取到的令牌来请求受保护的API
+        fetch(`${GLOBAL_CONFIG.apiUrl}/api/about-us?populate[banner][populate]=*&populate[overView][populate]=*&populate[founderConfig][populate]=*&populate[business][populate]=*&populate[advantages][populate]=*&populate[team][populate]=*&populate[ctaConfig][populate]=*`, {
+            headers: {
+                'Authorization': `bearer ${token}`
+            }
+        })
+            .then(response => response.json())
+            .then(data => {
+                const resData = data.data;
+                renderBanner(resData['banner']);
+                renderOverview(resData['overView']);
+                renderFounderConfig(resData['founderConfig']);
+                renderCoreBusiness(resData['business']);
+                renderAdvantage(resData['advantages']);
+                renderTeam(resData['team']);
+                renderBtnConfig(resData['ctaConfig']);
+            })
+            .catch(error => {
+                console.error('请求失败:', error);
+            });
+    }
+
+    fetchProtectedApi();
+
+    function renderBanner(data) {
+        const container = document.getElementById('about-us-banner');
+        if (!container) return;
+        container.innerHTML = `<div class="video-container">
+            <video id="video" autoplay muted loop playsinline poster="${GLOBAL_CONFIG.apiUrl}${data.fallback_image.url}">
+                <source src="${GLOBAL_CONFIG.apiUrl}${data.video_url.url}" type="video/mp4">
+            </video>
+        </div>
+        <!-- 渐变后备层 -->
+        <div class="video-fallback" id="video-fallback"></div>
+
+        <!-- 遮罩层 -->
+        <div class="absolute inset-0 bg-black/40 z-0"></div>
+
+        <!-- Banner内容 -->
+        <div class="relative z-10 text-center px-4 max-w-5xl mx-auto">
+            <div class="inline-block px-4 py-2 bg-red-600/90 text-white rounded-full text-sm font-semibold mb-6 fade-in-up">
+                ${data.badge_text}
+            </div>
+
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6 drop-shadow-lg fade-in-up"
+                style="animation-delay: 0.1s;">
+                ${data.title}
+            </h1>
+
+            <p class="text-xl md:text-2xl text-gray-200 mb-4 drop-shadow-md fade-in-up" style="animation-delay: 0.2s;">
+                ${data.subtitle_1}
+            </p>
+
+            <p class="text-lg text-gray-300 mb-10 max-w-3xl mx-auto drop-shadow-md fade-in-up"
+               style="animation-delay: 0.3s;">
+                ${data.subtitle_2}
+            </p>
+
+            <!-- CTA按钮组 -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center fade-in-up" style="animation-delay: 0.4s;">
+                <a href="#core-business"
+                   class="btn-click bg-red-600 hover:bg-red-700 text-white font-semibold rounded-xl px-8 py-4 text-lg transition-all shadow-lg hover:shadow-xl w-full sm:w-auto text-center">
+                    ${data.btn1_text}
+                </a>
+                <a href="#team"
+                   class="btn-click border-2 border-red-600 bg-transparent hover:bg-red-50 text-red-600 font-semibold rounded-xl px-8 py-4 text-lg transition-all shadow-lg hover:shadow-xl w-full sm:w-auto text-center">
+                    ${data.btn2_text}
+                </a>
+            </div>
+        </div>
+
+        <!-- 滚动提示 -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce z-10">
+            <div class="text-white text-center">
+                <p class="text-sm mb-2 opacity-80">向下滚动探索</p>
+                <i class="fas fa-chevron-down text-white text-2xl opacity-70"></i>
+            </div>
+        </div>`;
+    }
+
+    function renderOverview(data) {
+        const container = document.getElementById('overview');
+        if (!container) return;
+        let innerHtml = `<div class="relative fade-in-up min-h-[480px] flex items-center justify-center">
+                <!-- 主图 -->
+                <div class="relative w-full h-full rounded-2xl overflow-hidden shadow-2xl" style="min-height:420px;">
+                    <img
+                            src="${GLOBAL_CONFIG.apiUrl}${data.main_image.url}"
+                            alt="顺佳出海团队商务合作"
+                            class="w-full h-full object-cover"
+                            style="min-height:420px;"
+                    >
+                    <!-- 渐变遮罩 -->
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                    <!-- 底部品牌标签 -->
+                    <div class="absolute bottom-6 left-6 right-6">
+                        <div class="text-white">
+                            <div class="text-2xl font-bold mb-1">
+                                <span class="text-red-400">${data.brand_cn}</span>
+                                <span class="text-gray-300 mx-2">|</span>
+                                <span class="text-emerald-300">${data.brand_en}</span>
+                            </div>
+                            <p class="text-gray-300 text-sm">${data.caption}</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 悬浮徽章：16年经验 -->
+                <div class="absolute top-6 left-6 bg-white rounded-2xl shadow-lg px-4 py-3 flex items-center gap-3">
+                    <div class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center">
+                        <i class="fas fa-award text-red-600"></i>
+                    </div>
+                    <div>
+                        <div class="text-xl font-bold text-red-600">${data.badge_number}</div>
+                        <div class="text-xs text-gray-500">${data.badge_label}</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 右侧内容 -->
+            <div class="fade-in-up" style="animation-delay: 0.2s;">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">${data.overview_title}</h2>
+
+                <p class="text-xl text-gray-700 font-medium mb-6 leading-relaxed">
+                    ${data.overview_subtitle}
+                </p>
+
+                <div class="grid grid-cols-2 gap-6 mt-8">`
+
+        data.overview_info_items.forEach((item) => {
+            innerHtml += `<div class="flex items-start gap-3">
+                        <i class="fas ${item.icon} text-red-600 text-2xl mt-1"></i>
+                        <div>
+                            <h4 class="font-bold text-gray-900">${item.title}</h4>
+                            <p class="text-gray-600 text-sm">${item.line1}</p>
+                            <p class="text-red-600 font-semibold text-sm">${item.line2}</p>
+                        </div>
+                    </div>`
+        })
+
+        innerHtml += `</div><div class="mt-10 pt-10 border-t border-gray-100 grid grid-cols-2 md:grid-cols-4 gap-6">
+                    ${data.overview_stats.map(item => `<div class="text-center">
+                        <div class="text-3xl font-bold text-red-600 mb-1">${item.number}</div>
+                        <div class="text-gray-600 text-sm">${item.label}</div>
+                    </div>`).join('')}
+                </div>
+            </div>`
+        container.innerHTML = innerHtml;
+
+
+        /* container.innerHTML = `<div class="relative fade-in-up min-h-[480px] flex items-center justify-center">
+                 <!-- 主图 -->
+                 <div class="relative w-full h-full rounded-2xl overflow-hidden shadow-2xl" style="min-height:420px;">
+                     <img
+                             src="${GLOBAL_CONFIG.apiUrl}${data.main_image.url}"
+                             alt="顺佳出海团队商务合作"
+                             class="w-full h-full object-cover"
+                             style="min-height:420px;"
+                     >
+                     <!-- 渐变遮罩 -->
+                     <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                     <!-- 底部品牌标签 -->
+                     <div class="absolute bottom-6 left-6 right-6">
+                         <div class="text-white">
+                             <div class="text-2xl font-bold mb-1">
+                                 <span class="text-red-400">${data.brand_cn}</span>
+                                 <span class="text-gray-300 mx-2">|</span>
+                                 <span class="text-emerald-300">${data.brand_en}</span>
+                             </div>
+                             <p class="text-gray-300 text-sm">${data.caption}</p>
+                         </div>
+                     </div>
+                 </div>
+                 <!-- 悬浮徽章：16年经验 -->
+                 <div class="absolute top-6 left-6 bg-white rounded-2xl shadow-lg px-4 py-3 flex items-center gap-3">
+                     <div class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center">
+                         <i class="fas fa-award text-red-600"></i>
+                     </div>
+                     <div>
+                         <div class="text-xl font-bold text-red-600">${data.badge_number}</div>
+                         <div class="text-xs text-gray-500">${data.badge_label}</div>
+                     </div>
+                 </div>
+             </div>
+
+             <!-- 右侧内容 -->
+             <div class="fade-in-up" style="animation-delay: 0.2s;">
+                 <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">${data.overview_title}</h2>
+
+                 <p class="text-xl text-gray-700 font-medium mb-6 leading-relaxed">
+                     ${data.overview_subtitle}
+                 </p>
+
+                 <div class="grid grid-cols-2 gap-6 mt-8">
+                     <div class="flex items-start gap-3">
+                         <i class="fas fa-calendar-alt text-red-600 text-2xl mt-1"></i>
+                         <div>
+                             <h4 class="font-bold text-gray-900">成立时间</h4>
+                             <p class="text-gray-600 text-sm">2010年成立</p>
+                             <p class="text-red-600 font-semibold text-sm">16年+运营服务经验</p>
+                         </div>
+                     </div>
+
+                     <div class="flex items-start gap-3">
+                         <i class="fas fa-map-marker-alt text-red-600 text-2xl mt-1"></i>
+                         <div>
+                             <h4 class="font-bold text-gray-900">总部地点</h4>
+                             <p class="text-gray-600 text-sm">总部青岛</p>
+                             <p class="text-red-600 font-semibold text-sm">辐射全球市场</p>
+                         </div>
+                     </div>
+
+                     <div class="flex items-start gap-3">
+                         <i class="fas fa-globe-asia text-red-600 text-2xl mt-1"></i>
+                         <div>
+                             <h4 class="font-bold text-gray-900">服务地域</h4>
+                             <p class="text-gray-600 text-sm">东南亚、澳洲、北美</p>
+                             <p class="text-gray-600 text-sm">欧洲和中东</p>
+                         </div>
+                     </div>
+
+                     <div class="flex items-start gap-3">
+                         <i class="fas fa-bullseye text-red-600 text-2xl mt-1"></i>
+                         <div>
+                             <h4 class="font-bold text-gray-900">核心使命</h4>
+                             <p class="text-gray-600 text-sm">助力中国企业高效出海</p>
+                             <p class="text-red-600 font-semibold text-sm">促进国际人才双向流通</p>
+                         </div>
+                     </div>
+                 </div>
+
+                 <!-- 成就数据 -->
+                 <div class="mt-10 pt-10 border-t border-gray-100 grid grid-cols-2 md:grid-cols-4 gap-6">
+                     <div class="text-center">
+                         <div class="text-3xl font-bold text-red-600 mb-1">50+家</div>
+                         <div class="text-gray-600 text-sm">服务企业</div>
+                     </div>
+                     <div class="text-center">
+                         <div class="text-3xl font-bold text-red-600 mb-1">世界500强</div>
+                         <div class="text-gray-600 text-sm">合作资源</div>
+                     </div>
+                     <div class="text-center">
+                         <div class="text-3xl font-bold text-red-600 mb-1">多行业</div>
+                         <div class="text-gray-600 text-sm">AI硬件、新能源、高端制造等</div>
+                     </div>
+                     <div class="text-center">
+                         <div class="text-3xl font-bold text-red-600 mb-1">16年+</div>
+                         <div class="text-gray-600 text-sm">经验沉淀</div>
+                     </div>
+                 </div>
+             </div>`;*/
+    }
+
+    function renderFounderConfig(data) {
+        const container = document.getElementById('founder-message');
+        if (!container) return;
+        container.innerHTML = `
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <div class="absolute top-0 left-0 w-96 h-96 bg-red-500 rounded-full -translate-x-1/2 -translate-y-1/2 blur-3xl"></div>
+            <div class="absolute bottom-0 right-0 w-96 h-96 bg-emerald-500 rounded-full translate-x-1/2 translate-y-1/2 blur-3xl"></div>
+        </div>
+
+        <!-- 寄语内容 -->
+        <div class="max-w-3xl mx-auto text-center md:text-left">
+            <div class="text-red-400 text-4xl md:text-5xl font-serif leading-none mb-4 opacity-60">"</div>
+            <blockquote class="text-white text-base md:text-xl leading-relaxed font-light mb-6">
+                ${data.founder_quote}
+                <!--<br><br>
+                我们不只是顾问，我们是陪你一起上阵的战友。-->
+            </blockquote>
+            <div class="flex items-center gap-4 justify-center md:justify-start">
+                <div class="h-px w-12 md:flex-1 bg-gradient-to-r from-red-500/50 to-transparent hidden md:block"></div>
+                <div class="text-gray-400 text-sm italic">${data.founder_signature}</div>
+                <div class="h-px w-12 md:hidden bg-gradient-to-r from-transparent via-red-500/50 to-transparent"></div>
+            </div>
+            <!-- 核心经历标签 -->
+            <div class="flex flex-wrap gap-2 mt-6 justify-center md:justify-start">
+                ${data.founder_tags.map(item => `<span class="px-3 py-1 bg-white/10 text-gray-300 rounded-full text-xs border border-white/20">${item}</span>`).join('')}
+            </div>
+        </div>`
+    }
+
+    function renderCoreBusiness(data) {
+        const container = document.getElementById('core-business');
+        if (!container) return;
+        container.innerHTML = `<div class="max-w-7xl mx-auto">
+            <!-- 板块标题 -->
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">${data.section_title}</h2>
+                <p class="text-xl text-gray-600 mb-4">${data.section_subtitle}</p>
+                <p class="text-base text-gray-500 max-w-3xl mx-auto">
+                    ${data.section_desc}
+                </p>
+            </div>
+
+            <!-- 双卡片布局 -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+
+                <!-- 板块1：跨国人才Relocation服务 -->
+                <div class="card-hover bg-white rounded-2xl shadow-lg p-8 border-t-4 border-blue-500 fade-in-up">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-building text-blue-600 text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-900">${data.card1_title}</h3>
+                            <p class="text-blue-600 font-semibold mt-1">${data.card1_subtitle}</p>
+                        </div>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div>
+                            <h4 class="text-lg font-bold text-gray-800 mb-3 flex items-center gap-2">
+                                <i class="fas fa-users text-blue-500"></i>
+                                服务对象
+                            </h4>
+                            <p class="text-gray-600">${data.target}</p>
+                        </div>
+
+                        <div>
+                            <h4 class="text-lg font-bold text-gray-800 mb-3 flex items-center gap-2">
+                                <i class="fas fa-briefcase text-blue-500"></i>
+                                核心服务
+                            </h4>
+                            <div class="grid grid-cols-2 gap-3">
+                                ${data.card1_services.map(item => `<div class="flex items-center gap-2 text-gray-600 text-sm">
+                                    <i class="fas fa-check-circle text-blue-500"></i>
+                                    <span>${item}</span>
+                                </div>`).join('')}
+                            </div>
+                        </div>
+
+                        <div class="bg-blue-50 rounded-lg p-4 border-l-4 border-blue-500">
+                            <h4 class="text-lg font-bold text-blue-900 mb-2">${data.card1_value_title}</h4>
+                            <p class="text-blue-800 text-sm">
+                                ${data.card1_value_content}</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 板块2：AI驱动出海咨询服务 -->
+                <div class="card-hover bg-white rounded-2xl shadow-lg p-8 border-t-4 border-emerald-500 fade-in-up"
+                     style="animation-delay: 0.1s;">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-globe text-emerald-600 text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-900">${data.card2_title}</h3>
+                            <p class="text-emerald-600 font-semibold mt-1">${data.card2_subtitle}</p>
+                        </div>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div>
+                            <h4 class="text-lg font-bold text-gray-800 mb-3 flex items-center gap-2">
+                                <i class="fas fa-users text-emerald-500"></i>
+                                服务对象
+                            </h4>
+                            <ul class="space-y-2">
+                                ${data.card2_targets.map(item => `<li class="flex items-center gap-2 text-gray-600 text-sm">
+                                    <i class="fas fa-arrow-right text-emerald-500"></i>
+                                    <span>${item}</span>
+                                </li>`).join('')}
+                            </ul>
+                        </div>
+
+                        <div>
+                            <h4 class="text-lg font-bold text-gray-800 mb-3 flex items-center gap-2">
+                                <i class="fas fa-briefcase text-emerald-500"></i>
+                                核心服务
+                            </h4>
+                            <div class="grid grid-cols-2 gap-3">
+                                ${data.card2_services.map(item => `<div class="flex items-center gap-2 text-gray-600 text-sm">
+                                    <i class="fas fa-check-circle text-emerald-500"></i>
+                                    <span>${item}</span>
+                                </div>`).join('')}
+                            </div>
+                        </div>
+
+                        <div class="bg-emerald-50 rounded-lg p-4 border-l-4 border-emerald-500">
+                            <h4 class="text-lg font-bold text-emerald-900 mb-2">${data.card2_diff_title}</h4>
+                            <p class="text-emerald-800 text-sm">
+                                ${data.card2_diff_content}
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 业务协同说明 -->
+            <div class="bg-white rounded-2xl shadow-lg p-8 fade-in-up" style="animation-delay: 0.2s;">
+                <div class="flex flex-col md:flex-row items-center gap-6">
+                    <div class="w-20 h-20 bg-gradient-to-r from-blue-600 to-emerald-600 rounded-full flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-link text-white text-3xl"></i>
+                    </div>
+                    <div class="text-center md:text-left">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">${data.synergy_title}</h3>
+                        <p class="text-gray-700 leading-relaxed">
+                            ${data.synergy_content}
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>`
+    }
+
+    function renderAdvantage(data) {
+        const container = document.getElementById('advantages');
+        if (!container) return;
+
+        let innerHtml = `
+    <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">${data.title}</h2>
+        <p class="text-xl text-gray-600">${data.subtitle}</p>
+    </div>
+
+    <!-- 四栏卡片网格 -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">`;
+
+        data.cards.forEach((advantage, index) => {
+            const borderColor = ['blue-500', 'emerald-500', 'purple-500', 'orange-500'][index];
+            const iconClass = ['fa-microchip', 'fa-globe', 'fa-running', 'fa-user-friends'][index];
+
+            innerHtml += `
+        <div class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden border-t-4 border-${borderColor} fade-in-up" style="animation-delay: ${index * 0.1}s;">
+            <div class="bg-${borderColor} text-white p-6 text-center rounded-t-2xl">
+                <i class="fas ${iconClass} text-4xl mb-3"></i>
+                <h3 class="text-xl font-bold">${advantage.title}</h3>
+            </div>
+            <div class="p-6">
+                ${advantage.body ? `<p class="text-gray-700 text-sm mb-4">${advantage.body}</p>` : ''}
+                <div class="bg-gray-50 rounded-lg p-4 mb-4 space-y-3">
+                    ${advantage.cons && advantage.cons.length > 0 ? `
+                    <div class="flex items-start gap-2 text-sm">
+                        <i class="fas fa-times-circle text-gray-400 mt-1"></i>
+                        <div class="text-gray-600">
+                            ${advantage.cons.map(con => `<p class="line-through">${con}</p>`).join('')}
+                        </div>
+                    </div>` : ''}
+                    ${advantage.pros && advantage.pros.length > 0 ? `
+                    <div class="border-t border-gray-200 pt-2 flex items-start gap-2 text-sm">
+                        <i class="fas fa-check-circle text-${borderColor} mt-1"></i>
+                        <div class="text-gray-800 font-medium">
+                            ${advantage.pros.map(pro => `<p>${pro}</p>`).join('')}
+                        </div>
+                    </div>` : ''}
+                </div>
+                <div class="bg-${borderColor}-50 p-3 rounded-lg">
+                    <p class="text-sm font-semibold text-${borderColor}-900">${advantage.summary}</p>
+                </div>
+            </div>
+        </div>`;
+        });
+
+        innerHtml += `</div>`;
+        container.innerHTML = innerHtml;
+    }
+
+    function renderTeam(data) {
+        const container = document.getElementById('team');
+        if (!container) return;
+
+        // 渲染团队架构标签
+        let teamTagsHtml = `<div class="flex flex-wrap justify-center gap-3 mb-12 fade-in-up">`;
+        data.role_tags.forEach(tag => {
+            teamTagsHtml += `
+            <span class="bg-white px-4 py-2 rounded-full shadow-sm text-gray-700 font-medium flex items-center gap-2">
+                <i class="fas ${tag.icon} ${tag.icon_color}"></i> ${tag.label}
+            </span>`;
+        });
+        teamTagsHtml += `</div>`;
+
+        // 渲染团队成员网格
+        let teamMembersHtml = `<div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">`;
+        data.team_members.sort((a, b) => a.sort_order - b.sort_order).forEach((member, index) => {
+            const borderColor = ['blue', 'emerald', 'purple', 'orange'][index];
+            teamMembersHtml += `
+        <article class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden fade-in-up" style="animation-delay: ${index * 0.1}s;">
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/3 bg-gradient-to-br from-${borderColor}-100 to-${borderColor}-50 p-6 flex items-center justify-center">
+                    <img src="${member.photo_url}" alt="${member.photo_alt}"
+                         class="w-32 h-32 rounded-full border-4 border-${borderColor}-500 object-cover shadow-lg"
+                         onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22128%22 height=%22128%22%3E%3Ccircle cx=%2264%22 cy=%2264%22 r=%2264%22 fill=%22%23dbeafe%22/%3E%3Ctext x=%2264%22 y=%2264%22 font-family=%22Arial%22 font-size=%2248%22 fill=%22%231e40af%22 text-anchor=%22middle%22 dy=%22.3em%22%3E王%3C/text%3E%3C/svg%3E'">
+                </div>
+                <div class="md:w-2/3 p-6">
+                    <div class="flex justify-between items-start mb-4">
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-900">${member.name}</h3>
+                            <p class="text-red-600 font-semibold">${member.title}</p>
+                        </div>
+                        <span class="px-3 py-1 bg-${borderColor}-100 text-${borderColor}-800 rounded-full text-sm">${member.role_tag}</span>
+                    </div>
+                    <div class="space-y-2 text-sm text-gray-700">
+                        ${member.bio_points.map(point => `<p>• ${point}</p>`).join('')}
+                    </div>
+                </div>
+            </div>
+        </article>`;
+        });
+        teamMembersHtml += `</div>`;
+
+        // 组合HTML并设置到容器中
+        const innerHtml = `
+    <div class="max-w-7xl mx-auto">
+        <!-- 板块标题 -->
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">核心团队</h2>
+            <p class="text-xl text-gray-600 mb-4">经验丰富的实战派专家为您出海护航</p>
+            <p class="text-base text-gray-500 max-w-3xl mx-auto">
+                包括出海策略顾问、海外合规/法律/税务专家、AI产品与数据团队以及全球合作伙伴
+            </p>
+        </div>
+
+        <!-- 团队架构标签 -->
+        ${teamTagsHtml}
+
+        <!-- 团队成员网格 -->
+        ${teamMembersHtml}
+    </div>`;
+
+        container.innerHTML = innerHtml;
+    }
+
+    function renderBtnConfig(data) {
+        const container = document.getElementById('ctaSection');
+        if (!container) return;
+        container.innerHTML = `<h2 class="text-2xl font-bold mb-4">${data.title}</h2>
+        <p class="mb-6 max-w-2xl mx-auto">
+            ${data.subTitle}</p>
+        <a href="/contact/" class="btn btn-primary">${data.btnText}<i class="fa fa-arrow-right btn-icon"></i></a>`;
+    }
+</script>
+</body>
+</html>

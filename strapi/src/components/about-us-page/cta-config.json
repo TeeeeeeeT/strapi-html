@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_about_us_page_cta_configs",
+  "info": {
+    "displayName": "ctaConfig"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "btnText": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

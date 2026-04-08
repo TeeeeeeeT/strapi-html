@@ -1,0 +1,9 @@
+/* 调整侧边栏宽度 */
+.main-nav-wrapper {
+    width: 280px !important;  /* 默认是 240px，可以改为你想要的宽度 */
+}
+
+/* 如果侧边栏内部的菜单项需要相应调整宽度，可以加上 */
+.main-nav-wrapper nav {
+    width: 100%;
+}

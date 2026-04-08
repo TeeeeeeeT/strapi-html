@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_run_alongside_page_action_zones",
+  "info": {
+    "displayName": "actionZone"
+  },
+  "options": {},
+  "attributes": {
+    "cta_title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "submit_text": {
+      "type": "string"
+    },
+    "privacy_text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

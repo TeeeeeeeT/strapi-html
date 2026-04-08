@@ -1,0 +1,1268 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>出海洞察 - 顺佳出海 Go Global Plus | 全球市场趋势分析与实战经验</title>
+    <meta name="description"
+          content="顺佳出海（Go Global Plus）出海洞察中心，提供全球市场趋势分析、区域深度报告、行业实战经验分享，依托15年服务经验，覆盖30+国家市场洞察。">
+    <meta name="keywords" content="顺佳出海,Go Global Plus,出海洞察,市场分析,出海趋势,行业报告,出海经验,国际化战略">
+    <link rel="canonical" href="https://www.goglobalplus.com/insights">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="出海洞察 - 顺佳出海 Go Global Plus">
+    <meta property="og:description" content="深度出海洞察，助力企业科学决策，少走弯路">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.goglobalplus.com/insights">
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "headline": "顺佳出海出海洞察",
+            "description": "全球市场趋势、行业深度分析与出海实战经验",
+            "url": "https://www.goglobalplus.com/insights",
+            "publisher": {
+                "@type": "Organization",
+                "name": "顺佳出海 Go Global Plus",
+                "logo": "https://www.goglobalplus.com/images/logo.png"
+            },
+            "breadcrumb": {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "首页",
+                        "item": "https://www.goglobalplus.com"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "新闻及出海洞察",
+                        "item": "https://www.goglobalplus.com/news"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": "出海洞察",
+                        "item": "https://www.goglobalplus.com/insights"
+                    }
+                ]
+            }
+        }
+    </script>
+    <script src="../../globalConfig.js"></script>
+    <script src="../js/loadHeader.js"></script>
+
+    <link rel="stylesheet" href="../output.css">
+    <link rel="stylesheet" href="../style/header.css">
+    <link href="https://cdn.staticfile.org/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Custom Styles -->
+    <style>
+        /* CSS变量 - 统一颜色管理 */
+        :root {
+            --color-primary: #dc2626;
+            --color-primary-dark: #b91c1c;
+            --color-secondary: #065f46;
+            --color-accent: #3b82f6;
+            --color-success: #10b981;
+            --bg-gray: #f9fafb;
+            --text-primary: #111827;
+            --text-secondary: #4b5563;
+            --text-muted: #6b7280;
+            --border-light: #e5e7eb;
+        }
+
+        /* 全局字体 */
+        body {
+            font-family: Inter, "PingFang SC", "Microsoft YaHei", sans-serif;
+        }
+
+        /* 平滑滚动 */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* 自定义滚动条 */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #3b82f6, #10b981);
+            border-radius: 3px;
+        }
+
+        /* 动画定义 */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.6s ease-out backwards;
+        }
+
+        .group:hover .dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        /* 卡片悬停效果 */
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        /* 按钮点击反馈 */
+        .btn-click:active {
+            transform: scale(0.98);
+        }
+
+        /* 返回顶部按钮 */
+        .back-to-top {
+            position: fixed;
+            right: 24px;
+            bottom: 80px;
+            width: 48px;
+            height: 48px;
+            background-color: #dc2626;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 30;
+        }
+
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background-color: #b91c1c;
+            transform: translateY(-4px);
+        }
+
+        /* 移动端诊断按钮 */
+        @media (max-width: 1024px) {
+            .mobile-float-btn {
+                display: flex;
+            }
+        }
+
+        @media (min-width: 1025px) {
+            .mobile-float-btn {
+                display: none;
+            }
+        }
+
+        /* 洞察卡片特殊样式 */
+        .insight-card {
+            border-left: 4px solid transparent;
+            transition: all 0.3s ease;
+            overflow: hidden;
+        }
+
+        .insight-card:hover {
+            border-left-color: #065f46;
+        }
+
+        /* 图片容器样式 */
+        .insight-image {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .insight-card:hover .insight-image {
+            transform: scale(1.05);
+        }
+
+        /* 分类标签样式 */
+        .category-tag {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 0.75rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .category-tag.market-trend {
+            background-color: #dbeafe;
+            color: #1e40af;
+        }
+
+        .category-tag.regional-insight {
+            background-color: #d1fae5;
+            color: #065f46;
+        }
+
+        .category-tag.industry-analysis {
+            background-color: #fef3c7;
+            color: #92400e;
+        }
+
+        .category-tag.strategy-guide {
+            background-color: #e0e7ff;
+            color: #3730a3;
+        }
+
+        .category-tag.case-study {
+            background-color: #fce7f3;
+            color: #9f1239;
+        }
+
+        .category-tag.expert-view {
+            background-color: #f3e8ff;
+            color: #6b21a8;
+        }
+
+        /* 筛选按钮激活状态 */
+        .filter-btn {
+            transition: all 0.3s ease;
+        }
+
+        .filter-btn.active {
+            background-color: #065f46;
+            color: white;
+            border-color: #065f46;
+        }
+
+        /* 阅读时间标签 */
+        .reading-time {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 2px 8px;
+            background-color: #f3f4f6;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            color: #6b7280;
+        }
+
+        /* 重点标注样式 */
+        .highlight-box {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            border-left: 4px solid #f59e0b;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            margin: 1rem 0;
+        }
+
+        /* 数据展示卡片 */
+        .data-card {
+            background: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+            border: 2px solid #e5e7eb;
+            transition: all 0.3s ease;
+        }
+
+        .data-card:hover {
+            border-color: #065f46;
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(6, 95, 70, 0.1);
+        }
+
+        /* 特色洞察卡片（大卡片） */
+        .featured-insight {
+            background: linear-gradient(135deg, #065f46 0%, #047857 100%);
+            color: white;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .featured-insight::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 300px;
+            height: 300px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        /* 省略号动画 */
+        @keyframes dotPulse {
+            0%, 100% {
+                opacity: 0.3;
+                transform: scale(1);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(1.2);
+            }
+        }
+
+        .dot {
+            width: 4px;
+            height: 4px;
+            background: #d1d5db;
+            border-radius: 50%;
+            display: inline-block;
+            animation: dotPulse 1.5s ease-in-out infinite;
+        }
+
+        .dot:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .dot:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50">
+
+<!-- 固定导航栏 -->
+<div id="header-container"></div>
+
+<!-- 页面主体内容 -->
+<main class="pt-20">
+
+    <!-- Hero区域 - 面包屑导航 -->
+    <section class="bg-gradient-to-br from-emerald-50 via-white to-blue-50 py-12 md:py-16">
+        <div id="banner" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"></div>
+    </section>
+
+    <!-- 筛选区域 -->
+    <section class="bg-white border-b border-gray-200 sticky top-20 z-40 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+            <div id="category-container" class="flex flex-wrap items-center gap-3">
+                <!--                <span class="text-sm font-medium text-gray-700">洞察分类：</span>
+                                <button class="filter-btn active px-4 py-2 rounded-lg border border-gray-300 text-sm font-medium hover:border-emerald-600 hover:text-emerald-600 transition-all"
+                                        data-category="all">
+                                    全部
+                                </button>
+                                <button class="filter-btn px-4 py-2 rounded-lg border border-gray-300 text-sm font-medium hover:border-emerald-600 hover:text-emerald-600 transition-all"
+                                        data-category="market-trend">
+                                    市场趋势
+                                </button>
+                                <button class="filter-btn px-4 py-2 rounded-lg border border-gray-300 text-sm font-medium hover:border-emerald-600 hover:text-emerald-600 transition-all"
+                                        data-category="regional-insight">
+                                    区域洞察
+                                </button>
+                                <button class="filter-btn px-4 py-2 rounded-lg border border-gray-300 text-sm font-medium hover:border-emerald-600 hover:text-emerald-600 transition-all"
+                                        data-category="industry-analysis">
+                                    行业分析
+                                </button>
+                                <button class="filter-btn px-4 py-2 rounded-lg border border-gray-300 text-sm font-medium hover:border-emerald-600 hover:text-emerald-600 transition-all"
+                                        data-category="strategy-guide">
+                                    策略指南
+                                </button>
+                                <button class="filter-btn px-4 py-2 rounded-lg border border-gray-300 text-sm font-medium hover:border-emerald-600 hover:text-emerald-600 transition-all"
+                                        data-category="case-study">
+                                    案例研究
+                                </button>-->
+            </div>
+        </div>
+    </section>
+
+    <!-- 特色洞察（置顶大卡片） -->
+    <section class="py-12 md:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="featured-insight rounded-2xl shadow-2xl p-8 md:p-12 card-hover relative">
+                <div class="relative z-10">
+                    <div class="flex flex-wrap items-center gap-2 mb-4">
+              <span class="px-3 py-1 bg-white/20 backdrop-blur-sm text-white rounded-full text-xs font-medium">
+                <i class="fas fa-star mr-1"></i>
+                编辑推荐
+              </span>
+                        <span class="px-3 py-1 bg-white/20 backdrop-blur-sm text-white rounded-full text-xs font-medium">
+                <i class="far fa-clock mr-1"></i>
+                12分钟阅读
+              </span>
+                    </div>
+
+                    <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold text-white mb-4">
+                        2025年东南亚市场趋势报告：制造业出海的黄金窗口期
+                    </h2>
+
+                    <p class="text-lg text-emerald-50 mb-6 leading-relaxed">
+                        东南亚6.8亿人口市场正迎来数字化转型黄金期，越南、泰国、印尼成为中国制造业出海首选目的地。本文基于顺佳出海15年实战经验，深度解析2025年东南亚市场机遇、风险与落地策略。
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#"
+                           class="bg-white text-emerald-800 hover:bg-emerald-50 px-8 py-3 rounded-lg font-medium transition-all inline-flex items-center justify-center gap-2 btn-click">
+                            <i class="fas fa-book-open"></i>
+                            阅读全文
+                        </a>
+                        <a href="/#diagnosis-form"
+                           class="bg-transparent border-2 border-white text-white hover:bg-white hover:text-emerald-800 px-8 py-3 rounded-lg font-medium transition-all inline-flex items-center justify-center gap-2">
+                            <i class="fas fa-comments"></i>
+                            获取定制报告
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 洞察列表 -->
+    <section class="pb-12 md:pb-16 lg:pb-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- 2025年洞察 -->
+            <div class="mb-12">
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-8 flex items-center gap-3">
+                    <span class="w-1 h-8 bg-emerald-600 rounded-full"></span>
+                    2025年最新洞察
+                </h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- 洞察1 -->
+                    <article class="insight-card bg-white rounded-xl shadow-md card-hover"
+                             data-category="regional-insight">
+                        <div class="overflow-hidden rounded-t-xl">
+                            <img
+                                    src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='600'%3E%3Cdefs%3E%3ClinearGradient id='grad1' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%2310b981;stop-opacity:1' /%3E%3Cstop offset='100%25' style='stop-color:%23059669;stop-opacity:1' /%3E%3C/linearGradient%3E%3C/defs%3E%3Crect fill='url(%23grad1)' width='800' height='600'/%3E%3Ctext x='50%25' y='45%25' font-family='Arial' font-size='48' fill='white' text-anchor='middle' opacity='0.3'%3E%3Ctspan%3E🌏%3C/tspan%3E%3C/text%3E%3Ctext x='50%25' y='60%25' font-family='Arial' font-size='24' font-weight='bold' fill='white' text-anchor='middle'%3E中东市场深度解析%3C/text%3E%3C/svg%3E"
+                                    alt="中东市场深度解析"
+                                    class="insight-image"
+                                    loading="lazy"
+                            >
+                        </div>
+
+                        <div class="p-6">
+                            <div class="flex flex-wrap items-center gap-2 mb-3">
+                                <span class="category-tag regional-insight">区域洞察</span>
+                                <span class="reading-time">
+                    <i class="far fa-clock"></i>
+                    8分钟
+                  </span>
+                            </div>
+
+                            <h3 class="text-xl font-bold text-gray-900 mb-3 hover:text-emerald-600 transition-colors cursor-pointer">
+                                中东市场深度解析：如何利用政商资源快速打开市场
+                            </h3>
+
+                            <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                                中东市场正经历"2030愿景"推动下的经济多元化转型。本文揭秘如何通过政商资源对接、本地化团队搭建、文化适配策略，在6个月内实现中东市场从0到1突破。
+                            </p>
+
+                            <div class="flex flex-wrap items-center gap-4 text-xs text-gray-500 mb-4">
+                                <span><i class="far fa-calendar-alt mr-1"></i>2025年1月12日</span>
+                                <span><i class="far fa-eye mr-1"></i>3,456 阅读</span>
+                            </div>
+
+                            <a href="#"
+                               class="text-emerald-600 hover:text-emerald-700 font-medium text-sm inline-flex items-center gap-1 transition-colors">
+                                阅读全文
+                                <i class="fas fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 洞察2 -->
+                    <article class="insight-card bg-white rounded-xl shadow-md card-hover"
+                             data-category="strategy-guide">
+                        <div class="overflow-hidden rounded-t-xl">
+                            <img
+                                    src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='600'%3E%3Cdefs%3E%3ClinearGradient id='grad2' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%233b82f6;stop-opacity:1' /%3E%3Cstop offset='100%25' style='stop-color:%232563eb;stop-opacity:1' /%3E%3C/linearGradient%3E%3C/defs%3E%3Crect fill='url(%23grad2)' width='800' height='600'/%3E%3Ctext x='50%25' y='45%25' font-family='Arial' font-size='48' fill='white' text-anchor='middle' opacity='0.3'%3E%3Ctspan%3E⚠️%3C/tspan%3E%3C/text%3E%3Ctext x='50%25' y='60%25' font-family='Arial' font-size='24' font-weight='bold' fill='white' text-anchor='middle'%3E出海常见坑位%3C/text%3E%3C/svg%3E"
+                                    alt="出海常见坑"
+                                    class="insight-image"
+                                    loading="lazy"
+                            >
+                        </div>
+
+                        <div class="p-6">
+                            <div class="flex flex-wrap items-center gap-2 mb-3">
+                                <span class="category-tag strategy-guide">策略指南</span>
+                                <span class="reading-time">
+                    <i class="far fa-clock"></i>
+                    10分钟
+                  </span>
+                            </div>
+
+                            <h3 class="text-xl font-bold text-gray-900 mb-3 hover:text-emerald-600 transition-colors cursor-pointer">
+                                出海常见坑：为什么90%的企业第一次出海都会失败？
+                            </h3>
+
+                            <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                                基于服务50+企业的实战经验，总结出海五大致命错误：市场调研不足、合规意识薄弱、本地化缺失、资源对接困难、退出机制缺失。手把手教你如何规避这些坑。
+                            </p>
+
+                            <div class="flex flex-wrap items-center gap-4 text-xs text-gray-500 mb-4">
+                                <span><i class="far fa-calendar-alt mr-1"></i>2024年12月30日</span>
+                                <span><i class="far fa-eye mr-1"></i>5,234 阅读</span>
+                            </div>
+
+                            <a href="#"
+                               class="text-emerald-600 hover:text-emerald-700 font-medium text-sm inline-flex items-center gap-1 transition-colors">
+                                阅读全文
+                                <i class="fas fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 洞察3 -->
+                    <article class="insight-card bg-white rounded-xl shadow-md card-hover" data-category="market-trend">
+                        <div class="overflow-hidden rounded-t-xl">
+                            <img
+                                    src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='600'%3E%3Cdefs%3E%3ClinearGradient id='grad3' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%23ec4899;stop-opacity:1' /%3E%3Cstop offset='100%25' style='stop-color:%23db2777;stop-opacity:1' /%3E%3C/linearGradient%3E%3C/defs%3E%3Crect fill='url(%23grad3)' width='800' height='600'/%3E%3Ctext x='50%25' y='45%25' font-family='Arial' font-size='48' fill='white' text-anchor='middle' opacity='0.3'%3E%3Ctspan%3E🤖%3C/tspan%3E%3C/text%3E%3Ctext x='50%25' y='60%25' font-family='Arial' font-size='24' font-weight='bold' fill='white' text-anchor='middle'%3EAI改变出海决策%3C/text%3E%3C/svg%3E"
+                                    alt="AI如何改变出海决策"
+                                    class="insight-image"
+                                    loading="lazy"
+                            >
+                        </div>
+
+                        <div class="p-6">
+                            <div class="flex flex-wrap items-center gap-2 mb-3">
+                                <span class="category-tag market-trend">市场趋势</span>
+                                <span class="reading-time">
+                    <i class="far fa-clock"></i>
+                    7分钟
+                  </span>
+                            </div>
+
+                            <h3 class="text-xl font-bold text-gray-900 mb-3 hover:text-emerald-600 transition-colors cursor-pointer">
+                                AI如何改变出海决策：从"拍脑袋"到数据驱动
+                            </h3>
+
+                            <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                                传统出海靠经验和直觉，成功率不足50%。AI时代，通过大数据分析、智能推荐、风险预警，将出海成功率提升至85%。揭秘顺佳出海AIC-GO™系统如何赋能企业科学决策。
+                            </p>
+
+                            <div class="flex flex-wrap items-center gap-4 text-xs text-gray-500 mb-4">
+                                <span><i class="far fa-calendar-alt mr-1"></i>2024年12月22日</span>
+                                <span><i class="far fa-eye mr-1"></i>4,567 阅读</span>
+                            </div>
+
+                            <a href="#"
+                               class="text-emerald-600 hover:text-emerald-700 font-medium text-sm inline-flex items-center gap-1 transition-colors">
+                                阅读全文
+                                <i class="fas fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 洞察4 -->
+                    <article class="insight-card bg-white rounded-xl shadow-md card-hover"
+                             data-category="strategy-guide">
+                        <div class="overflow-hidden rounded-t-xl">
+                            <img
+                                    src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='600'%3E%3Cdefs%3E%3ClinearGradient id='grad4' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%23f59e0b;stop-opacity:1' /%3E%3Cstop offset='100%25' style='stop-color:%23d97706;stop-opacity:1' /%3E%3C/linearGradient%3E%3C/defs%3E%3Crect fill='url(%23grad4)' width='800' height='600'/%3E%3Ctext x='50%25' y='45%25' font-family='Arial' font-size='48' fill='white' text-anchor='middle' opacity='0.3'%3E%3Ctspan%3E🎯%3C/tspan%3E%3C/text%3E%3Ctext x='50%25' y='60%25' font-family='Arial' font-size='24' font-weight='bold' fill='white' text-anchor='middle'%3E目标市场选择%3C/text%3E%3C/svg%3E"
+                                    alt="如何选择出海目标市场"
+                                    class="insight-image"
+                                    loading="lazy"
+                            >
+                        </div>
+
+                        <div class="p-6">
+                            <div class="flex flex-wrap items-center gap-2 mb-3">
+                                <span class="category-tag strategy-guide">策略指南</span>
+                                <span class="reading-time">
+                    <i class="far fa-clock"></i>
+                    9分钟
+                  </span>
+                            </div>
+
+                            <h3 class="text-xl font-bold text-gray-900 mb-3 hover:text-emerald-600 transition-colors cursor-pointer">
+                                欧美vs新兴市场：中小企业应该如何选择出海目标市场？
+                            </h3>
+
+                            <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                                欧美市场成熟但门槛高，新兴市场增速快但风险大。本文从市场规模、竞争格局、准入门槛、投资回报四大维度，帮助中小企业科学评估并选择最适合的出海目标市场。
+                            </p>
+
+                            <div class="flex flex-wrap items-center gap-4 text-xs text-gray-500 mb-4">
+                                <span><i class="far fa-calendar-alt mr-1"></i>2024年12月10日</span>
+                                <span><i class="far fa-eye mr-1"></i>3,890 阅读</span>
+                            </div>
+
+                            <a href="#"
+                               class="text-emerald-600 hover:text-emerald-700 font-medium text-sm inline-flex items-center gap-1 transition-colors">
+                                阅读全文
+                                <i class="fas fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 洞察5 -->
+                    <article class="insight-card bg-white rounded-xl shadow-md card-hover"
+                             data-category="industry-analysis">
+                        <div class="overflow-hidden rounded-t-xl">
+                            <img
+                                    src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='600'%3E%3Cdefs%3E%3ClinearGradient id='grad5' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%238b5cf6;stop-opacity:1' /%3E%3Cstop offset='100%25' style='stop-color:%237c3aed;stop-opacity:1' /%3E%3C/linearGradient%3E%3C/defs%3E%3Crect fill='url(%23grad5)' width='800' height='600'/%3E%3Ctext x='50%25' y='45%25' font-family='Arial' font-size='48' fill='white' text-anchor='middle' opacity='0.3'%3E%3Ctspan%3E🏭%3C/tspan%3E%3C/text%3E%3Ctext x='50%25' y='60%25' font-family='Arial' font-size='24' font-weight='bold' fill='white' text-anchor='middle'%3E制造业出海趋势%3C/text%3E%3C/svg%3E"
+                                    alt="制造业出海趋势"
+                                    class="insight-image"
+                                    loading="lazy"
+                            >
+                        </div>
+
+                        <div class="p-6">
+                            <div class="flex flex-wrap items-center gap-2 mb-3">
+                                <span class="category-tag industry-analysis">行业分析</span>
+                                <span class="reading-time">
+                    <i class="far fa-clock"></i>
+                    11分钟
+                  </span>
+                            </div>
+
+                            <h3 class="text-xl font-bold text-gray-900 mb-3 hover:text-emerald-600 transition-colors cursor-pointer">
+                                2025制造业出海趋势：从"中国制造"到"全球布局"
+                            </h3>
+
+                            <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                                人工成本上涨、贸易壁垒加剧、供应链重构，中国制造业面临前所未有的出海压力与机遇。深度解析越南、墨西哥、印度三大热门目的地的优劣势与落地策略。
+                            </p>
+
+                            <div class="flex flex-wrap items-center gap-4 text-xs text-gray-500 mb-4">
+                                <span><i class="far fa-calendar-alt mr-1"></i>2024年11月28日</span>
+                                <span><i class="far fa-eye mr-1"></i>6,123 阅读</span>
+                            </div>
+
+                            <a href="#"
+                               class="text-emerald-600 hover:text-emerald-700 font-medium text-sm inline-flex items-center gap-1 transition-colors">
+                                阅读全文
+                                <i class="fas fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 洞察6 -->
+                    <article class="insight-card bg-white rounded-xl shadow-md card-hover" data-category="case-study">
+                        <div class="overflow-hidden rounded-t-xl">
+                            <img
+                                    src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='600'%3E%3Cdefs%3E%3ClinearGradient id='grad6' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%23dc2626;stop-opacity:1' /%3E%3Cstop offset='100%25' style='stop-color:%23b91c1c;stop-opacity:1' /%3E%3C/linearGradient%3E%3C/defs%3E%3Crect fill='url(%23grad6)' width='800' height='600'/%3E%3Ctext x='50%25' y='45%25' font-family='Arial' font-size='48' fill='white' text-anchor='middle' opacity='0.3'%3E%3Ctspan%3E📊%3C/tspan%3E%3C/text%3E%3Ctext x='50%25' y='60%25' font-family='Arial' font-size='24' font-weight='bold' fill='white' text-anchor='middle'%3E案例拆解%3C/text%3E%3C/svg%3E"
+                                    alt="成功案例拆解"
+                                    class="insight-image"
+                                    loading="lazy"
+                            >
+                        </div>
+
+                        <div class="p-6">
+                            <div class="flex flex-wrap items-center gap-2 mb-3">
+                                <span class="category-tag case-study">案例研究</span>
+                                <span class="reading-time">
+                    <i class="far fa-clock"></i>
+                    15分钟
+                  </span>
+                            </div>
+
+                            <h3 class="text-xl font-bold text-gray-900 mb-3 hover:text-emerald-600 transition-colors cursor-pointer">
+                                案例拆解：某消费品牌如何在18个月内打入欧洲市场
+                            </h3>
+
+                            <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                                从0到1,18个月实现欧洲5国布局，年销售额突破500万欧元。完整拆解市场调研、渠道搭建、本地化运营、品牌建设全流程，可复制的出海方法论。
+                            </p>
+
+                            <div class="flex flex-wrap items-center gap-4 text-xs text-gray-500 mb-4">
+                                <span><i class="far fa-calendar-alt mr-1"></i>2024年11月15日</span>
+                                <span><i class="far fa-eye mr-1"></i>7,234 阅读</span>
+                            </div>
+
+                            <a href="#"
+                               class="text-emerald-600 hover:text-emerald-700 font-medium text-sm inline-flex items-center gap-1 transition-colors">
+                                阅读全文
+                                <i class="fas fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+            <!-- 2024年热门洞察 -->
+            <div class="mb-12">
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-8 flex items-center gap-3">
+                    <span class="w-1 h-8 bg-blue-600 rounded-full"></span>
+                    2024年热门洞察
+                </h2>
+
+                <div id="second-list-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- 洞察7 -->
+                    <article class="insight-card bg-white rounded-xl shadow-md card-hover"
+                             data-category="regional-insight">
+                        <div class="overflow-hidden rounded-t-xl">
+                            <img
+                                    src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='600'%3E%3Cdefs%3E%3ClinearGradient id='grad7' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%2306b6d4;stop-opacity:1' /%3E%3Cstop offset='100%25' style='stop-color:%230891b2;stop-opacity:1' /%3E%3C/linearGradient%3E%3C/defs%3E%3Crect fill='url(%23grad7)' width='800' height='600'/%3E%3Ctext x='50%25' y='45%25' font-family='Arial' font-size='48' fill='white' text-anchor='middle' opacity='0.3'%3E%3Ctspan%3E🇻🇳%3C/tspan%3E%3C/text%3E%3Ctext x='50%25' y='60%25' font-family='Arial' font-size='24' font-weight='bold' fill='white' text-anchor='middle'%3E越南市场机遇%3C/text%3E%3C/svg%3E"
+                                    alt="越南市场深度解析"
+                                    class="insight-image"
+                                    loading="lazy"
+                            >
+                        </div>
+
+                        <div class="p-6">
+                            <div class="flex flex-wrap items-center gap-2 mb-3">
+                                <span class="category-tag regional-insight">区域洞察</span>
+                                <span class="reading-time">
+                    <i class="far fa-clock"></i>
+                    10分钟
+                  </span>
+                            </div>
+
+                            <h3 class="text-xl font-bold text-gray-900 mb-3 hover:text-emerald-600 transition-colors cursor-pointer">
+                                越南市场深度解析：人口红利下的制造业转移机遇
+                            </h3>
+
+                            <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                                1亿人口、平均年龄32岁、人工成本仅中国1/3，越南正成为制造业出海首选。深度解析越南投资环境、政策优惠、用工成本、供应链配套及实操建议。
+                            </p>
+
+                            <div class="flex flex-wrap items-center gap-4 text-xs text-gray-500 mb-4">
+                                <span><i class="far fa-calendar-alt mr-1"></i>2024年10月20日</span>
+                                <span><i class="far fa-eye mr-1"></i>8,567 阅读</span>
+                            </div>
+
+                            <a href="#"
+                               class="text-emerald-600 hover:text-emerald-700 font-medium text-sm inline-flex items-center gap-1 transition-colors">
+                                阅读全文
+                                <i class="fas fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!--                    &lt;!&ndash; 洞察8 &ndash;&gt;
+                                        <article class="insight-card bg-white rounded-xl shadow-md card-hover"
+                                                 data-category="industry-analysis">
+                                            <div class="overflow-hidden rounded-t-xl">
+                                                <img
+                                                        src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='600'%3E%3Cdefs%3E%3ClinearGradient id='grad8' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%2314b8a6;stop-opacity:1' /%3E%3Cstop offset='100%25' style='stop-color:%230d9488;stop-opacity:1' /%3E%3C/linearGradient%3E%3C/defs%3E%3Crect fill='url(%23grad8)' width='800' height='600'/%3E%3Ctext x='50%25' y='45%25' font-family='Arial' font-size='48' fill='white' text-anchor='middle' opacity='0.3'%3E%3Ctspan%3E💰%3C/tspan%3E%3C/text%3E%3Ctext x='50%25' y='60%25' font-family='Arial' font-size='24' font-weight='bold' fill='white' text-anchor='middle'%3E跨境电商%3C/text%3E%3C/svg%3E"
+                                                        alt="跨境电商出海"
+                                                        class="insight-image"
+                                                        loading="lazy"
+                                                >
+                                            </div>
+
+                                            <div class="p-6">
+                                                <div class="flex flex-wrap items-center gap-2 mb-3">
+                                                    <span class="category-tag industry-analysis">行业分析</span>
+                                                    <span class="reading-time">
+                                        <i class="far fa-clock"></i>
+                                        12分钟
+                                      </span>
+                                                </div>
+
+                                                <h3 class="text-xl font-bold text-gray-900 mb-3 hover:text-emerald-600 transition-colors cursor-pointer">
+                                                    跨境电商2.0时代：从铺货到品牌的转型之路
+                                                </h3>
+
+                                                <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                                                    亚马逊封号潮后，跨境电商进入精耕时代。如何从"卖货"转向"品牌化"？深度拆解独立站运营、社交媒体营销、本地仓储物流、售后服务体系搭建全流程。
+                                                </p>
+
+                                                <div class="flex flex-wrap items-center gap-4 text-xs text-gray-500 mb-4">
+                                                    <span><i class="far fa-calendar-alt mr-1"></i>2024年9月15日</span>
+                                                    <span><i class="far fa-eye mr-1"></i>9,234 阅读</span>
+                                                </div>
+
+                                                <a href="#"
+                                                   class="text-emerald-600 hover:text-emerald-700 font-medium text-sm inline-flex items-center gap-1 transition-colors">
+                                                    阅读全文
+                                                    <i class="fas fa-arrow-right text-xs"></i>
+                                                </a>
+                                            </div>
+                                        </article>
+
+                                        &lt;!&ndash; 洞察9 &ndash;&gt;
+                                        <article class="insight-card bg-white rounded-xl shadow-md card-hover"
+                                                 data-category="strategy-guide">
+                                            <div class="overflow-hidden rounded-t-xl">
+                                                <img
+                                                        src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='600'%3E%3Cdefs%3E%3ClinearGradient id='grad9' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%23f97316;stop-opacity:1' /%3E%3Cstop offset='100%25' style='stop-color:%23ea580c;stop-opacity:1' /%3E%3C/linearGradient%3E%3C/defs%3E%3Crect fill='url(%23grad9)' width='800' height='600'/%3E%3Ctext x='50%25' y='45%25' font-family='Arial' font-size='48' fill='white' text-anchor='middle' opacity='0.3'%3E%3Ctspan%3E⚖️%3C/tspan%3E%3C/text%3E%3Ctext x='50%25' y='60%25' font-family='Arial' font-size='24' font-weight='bold' fill='white' text-anchor='middle'%3E合规避雷指南%3C/text%3E%3C/svg%3E"
+                                                        alt="出海合规指南"
+                                                        class="insight-image"
+                                                        loading="lazy"
+                                                >
+                                            </div>
+
+                                            <div class="p-6">
+                                                <div class="flex flex-wrap items-center gap-2 mb-3">
+                                                    <span class="category-tag strategy-guide">策略指南</span>
+                                                    <span class="reading-time">
+                                        <i class="far fa-clock"></i>
+                                        14分钟
+                                      </span>
+                                                </div>
+
+                                                <h3 class="text-xl font-bold text-gray-900 mb-3 hover:text-emerald-600 transition-colors cursor-pointer">
+                                                    出海合规避雷指南：税务、知识产权、数据安全三大核心
+                                                </h3>
+
+                                                <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                                                    合规问题是出海最大的"隐形炸弹"。从欧盟GDPR、美国反垄断、东南亚税务政策，到知识产权保护、反腐败法规，一文读懂全球主要市场合规要点。
+                                                </p>
+
+                                                <div class="flex flex-wrap items-center gap-4 text-xs text-gray-500 mb-4">
+                                                    <span><i class="far fa-calendar-alt mr-1"></i>2024年8月28日</span>
+                                                    <span><i class="far fa-eye mr-1"></i>10,567 阅读</span>
+                                                </div>
+
+                                                <a href="#"
+                                                   class="text-emerald-600 hover:text-emerald-700 font-medium text-sm inline-flex items-center gap-1 transition-colors">
+                                                    阅读全文
+                                                    <i class="fas fa-arrow-right text-xs"></i>
+                                                </a>
+                                            </div>
+                                        </article>-->
+
+                </div>
+            </div>
+
+            <!-- 分页导航 -->
+            <div id="pagination-container" class="mt-12 flex justify-center items-center gap-2">
+                <!--          <button class="px-4 py-2 border border-gray-300 rounded-lg text-gray-700 hover:border-emerald-600 hover:text-emerald-600 transition-all disabled:opacity-50 disabled:cursor-not-allowed"
+                                  disabled>
+                              <i class="fas fa-chevron-left mr-1"></i>
+                              上一页
+                          </button>
+                          <button class="px-4 py-2 bg-emerald-600 text-white rounded-lg font-medium">1</button>
+                          <button class="px-4 py-2 border border-gray-300 rounded-lg text-gray-700 hover:border-emerald-600 hover:text-emerald-600 transition-all">
+                              2
+                          </button>
+                          <button class="px-4 py-2 border border-gray-300 rounded-lg text-gray-700 hover:border-emerald-600 hover:text-emerald-600 transition-all">
+                              3
+                          </button>
+                          <span class="px-3 text-gray-500">...</span>
+                          <button class="px-4 py-2 border border-gray-300 rounded-lg text-gray-700 hover:border-emerald-600 hover:text-emerald-600 transition-all">
+                              15
+                          </button>
+                          <button class="px-4 py-2 border border-gray-300 rounded-lg text-gray-700 hover:border-emerald-600 hover:text-emerald-600 transition-all">
+                              下一页
+                              <i class="fas fa-chevron-right ml-1"></i>
+                          </button>-->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 订阅区域 -->
+    <section class="bg-white py-12 md:py-16 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div id="email-zone" class="max-w-3xl mx-auto text-center"></div>
+        </div>
+    </section>
+
+    <!-- CTA区域 - 免费咨询 -->
+    <section class="bg-gradient-to-r from-emerald-600 to-emerald-700 py-16 md:py-20">
+        <div id="cta-zone" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center"></div>
+    </section>
+</main>
+
+<!-- 页脚 -->
+<div id="footer-container"></div>
+
+<!-- 返回顶部按钮 -->
+<div class="back-to-top" id="backToTop">
+    <i class="fas fa-arrow-up"></i>
+</div>
+
+<!-- 移动端返回底部按钮（仅移动端显示） -->
+<button id="scroll-to-bottom"
+        class="mobile-float-btn fixed right-4 bottom-4 z-40 bg-red-600 hover:bg-red-700 text-white w-14 h-14 rounded-full shadow-lg flex items-center justify-center transition-all btn-click"
+        aria-label="返回底部">
+    <i class="fas fa-arrow-down text-xl"></i>
+</button>
+<!-- JavaScript -->
+<script>
+    // 返回顶部按钮
+    const backToTop = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 500) {
+            backToTop.classList.add('show');
+        } else {
+            backToTop.classList.remove('show');
+        }
+    });
+    backToTop.addEventListener('click', () => {
+        window.scrollTo({top: 0, behavior: 'smooth'});
+    });
+
+    // 移动端返回底部功能
+    const scrollToBottomBtn = document.getElementById('scroll-to-bottom');
+    if (scrollToBottomBtn) {
+        scrollToBottomBtn.addEventListener('click', function () {
+            window.scrollTo({
+                top: document.documentElement.scrollHeight,
+                behavior: 'smooth'
+            });
+        });
+    }
+
+    // 平滑滚动
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            const href = this.getAttribute('href');
+            if (href !== '#' && href !== '#diagnosis-form') {
+                e.preventDefault();
+                const target = document.querySelector(href);
+                if (target) {
+                    const offsetTop = target.offsetTop - 80;
+                    window.scrollTo({
+                        top: offsetTop,
+                        behavior: 'smooth'
+                    });
+                }
+            }
+        });
+    });
+
+    // 页面加载动画
+    window.addEventListener('load', () => {
+        document.querySelectorAll('.fade-in-up').forEach((element, index) => {
+            setTimeout(() => {
+                element.style.opacity = '1';
+                element.style.transform = 'translateY(0)';
+            }, index * 100);
+        });
+    });
+
+    function fetchCmsConfig() {
+        const token = getGlobalToken();
+        // 使用获取到的令牌来请求受保护的API
+        fetch(`${GLOBAL_CONFIG.apiUrl}/api/insight?populate=*`, {
+            headers: {
+                'Authorization': `bearer ${token}`
+            }
+        })
+            .then(response => response.json())
+            .then(data => {
+                const resData = data.data;
+                renderBanner(resData['banner']);
+                renderEmailZone(resData['email_zone_config']);
+                renderCtnZone(resData['ctn_config']);
+            })
+            .catch(error => {
+                console.error('请求失败:', error);
+            });
+    }
+
+    fetchCmsConfig();
+
+    function renderBanner(data) {
+        const container = document.getElementById('banner');
+        if (!container) return;
+        container.innerHTML = `<nav class="flex items-center gap-2 text-sm text-gray-600 mb-6 fade-in-up">
+                <a href="./homepage.html" class="hover:text-red-600 transition-colors">首页</a>
+                <i class="fas fa-chevron-right text-xs"></i>
+                <a href="./news.html" class="hover:text-red-600 transition-colors">${data.breadcrumb_parent_label}</a>
+                <i class="fas fa-chevron-right text-xs"></i>
+                <span class="text-gray-900 font-medium">出海洞察</span>
+            </nav>
+
+            <!-- 页面标题 -->
+            <div class="fade-in-up" style="animation-delay: 0.2s;">
+                <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
+                    ${data.title}
+                </h1>
+                <p class="text-lg md:text-xl text-gray-600 max-w-3xl">
+                    ${data.subTitle}
+                </p>
+            </div>
+
+            <!-- 统计数据 -->
+            <div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-4 fade-in-up" style="animation-delay: 0.4s;">
+                ${data.stats.map(item => `<div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100">
+                    <div class="text-2xl md:text-3xl font-bold ${item.color_class} mb-1">${item.value}</div>
+                    <div class="text-sm text-gray-600">${item.label}</div>
+                </div>`).join('')}
+            </div>`
+    }
+
+    function renderEmailZone(data) {
+        const container = document.getElementById('email-zone');
+        if (!container) return;
+        container.innerHTML = `<div class="inline-flex items-center justify-center w-16 h-16 bg-emerald-100 rounded-full mb-6">
+                    <i class="fas fa-envelope text-2xl text-emerald-600"></i>
+                </div>
+
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+                    ${data.title}
+                </h2>
+                <p class="text-lg text-gray-600 mb-8">
+                    ${data.subTitle}
+                </p>
+
+                <form id="subscription-form" class="flex flex-col sm:flex-row gap-4 max-w-xl mx-auto">
+                    <input
+                            type="email"
+                            placeholder=${data.placeholder}
+                            class="flex-1 border border-gray-300 rounded-lg px-4 py-3 focus:border-emerald-600 focus:outline-none transition-colors"
+                            required
+                    >
+                    <button
+                            type="submit"
+                            class="bg-emerald-600 hover:bg-emerald-700 text-white px-8 py-3 rounded-lg font-medium transition-all btn-click whitespace-nowrap"
+                    >
+                        ${data.btn_text}
+                    </button>
+                </form>
+
+                <!-- 反馈信息显示区域 -->
+                <div id="feedback-message" class="mt-4 text-center"></div>
+
+                <p class="text-sm text-gray-500 mt-4">
+                    <i class="fas fa-lock mr-1"></i>
+                    ${data.disclaimer}
+                </p>`
+
+        const form = document.getElementById('subscription-form');
+        const feedbackMessage = document.getElementById('feedback-message');
+
+        form.addEventListener('submit', async (event) => {
+            event.preventDefault();
+
+            // 清除之前的任何反馈信息
+            feedbackMessage.textContent = '';
+            feedbackMessage.style.color = '';
+
+            try {
+                const response = await fetch('/api/subscribe', {  // 假设这是你的订阅API端点
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        email: form.querySelector('input[type="email"]').value
+                    })
+                });
+
+                if (!response.ok) {
+                    throw new Error('Network response was not ok.');
+                }
+
+                const result = await response.json();
+                if (result.success) {
+                    feedbackMessage.style.color = 'green';
+                    feedbackMessage.textContent = '订阅成功！感谢您的关注！';
+                } else {
+                    feedbackMessage.style.color = 'red';
+                    feedbackMessage.textContent = '该邮箱已订阅，感谢支持';
+                }
+            } catch (error) {
+                console.error('There has been a problem with your fetch operation:', error);
+                feedbackMessage.style.color = 'red';
+                feedbackMessage.textContent = '网络错误，请检查您的连接。';
+            }
+        });
+    }
+
+    function renderCtnZone(data) {
+        const container = document.getElementById('cta-zone');
+        if (!container) return;
+        container.innerHTML = `
+        <h2 class="text-3xl md:text-4xl font-bold text-white mb-4 fade-in-up">
+                ${data.title}
+            </h2>
+            <p class="text-lg md:text-xl text-emerald-100 mb-8 max-w-2xl mx-auto fade-in-up"
+               style="animation-delay: 0.2s;">
+                ${data.subTitle}
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center fade-in-up" style="animation-delay: 0.4s;">
+                <a href="/#diagnosis-form"
+                   class="bg-white text-emerald-600 hover:bg-gray-100 px-8 py-4 rounded-lg font-medium text-lg transition-all shadow-lg btn-click inline-flex items-center justify-center gap-2">
+                    <i class="fas fa-calendar-check"></i>
+                    ${data.primary_btn_text}
+                </a>
+                <a href="/news"
+                   class="bg-transparent border-2 border-white text-white hover:bg-white hover:text-emerald-600 px-8 py-4 rounded-lg font-medium text-lg transition-all inline-flex items-center justify-center gap-2">
+                    <i class="fas fa-newspaper"></i>
+                    ${data.secondary_btn_text}
+                </a>
+            </div>`
+    }
+
+    // 获取第二个列表
+    function fetchSecondListData(sort, category = 'all') {
+        const token = getGlobalToken();
+        // 使用获取到的令牌来请求受保护的API
+        let url = `${GLOBAL_CONFIG.apiUrl}/api/insight-items?populate=*&pagination[page]=1&pagination[pageSize]=3`;
+
+        if (sort === 'oldest') {
+            url += '&sort=published_time:asc';
+        } else if (sort === 'newest') {
+            url += '&sort=published_time:desc';
+        }
+        if (category !== 'all') {
+            url += '&category=' + category;
+        }
+        fetch(url, {
+            headers: {
+                'Authorization': `bearer ${token}`
+            }
+        })
+            .then(response => response.json())
+            .then(data => {
+                const listData = data.data;
+                const total = data.meta.pagination.total; // 获取总文章数
+                renderSecondList(listData, total); // 传递listData和total参数
+                updatePaginationButtons(page, Math.ceil(total / pageSize)); // 更新分页按钮
+            })
+            .catch(error => {
+                console.error('请求失败:', error);
+            });
+    }
+
+    fetchSecondListData('newest'); // 默认按最新发布排序
+
+    function renderSecondList(listData) {
+        const container = document.getElementById('second-list-container');
+        if (!container) return;
+
+        // 清空原有的内容
+        container.innerHTML = '';
+
+        listData.forEach(item => {
+            // 检查封面图片是否存在
+            const coverImageUrl = item.cover_image_url ? `${GLOBAL_CONFIG.apiUrl}${item.cover_image_url.formats.small.url}` : '';
+            const coverImageAlt = item.cover_image_alt || '默认封面';
+
+            // 构建新闻项
+            const newsItem = `
+          <article class="insight-card bg-white rounded-xl shadow-md card-hover" data-category="${item.category.value}">
+            <div class="overflow-hidden rounded-t-xl">
+              ${coverImageUrl ? `<img src="${coverImageUrl}" alt="${coverImageAlt}" class="insight-image" loading="lazy">` : ''}
+            </div>
+
+            <div class="p-6">
+              <div class="flex flex-wrap items-center gap-2 mb-3">
+                <span class="category-tag ${item.category.value}">${item.category.label}</span>
+                <span class="reading-time">
+                  <i class="far fa-clock"></i> ${item.reading_minutes || '0'}分钟
+                </span>
+              </div>
+
+              <h3 class="text-xl font-bold text-gray-900 mb-3 hover:text-emerald-600 transition-colors cursor-pointer">
+                <a href="./new-detail.html?id=${item.documentId}">${item.title || '无标题'}</a>
+              </h3>
+
+              <p class="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">
+                ${item.summary || '无摘要'}
+              </p>
+
+              <div class="flex flex-wrap items-center gap-4 text-xs text-gray-500 mb-4">
+                <span><i class="far fa-calendar-alt mr-1"></i>${new Date(item.published_time).toLocaleDateString('zh-CN') || '未知日期'}</span>
+                <span><i class="far fa-eye mr-1"></i>${item.view_count || '0'} 阅读</span>
+              </div>
+
+              <a href="./new-detail.html?id=${item.documentId}"
+                 class="text-emerald-600 hover:text-emerald-700 font-medium text-sm inline-flex items-center gap-1 transition-colors">
+                阅读全文
+                <i class="fas fa-arrow-right text-xs"></i>
+              </a>
+            </div>
+          </article>
+        `;
+
+            container.insertAdjacentHTML('beforeend', newsItem);
+        });
+    }
+
+    function updatePaginationButtons(currentPage, totalPages) {
+        const paginationContainer = document.getElementById('pagination-container');
+        if (!paginationContainer) return;
+
+        paginationContainer.innerHTML = '';
+
+        for (let i = 1; i <= totalPages; i++) {
+            const button = document.createElement('button');
+            // px-4 py-2 bg-emerald-600 text-white rounded-lg font-medium
+            //px-4 py-2 border border-gray-300 rounded-lg text-gray-700 hover:border-emerald-600 hover:text-emerald-600 transition-all
+            button.classList.add('cursor-pointer', 'px-4', 'py-2', 'border', 'border-gray-300', 'text-gray-700', 'rounded-lg', 'hover:border-emerald-600', 'hover:text-emerald-600', 'transition-all');
+            button.textContent = i;
+            if (i === currentPage) {
+                button.classList.add('hover:text-white', 'bg-emerald-600', 'text-white', 'font-medium');
+            }
+            button.addEventListener('click', () => {
+                fetchNewListData('newest', i); // 默认按最新发布排序
+            });
+            paginationContainer.appendChild(button);
+        }
+    }
+
+    // 获取分类
+    function getCategoryList() {
+        let url = `${GLOBAL_CONFIG.apiUrl}/api/insight-categories?populate=*`;
+        const token = getGlobalToken();
+        fetch(url, {
+            headers: {
+                'Authorization': `bearer ${token}`
+            }
+        })
+            .then(response => response.json())
+            .then(data => {
+                renderCategoryList(data.data);
+
+                // 洞察分类筛选功能
+                const filterBtns = document.querySelectorAll('.filter-btn');
+                const insightCards = document.querySelectorAll('.insight-card');
+
+                filterBtns.forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        // 移除所有按钮的激活状态
+                        filterBtns.forEach(b => b.classList.remove('active'));
+                        // 激活当前按钮
+                        btn.classList.add('active');
+
+                        const category = btn.dataset.category;
+
+                        // 筛选洞察卡片
+                        /*insightCards.forEach(card => {
+                            if (category === 'all' || card.dataset.category === category) {
+                                card.style.display = 'block';
+                                // 添加淡入动画
+                                card.style.animation = 'fadeInUp 0.6s ease-out';
+                            } else {
+                                card.style.display = 'none';
+                            }
+                        });*/
+                    });
+                });
+            })
+            .catch(error => {
+                console.error('请求失败:', error);
+            });
+    }
+
+    getCategoryList()
+
+    function renderCategoryList(list) {
+        const container = document.getElementById('category-container');
+        if (!container) return;
+        container.innerHTML = `<span class="text-sm font-medium text-gray-700">洞察分类：</span>
+                <button class="filter-btn active px-4 py-2 rounded-lg border border-gray-300 text-sm font-medium hover:border-emerald-600 hover:text-emerald-600 transition-all"
+                        data-category="all">
+                    全部
+                </button>
+                ${list.map(item => `<button class="cursor-pointer filter-btn px-4 py-2 rounded-lg border border-gray-300 text-sm font-medium hover:border-emerald-600 hover:text-emerald-600 transition-all"
+                        data-category="${item.value}">
+                    ${item.label}
+                </button>`).join('')}`;
+    }
+</script>
+
+</body>
+</html>

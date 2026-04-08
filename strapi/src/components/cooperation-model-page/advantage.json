@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_cooperation_model_page_advantages",
+  "info": {
+    "displayName": "advantage"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "advantages": {
+      "type": "json"
+    }
+  },
+  "config": {}
+}

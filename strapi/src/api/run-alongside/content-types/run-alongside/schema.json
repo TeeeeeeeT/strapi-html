@@ -1,0 +1,45 @@
+{
+  "kind": "singleType",
+  "collectionName": "run_alongsides",
+  "info": {
+    "singularName": "run-alongside",
+    "pluralName": "run-alongsides",
+    "displayName": "解决方案-陪跑页runAlongside"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "banner": {
+      "type": "component",
+      "component": "run-alongside-page.banner",
+      "repeatable": false
+    },
+    "compare": {
+      "type": "component",
+      "component": "run-alongside-page.contract",
+      "repeatable": false
+    },
+    "customer_profile": {
+      "type": "component",
+      "component": "run-alongside-page.customer-profile",
+      "repeatable": false
+    },
+    "method": {
+      "type": "component",
+      "component": "run-alongside-page.method",
+      "repeatable": false
+    },
+    "trust": {
+      "type": "component",
+      "component": "run-alongside-page.trust",
+      "repeatable": false
+    },
+    "actionZone": {
+      "type": "component",
+      "component": "run-alongside-page.action-zone",
+      "repeatable": false
+    }
+  }
+}

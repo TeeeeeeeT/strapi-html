@@ -1,0 +1,42 @@
+{
+  "collectionName": "components_home_page_banners",
+  "info": {
+    "displayName": "Banner"
+  },
+  "options": {},
+  "attributes": {
+    "video": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "videos"
+      ]
+    },
+    "videoPoster": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "ctaButton1Label": {
+      "type": "string"
+    },
+    "ctaButton1Link": {
+      "type": "string"
+    },
+    "ctaButton2Label": {
+      "type": "string"
+    },
+    "ctaButton2Link": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

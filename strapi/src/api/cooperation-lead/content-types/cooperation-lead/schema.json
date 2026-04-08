@@ -1,0 +1,33 @@
+{
+  "kind": "collectionType",
+  "collectionName": "cooperation_leads",
+  "info": {
+    "singularName": "cooperation-lead",
+    "pluralName": "cooperation-leads",
+    "displayName": "解决方案-合作模式表单cooperation_lead"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "company": {
+      "type": "string"
+    },
+    "coopType": {
+      "type": "enumeration",
+      "enum": [
+        "Basic Edition",
+        "Advanced Edition",
+        "Premium Edition",
+        "Customization Edition"
+      ]
+    }
+  }
+}

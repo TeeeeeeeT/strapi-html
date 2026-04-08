@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_solution_stage_cards",
+  "info": {
+    "displayName": "stageCards"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "firstContent": {
+      "type": "text"
+    },
+    "secondContent": {
+      "type": "text"
+    },
+    "thirdContent": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

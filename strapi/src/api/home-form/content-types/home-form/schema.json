@@ -1,0 +1,38 @@
+{
+  "kind": "collectionType",
+  "collectionName": "home_forms",
+  "info": {
+    "singularName": "home-form",
+    "pluralName": "home-forms",
+    "displayName": "homeForm"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "company": {
+      "type": "string"
+    },
+    "industry": {
+      "type": "string"
+    },
+    "targetCountry": {
+      "type": "string"
+    },
+    "stage": {
+      "type": "enumeration",
+      "enum": [
+        "one",
+        "ten",
+        "hundred"
+      ]
+    },
+    "phone": {
+      "type": "string"
+    }
+  }
+}

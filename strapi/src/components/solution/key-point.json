@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_solution_key_points",
+  "info": {
+    "displayName": "keyPoint"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "firstDesc": {
+      "type": "text"
+    },
+    "secondDesc": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

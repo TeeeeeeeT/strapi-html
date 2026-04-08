@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_ai_plus_page_duties",
+  "info": {
+    "displayName": "duty"
+  },
+  "options": {},
+  "attributes": {
+    "emphaseTitle": {
+      "type": "string"
+    },
+    "additionNote": {
+      "type": "string"
+    },
+    "tailText": {
+      "type": "string"
+    },
+    "btns": {
+      "type": "component",
+      "component": "ui.link-button",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

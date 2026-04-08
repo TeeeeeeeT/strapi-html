@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_run_alongside_page_trusts",
+  "info": {
+    "displayName": "trust"
+  },
+  "options": {},
+  "attributes": {
+    "trust_title": {
+      "type": "string"
+    },
+    "trust_subtitle": {
+      "type": "string"
+    },
+    "trust_cards": {
+      "type": "json"
+    }
+  },
+  "config": {}
+}

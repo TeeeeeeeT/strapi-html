@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_news_page_email_form_configs",
+  "info": {
+    "displayName": "email_form_config"
+  },
+  "options": {},
+  "attributes": {
+    "subscribe_title": {
+      "type": "string"
+    },
+    "subscribe_description": {
+      "type": "string"
+    },
+    "subscribe_button_text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

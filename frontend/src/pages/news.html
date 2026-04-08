@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>新闻动态 - 顺佳出海 Go Global Plus | 出海咨询行业最新资讯</title>
+    <meta name="description"
+          content="顺佳出海最新动态:AI出海决策系统发布、企业战略合作、成功案例分享。了解跨国人才服务与AI出海咨询领域的行业新闻与趋势,15年经验,服务50+企业,覆盖30+国家。">
+    <meta name="keywords" content="顺佳出海,Go Global Plus,出海咨询新闻,跨国人才服务动态,AI出海咨询,企业出海案例">
+    <link rel="canonical" href="https://www.goglobalplus.com/news">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="新闻动态 - 顺佳出海 Go Global Plus">
+    <meta property="og:description" content="顺佳出海最新动态与行业资讯,聚焦跨国人才服务与AI出海咨询双赛道">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.goglobalplus.com/news">
+
+    <!-- Schema.org Structured Data - News Page -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "headline": "顺佳出海新闻动态",
+            "description": "顺佳出海最新动态与出海咨询行业资讯",
+            "url": "https://www.goglobalplus.com/news",
+            "breadcrumb": {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "首页",
+                        "item": "https://www.goglobalplus.com/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "新闻及出海洞察",
+                        "item": "https://www.goglobalplus.com/news/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": "新闻",
+                        "item": "https://www.goglobalplus.com/news"
+                    }
+                ]
+            },
+            "publisher": {
+                "@type": "Organization",
+                "name": "顺佳出海 Go Global Plus",
+                "logo": "https://goglobalplus.com/images/logo.png"
+            }
+        }
+    </script>
+    <script src="../../globalConfig.js"></script>
+    <script src="../js/loadHeader.js"></script>
+
+    <link rel="stylesheet" href="../output.css">
+    <link rel="stylesheet" href="../style/header.css">
+    <!--    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">-->
+    <link href="https://cdn.staticfile.org/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --color-primary: #dc2626;
+            --color-primary-dark: #b91c1c;
+            --color-secondary: #065f46;
+            --color-accent: #3b82f6;
+            --color-success: #10b981;
+        }
+
+        body {
+            font-family: Inter, "PingFang SC", "Microsoft YaHei", sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #3b82f6, #10b981);
+            border-radius: 3px;
+        }
+
+        #navbar {
+            transition: all 0.3s ease;
+        }
+
+        .navbar-scrolled {
+            background-color: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .dropdown-menu {
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+        }
+
+        .group:hover .dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.6s ease-out backwards;
+        }
+
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        .btn-click:active {
+            transform: scale(0.98);
+        }
+
+        .back-to-top {
+            position: fixed;
+            right: 24px;
+            bottom: 80px;
+            width: 48px;
+            height: 48px;
+            background-color: var(--color-primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 30;
+        }
+
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .news-item {
+            transition: all 0.3s ease;
+            border-left: 3px solid transparent;
+        }
+
+        .news-item:hover {
+            border-left-color: #dc2626;
+            background-color: #fef2f2;
+        }
+
+        @media (max-width: 1024px) {
+            .mobile-float-btn {
+                display: flex;
+            }
+        }
+
+        @media (min-width: 1025px) {
+            .mobile-float-btn {
+                display: none;
+            }
+        }
+
+        /* 面包屑样式 */
+        .breadcrumb {
+            font-size: 0.875rem;
+            color: #6b7280;
+        }
+
+        .breadcrumb a {
+            color: #6b7280;
+            transition: color 0.2s;
+        }
+
+        .breadcrumb a:hover {
+            color: #dc2626;
+        }
+
+        .breadcrumb-separator {
+            margin: 0 0.5rem;
+            color: #9ca3af;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+<!-- 导航栏(与首页完全一致) -->
+<div id="header-container"></div>
+
+<!-- 主内容区 -->
+<main class="pt-20">
+    <!-- 区域 - 面包屑导航 -->
+    <section class="bg-gradient-to-br from-red-50 via-white to-emerald-50 py-12 md:py-16">
+        <div id="banner" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"></div>
+    </section>
+
+    <!-- 新闻列表区域 -->
+    <section class="py-16 px-4 md:px-8 lg:px-16 max-w-7xl mx-auto bg-white">
+        <div class="flex flex-col lg:flex-row gap-12">
+
+            <!-- 左侧：新闻列表 -->
+            <div class="lg:w-2/3">
+
+                <!-- 筛选与排序工具栏 -->
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-8 pb-6 border-b border-gray-200 gap-4">
+                    <div class="flex items-center gap-2">
+                        <i class="fas fa-newspaper text-red-600 text-xl"></i>
+                        <h2 class="text-2xl font-bold text-gray-900">全部新闻</h2>
+                        <span class="px-3 py-1 bg-gray-100 text-gray-600 rounded-full text-sm font-medium ml-2 total-count">0 篇</span>
+                    </div>
+
+                    <div class="flex items-center gap-3">
+                        <label class="text-sm text-gray-600">排序：</label>
+                        <select class="border border-gray-300 rounded-lg px-3 py-2 text-sm focus:border-red-600 focus:outline-none bg-white">
+                            <option value="newest">最新发布</option>
+                            <option value="oldest">最早发布</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- 新闻列表容器 -->
+                <div class="space-y-6" id="news-container"></div>
+
+                <!-- 分页 -->
+                <div id="pagination-container" class="mt-12 flex justify-center">
+                    <!--<nav class="flex items-center gap-2" aria-label="分页">
+                        <button class="px-4 py-2 border border-gray-300 rounded-lg text-gray-500 hover:bg-gray-50 disabled:opacity-50"
+                                disabled>
+                            <i class="fas fa-chevron-left mr-1"></i> 上一页
+                        </button>
+                        <button class="px-4 py-2 bg-red-600 text-white rounded-lg font-medium">1</button>
+                        <button class="px-4 py-2 border border-gray-300 rounded-lg text-gray-700 hover:bg-red-50 hover:text-red-600 hover:border-red-600 transition-colors">
+                            2
+                        </button>
+                        <button class="px-4 py-2 border border-gray-300 rounded-lg text-gray-700 hover:bg-red-50 hover:text-red-600 hover:border-red-600 transition-colors">
+                            3
+                        </button>
+                        <span class="text-gray-400">...</span>
+                        <button class="px-4 py-2 border border-gray-300 rounded-lg text-gray-700 hover:bg-red-50 hover:text-red-600 hover:border-red-600 transition-colors">
+                            下一页 <i class="fas fa-chevron-right ml-1"></i>
+                        </button>
+                    </nav>-->
+                </div>
+            </div>
+
+            <!-- 右侧：侧边栏 -->
+            <aside class="lg:w-1/3 space-y-8">
+
+                <!-- 搜索框 -->
+                <div class="bg-gray-50 rounded-xl p-6">
+                    <h3 class="text-lg font-bold text-gray-900 mb-4 flex items-center gap-2">
+                        <i class="fas fa-search text-red-600"></i> 搜索新闻
+                    </h3>
+                    <div class="relative">
+                        <input
+                                type="text"
+                                placeholder="输入关键词..."
+                                class="search-input w-full border border-gray-300 rounded-lg pl-4 pr-12 py-3 focus:border-red-600 focus:outline-none transition-colors"
+                        >
+                        <button class="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-red-600 transition-colors">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 分类目录 -->
+                <div class="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+                    <h3 class="text-lg font-bold text-gray-900 mb-4 flex items-center gap-2">
+                        <i class="fas fa-folder-open text-red-600"></i> 新闻分类
+                    </h3>
+                    <ul id="category" class="space-y-3"></ul>
+                </div>
+                <!-- 最新洞察 -->
+                <div class="bg-gradient-to-br from-blue-50 to-white rounded-xl p-6 border border-blue-100">
+                    <h3 class="text-lg font-bold text-gray-900 mb-4 flex items-center gap-2">
+                        <i class="fas fa-lightbulb text-blue-600"></i> 最新出海洞察
+                    </h3>
+                    <ul class="space-y-4">
+                        <li>
+                            <a href="/news-insights/insights/southeast-asia-2025" class="block group">
+                                <h4 class="text-sm font-semibold text-gray-800 group-hover:text-blue-600 transition-colors mb-1">
+                                    2025年东南亚市场趋势：制造业出海的黄金窗口期
+                                </h4>
+                                <span class="text-xs text-gray-500">2025年1月20日</span>
+                            </a>
+                        </li>
+                        <li class="border-t border-blue-100 pt-3">
+                            <a href="/news-insights/insights/middle-east-market-guide" class="block group">
+                                <h4 class="text-sm font-semibold text-gray-800 group-hover:text-blue-600 transition-colors mb-1">
+                                    中东市场深度解析：如何利用政商资源快速打开市场
+                                </h4>
+                                <span class="text-xs text-gray-500">2025年1月12日</span>
+                            </a>
+                        </li>
+                        <li class="border-t border-blue-100 pt-3">
+                            <a href="/news-insights/insights/ai-decision-making" class="block group">
+                                <h4 class="text-sm font-semibold text-gray-800 group-hover:text-blue-600 transition-colors mb-1">
+                                    AI如何改变出海决策：从"拍脑袋"到数据驱动
+                                </h4>
+                                <span class="text-xs text-gray-500">2024年12月22日</span>
+                            </a>
+                        </li>
+                    </ul>
+                    <a href="/news-insights/insights"
+                       class="mt-4 inline-flex items-center text-sm text-blue-600 hover:text-blue-700 font-medium">
+                        查看全部洞察 <i class="fas fa-arrow-right ml-1 text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- 订阅更新 -->
+                <div id="email-form-config" class="bg-red-50 rounded-xl p-6 border border-red-100"></div>
+
+                <!-- 联系CTA -->
+                <div class="bg-gray-900 rounded-xl p-6 text-white text-center">
+                    <h3 class="text-lg font-bold mb-2">需要出海咨询？</h3>
+                    <p class="text-sm text-gray-300 mb-4">我们的专家团队随时为您提供支持</p>
+                    <a href="/#diagnosis-form"
+                       class="block w-full bg-red-600 hover:bg-red-700 text-white font-medium py-3 rounded-lg transition-colors text-sm mb-2">
+                        预约免费咨询
+                    </a>
+                    <a href="/contact"
+                       class="block w-full border border-gray-600 hover:border-white text-gray-300 hover:text-white font-medium py-3 rounded-lg transition-colors text-sm">
+                        查看联系方式
+                    </a>
+                </div>
+            </aside>
+        </div>
+    </section>
+    <!-- CTA行动号召区 -->
+    <section class="py-16 px-4 bg-gradient-to-r from-red-50 to-pink-50 border-t border-red-100">
+        <div id="call-zone" class="max-w-4xl mx-auto text-center"></div>
+    </section>
+</main>
+
+<div id="footer-container"></div>
+
+<!-- 返回顶部按钮 -->
+<button id="back-to-top" class="back-to-top" aria-label="返回顶部">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- 移动端返回底部按钮（仅移动端显示） -->
+<button id="scroll-to-bottom"
+        class="mobile-float-btn fixed bottom-6 right-6 w-14 h-14 bg-red-600 text-white rounded-full items-center justify-center shadow-lg z-40 lg:hidden"
+        aria-label="返回底部">
+    <i class="fas fa-arrow-down text-xl"></i>
+</button>
+<!-- JavaScript（与首页保持一致） -->
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+<script>
+    // 返回顶部
+    document.getElementById('back-to-top').addEventListener('click', function () {
+        window.scrollTo({top: 0, behavior: 'smooth'});
+    });
+
+    // 移动端返回底部功能
+    const scrollToBottomBtn = document.getElementById('scroll-to-bottom');
+    if (scrollToBottomBtn) {
+        scrollToBottomBtn.addEventListener('click', function () {
+            window.scrollTo({
+                top: document.documentElement.scrollHeight,
+                behavior: 'smooth'
+            });
+        });
+    }
+
+    // 平滑滚动（处理锚点偏移）
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            const href = this.getAttribute('href');
+            if (href !== '#' && href !== '#!') {
+                e.preventDefault();
+                const target = document.querySelector(href);
+                if (target) {
+                    const offsetTop = target.offsetTop - 100;
+                    window.scrollTo({top: offsetTop, behavior: 'smooth'});
+
+                    // 关闭移动端菜单
+                    if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                        const icon = mobileMenuBtn.querySelector('i');
+                        icon.classList.remove('fa-times');
+                        icon.classList.add('fa-bars');
+                        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                    }
+                }
+            }
+        });
+    });
+
+    // 入场动画观察器
+    const observerOptions = {threshold: 0.1, rootMargin: '0px 0px -50px 0px'};
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.opacity = '1';
+                entry.target.style.transform = 'translateY(0)';
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+
+    // 初始化动画元素
+    document.querySelectorAll('.news-item, aside > div').forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+        observer.observe(el);
+    });
+
+    // 新闻项日期排序功能
+    /*    const sortSelect = document.querySelector('select');
+        if (sortSelect) {
+            sortSelect.addEventListener('change', function () {
+                console.log('日期排序切换', this.value)
+                fetchNewListData(this.value);
+                /!*const container = document.getElementById('news-container');
+                const items = Array.from(container.querySelectorAll('article'));
+
+                items.sort((a, b) => {
+                    const dateA = new Date(a.getAttribute('data-date'));
+                    const dateB = new Date(b.getAttribute('data-date'));
+                    return this.value === 'newest' ? dateB - dateA : dateA - dateB;
+                });
+
+                items.forEach(item => container.appendChild(item));*!/
+            });
+        }*/
+
+    const categoryFilters = document.querySelectorAll('.category-filter');
+    const newsItems = document.querySelectorAll('.news-item');
+
+    // 为每个分类链接添加点击事件
+    categoryFilters.forEach(filter => {
+        filter.addEventListener('click', function (e) {
+            e.preventDefault();
+
+            const selectedCategory = this.getAttribute('data-category');
+
+            // 移除所有分类链接的激活状态
+            categoryFilters.forEach(f => {
+                f.classList.remove('font-bold', 'text-red-600');
+                f.classList.add('text-gray-700');
+            });
+
+            // 激活当前选中的分类
+            this.classList.remove('text-gray-700');
+            this.classList.add('font-bold', 'text-red-600');
+
+            // 筛选新闻项
+            let visibleCount = 0;
+            newsItems.forEach(item => {
+                const itemCategory = item.getAttribute('data-category');
+
+                if (selectedCategory === 'all' || itemCategory === selectedCategory) {
+                    item.style.display = 'block';
+                    // 添加淡入动画
+                    item.style.animation = 'fadeInUp 0.6s ease-out';
+                    visibleCount++;
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+
+            // 平滑滚动到新闻列表顶部
+            const newsContainer = document.getElementById('news-container');
+            if (newsContainer) {
+                const offsetTop = newsContainer.offsetTop - 120;
+                window.scrollTo({top: offsetTop, behavior: 'smooth'});
+            }
+
+            // console.log(`筛选分类：${selectedCategory}，显示 ${visibleCount} 条新闻`);
+        });
+    });
+
+    // 初始化：默认激活"全部新闻"
+    const defaultFilter = document.querySelector('.category-filter[data-category="all"]');
+    if (defaultFilter) {
+        defaultFilter.classList.add('font-bold', 'text-red-600');
+        defaultFilter.classList.remove('text-gray-700');
+    }
+
+    function fetchCmsConfig() {
+        const token = getGlobalToken();
+        // 使用获取到的令牌来请求受保护的API
+        fetch(`${GLOBAL_CONFIG.apiUrl}/api/new-home?populate=*`, {
+            headers: {
+                'Authorization': `bearer ${token}`
+            }
+        })
+            .then(response => response.json())
+            .then(data => {
+                const resData = data.data;
+                renderBanner(resData['banner']);
+                renderEmailFormConfig(resData['email_form_config']);
+                renderCallZone(resData['call_zone_config']);
+            })
+            .catch(error => {
+                console.error('请求失败:', error);
+            });
+    }
+
+    fetchCmsConfig();
+
+    function renderBanner(data) {
+        const container = document.getElementById('banner');
+        if (!container) return;
+        container.innerHTML = `<nav class="flex items-center gap-2 text-sm text-gray-600 mb-6 fade-in-up">
+                <a href="/" class="hover:text-red-600 transition-colors">首页</a>
+                <i class="fas fa-chevron-right text-xs"></i>
+                <a href="/news-insights" class="hover:text-red-600 transition-colors">新闻及出海洞察</a>
+                <i class="fas fa-chevron-right text-xs"></i>
+                <span class="text-gray-900 font-medium">新闻</span>
+            </nav>
+
+            <!-- 页面标题 -->
+            <div class="fade-in-up" style="animation-delay: 0.2s;">
+                <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
+                    ${data.title}
+                </h1>
+                <p class="text-lg md:text-xl text-gray-600 max-w-3xl">
+                    ${data.subTitle}
+                </p>
+            </div>
+
+            <!-- 统计数据 -->
+            <div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-4 fade-in-up" style="animation-delay: 0.4s;">
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100">
+                    <div class="text-2xl md:text-3xl font-bold text-red-600 mb-1">${data.stat1_value}</div>
+                    <div class="text-sm text-gray-600">${data.stat1_label}</div>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100">
+                    <div class="text-2xl md:text-3xl font-bold text-emerald-600 mb-1">${data.stat2_value}</div>
+                    <div class="text-sm text-gray-600">${data.stat2_label}</div>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100">
+                    <div class="text-2xl md:text-3xl font-bold text-blue-600 mb-1">${data.stat3_value}</div>
+                    <div class="text-sm text-gray-600">${data.stat3_label}</div>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100">
+                    <div class="text-2xl md:text-3xl font-bold text-amber-600 mb-1">${data.stat4_value}</div>
+                    <div class="text-sm text-gray-600">${data.stat4_label}</div>
+                </div>
+            </div>`;
+    }
+
+    function renderEmailFormConfig(data) {
+        const container = document.getElementById('email-form-config');
+        if (!container) return;
+        container.innerHTML = `<h3 class="text-lg font-bold text-gray-900 mb-2 flex items-center gap-2">
+                        <i class="fas fa-envelope-open-text text-red-600"></i> ${data.subscribe_title}
+                    </h3>
+                    <p class="text-sm text-gray-600 mb-4">${data.subscribe_description}</p>
+                    <form class="space-y-3" onsubmit="event.preventDefault(); alert('感谢订阅！');">
+                        <input
+                                type="email"
+                                placeholder="您的邮箱地址"
+                                required
+                                class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:border-red-600 focus:outline-none text-sm"
+                        >
+                        <button type="submit"
+                                class="w-full bg-red-600 hover:bg-red-700 text-white font-medium py-3 rounded-lg transition-colors text-sm">
+                            ${data.subscribe_button_text}
+                        </button>
+                    </form>`
+    }
+
+    function renderCallZone(data) {
+        const container = document.getElementById('call-zone');
+        if (!container) return;
+        container.innerHTML = `<h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">${data.title}</h2>
+            <p class="text-gray-600 mb-8 max-w-2xl mx-auto">
+                ${data.desc}
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="/#diagnosis-form"
+                   class="inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white font-semibold px-8 py-4 rounded-xl transition-all shadow-lg hover:shadow-xl btn-click">
+                    <i class="fas fa-clipboard-check"></i> ${data.primary_text}
+                </a>
+                <a href="/contact"
+                   class="inline-flex items-center gap-2 border-2 border-red-600 text-red-600 hover:bg-red-50 font-semibold px-8 py-4 rounded-xl transition-all btn-click">
+                    <i class="fas fa-newspaper"></i> ${data.secondary_text}
+                </a>
+            </div>`
+    }
+
+    // 获取新闻列表
+    function fetchNewListData(sort, page = 1, pageSize = 8, searchKeyword = '') {
+        const token = getGlobalToken();
+        // 使用获取到的令牌来请求受保护的API
+        let url = `${GLOBAL_CONFIG.apiUrl}/api/article-items?populate=*&pagination[page]=${page}&pagination[pageSize]=${pageSize}`;
+
+        if (sort === 'oldest') {
+            url += '&sort=published_time:asc';
+        } else if (sort === 'newest') {
+            url += '&sort=published_time:desc';
+        }
+
+        if (searchKeyword) {
+            url += `&filters[title][$contains]=${encodeURIComponent(searchKeyword)}`;
+        }
+
+        fetch(url, {
+            headers: {
+                'Authorization': `bearer ${token}`
+            }
+        })
+            .then(response => response.json())
+            .then(data => {
+                const listData = data.data;
+                const total = data.meta.pagination.total; // 获取总文章数
+                renderNewList(listData, total); // 传递listData和total参数
+                updatePaginationButtons(page, Math.ceil(total / pageSize)); // 更新分页按钮
+            })
+            .catch(error => {
+                console.error('请求失败:', error);
+            });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        // 初始化加载数据
+        fetchNewListData('newest'); // 默认按最新发布排序
+
+        // 监听排序选择框的变化事件
+        const sortSelect = document.querySelector('select');
+        if (sortSelect) {
+            sortSelect.addEventListener('change', function () {
+                fetchNewListData(this.value);
+            });
+        }
+
+        // 监听搜索框的变化事件
+        const searchInput = document.querySelector('.search-input');
+        if (searchInput) {
+            searchInput.addEventListener('input', debounce(function () {
+                const searchKeyword = this.value.trim();
+                fetchNewListData('newest', 1, 8, searchKeyword); // 默认按最新发布排序
+            }, 800));
+        }
+    });
+
+    function updatePaginationButtons(currentPage, totalPages) {
+        const paginationContainer = document.getElementById('pagination-container');
+        if (!paginationContainer) return;
+
+        paginationContainer.innerHTML = '';
+
+        for (let i = 1; i <= totalPages; i++) {
+            const button = document.createElement('button');
+            button.classList.add('px-4', 'py-2', 'border', 'border-gray-300', 'rounded-lg', 'text-gray-700', 'hover:bg-red-50', 'hover:text-red-600', 'hover:border-red-600', 'transition-colors');
+            button.textContent = i;
+            if (i === currentPage) {
+                button.classList.add('bg-red-600', 'text-white', 'font-medium');
+            }
+            button.addEventListener('click', () => {
+                fetchNewListData('newest', i); // 默认按最新发布排序
+            });
+            paginationContainer.appendChild(button);
+        }
+    }
+
+    function renderNewList(listData, total) {
+        const container = document.getElementById('news-container');
+        if (!container) return;
+
+        // 清空原有的内容
+        container.innerHTML = '';
+
+        listData.forEach(item => {
+            const isTop = item.is_top ? '<span class="inline-flex items-center px-3 py-1 bg-red-600 text-white rounded-full text-xs font-bold w-fit"><i class="fas fa-thumbtack mr-1"></i> 置顶</span>' : '';
+            const categoryColorClass = getCategoryColorClass(item.new_category.category_name); // 假设存在这样一个辅助函数来获取类别的颜色
+
+            const newsItem = `
+      <article class="news-item card-hover ${isTop ? 'bg-gradient-to-r from-red-50 to-white' : 'bg-white'} rounded-xl p-6 shadow-sm border border-gray-100" data-date="${new Date(item.published_time).toLocaleDateString('zh-CN')}" data-category="${item.new_category.category_id}">
+        <div class="flex flex-col md:flex-row md:items-center gap-4 mb-3">
+          ${isTop}
+          <time datetime="${item.published_time}" class="text-sm text-gray-500 flex items-center gap-2">
+            <i class="far fa-calendar-alt"></i> ${new Date(item.published_time).toLocaleDateString('zh-CN')}
+          </time>
+          <span class="text-sm text-gray-400">|</span>
+          <span class="text-sm ${categoryColorClass} font-medium">${item.new_category.category_name}</span>
+        </div>
+
+        <h3 class="text-xl md:text-2xl font-bold text-gray-900 mb-3 hover:text-red-600 transition-colors cursor-pointer">
+          <a href="${item.article_url}">${item.title}</a>
+        </h3>
+
+        <p class="text-gray-600 leading-relaxed mb-4 line-clamp-3">
+          ${item.summary}
+        </p>
+
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-4 text-sm text-gray-500">
+            <span class="flex items-center gap-1">
+              <i class="far fa-eye"></i> ${item.view_count} 阅读
+            </span>
+            <span class="flex items-center gap-1">
+              <i class="far fa-clock"></i> ${item.read_minutes} 分钟阅读
+            </span>
+          </div>
+          <a href="./new-detail.html?id=${item.documentId}"
+             class="text-red-600 font-semibold text-sm hover:text-red-700 flex items-center gap-2 transition-colors">
+            阅读全文 <i class="fas fa-arrow-right text-xs"></i>
+          </a>
+        </div>
+      </article>
+    `;
+
+            container.insertAdjacentHTML('beforeend', newsItem);
+        });
+
+        // 更新文章总数
+        const totalElement = document.querySelector('.total-count');
+        if (totalElement) {
+            totalElement.textContent = `${total} 篇`;
+        }
+    }
+
+    // 辅助函数：根据类别名称返回对应的CSS类名
+    function getCategoryColorClass(categoryName) {
+        switch (categoryName) {
+            case '成功案例':
+                return 'text-emerald-600';
+            case '行业活动':
+                return 'text-purple-600';
+            case '荣誉奖项':
+                return 'text-orange-600';
+            default:
+                return 'text-blue-600';
+        }
+    }
+
+    // 获取分类
+    function fetchCategories() {
+        const token = getGlobalToken();
+        fetch(`${GLOBAL_CONFIG.apiUrl}/api/new-categories?populate=*&sort=sort_order:asc`, {
+            headers: {
+                'Authorization': `bearer ${token}`
+            }
+        })
+            .then(response => response.json())
+            .then(data => {
+                renderCategoryZone(data.data)
+            })
+            .catch(error => {
+                console.error('请求失败:', error);
+            });
+    }
+
+    fetchCategories();
+
+    function renderCategoryZone(data) {
+        const container = document.getElementById('category');
+        if (!container) return;
+        container.innerHTML = `
+                        <li>
+                            <a href="#"
+                               class="category-filter flex items-center justify-between text-gray-700 hover:text-red-600 transition-colors group"
+                               data-category="all">
+                  <span class="flex items-center gap-2">
+                    <i class="fas fa-th-large text-gray-400 group-hover:text-red-600 transition-colors"></i> 全部新闻
+                  </span>
+                                <span class="px-2 py-1 bg-gray-100 text-gray-500 rounded text-xs">8</span>
+                            </a>
+                        </li>
+                        ${data.map(item => `<li>
+                            <a href="#"
+                               class="category-filter flex items-center justify-between text-gray-700 hover:text-red-600 transition-colors group"
+                               data-category=${item.category_id}>
+                  <span class="flex items-center gap-2">
+                    <i class="fas ${item.icon_class} text-gray-400 group-hover:text-red-600 transition-colors"></i> ${item.category_name}
+                  </span>
+                                <span class="px-2 py-1 bg-gray-100 text-gray-500 rounded text-xs category-count"
+                                      data-category=${item.category_id}>${item.article_items.length}</span>
+                            </a>
+                        </li>`).join('')}
+                    `;
+    }
+
+</script>
+</body>
+</html>

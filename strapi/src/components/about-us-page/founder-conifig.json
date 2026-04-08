@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_about_us_page_founder_conifigs",
+  "info": {
+    "displayName": "founderConifig"
+  },
+  "options": {},
+  "attributes": {
+    "founder_quote": {
+      "type": "string"
+    },
+    "founder_signature": {
+      "type": "string"
+    },
+    "founder_tags": {
+      "type": "json"
+    }
+  },
+  "config": {}
+}

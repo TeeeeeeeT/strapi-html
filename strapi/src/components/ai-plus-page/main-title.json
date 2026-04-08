@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_ai_plus_page_main_titles",
+  "info": {
+    "displayName": "mainTitle"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "modelList": {
+      "type": "component",
+      "component": "home-page.qa",
+      "repeatable": true
+    },
+    "value": {
+      "type": "text"
+    },
+    "definition": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "collectionType",
+  "collectionName": "new_categories",
+  "info": {
+    "singularName": "new-category",
+    "pluralName": "new-categories",
+    "displayName": "新闻页-新闻分类NewCategory"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "category_name": {
+      "type": "string"
+    },
+    "icon_class": {
+      "type": "string"
+    },
+    "sort_order": {
+      "type": "integer"
+    },
+    "article_items": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::article-item.article-item",
+      "mappedBy": "new_category"
+    },
+    "category_id": {
+      "type": "uid"
+    }
+  }
+}

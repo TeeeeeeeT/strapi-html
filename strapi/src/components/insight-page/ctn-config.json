@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_insight_page_ctn_configs",
+  "info": {
+    "displayName": "ctn_config"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "primary_btn_text": {
+      "type": "string"
+    },
+    "secondary_btn_text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

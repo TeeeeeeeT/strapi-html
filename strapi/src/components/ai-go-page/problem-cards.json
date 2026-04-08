@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_ai_go_page_problem_cards",
+  "info": {
+    "displayName": "problemCards"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "cardList": {
+      "type": "component",
+      "component": "ai-go-page.problem-card-item",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

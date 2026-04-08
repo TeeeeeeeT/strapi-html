@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_ui_link_button",
+  "info": {
+    "displayName": "LinkButton（导航按钮）"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "link": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

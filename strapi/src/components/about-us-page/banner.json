@@ -1,0 +1,42 @@
+{
+  "collectionName": "components_about_us_page_banners",
+  "info": {
+    "displayName": "banner"
+  },
+  "options": {},
+  "attributes": {
+    "video_url": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "videos"
+      ]
+    },
+    "fallback_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "badge_text": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "subtitle_1": {
+      "type": "string"
+    },
+    "subtitle_2": {
+      "type": "string"
+    },
+    "btn1_text": {
+      "type": "string"
+    },
+    "btn2_text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,55 @@
+{
+  "kind": "singleType",
+  "collectionName": "ais",
+  "info": {
+    "singularName": "ai",
+    "pluralName": "ais",
+    "displayName": "AI+页面配置"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "banner": {
+      "type": "component",
+      "component": "ai-plus-page.banner",
+      "repeatable": false
+    },
+    "mainTitle": {
+      "type": "component",
+      "component": "ai-plus-page.main-title",
+      "repeatable": false
+    },
+    "contract": {
+      "type": "component",
+      "component": "ai-plus-page.contract",
+      "repeatable": false
+    },
+    "aido": {
+      "type": "component",
+      "component": "ai-plus-page.role-desc",
+      "repeatable": false
+    },
+    "manualRoleDesc": {
+      "type": "component",
+      "component": "ai-plus-page.manual-role-description",
+      "repeatable": false
+    },
+    "linkage": {
+      "type": "component",
+      "component": "ai-plus-page.linkage",
+      "repeatable": false
+    },
+    "customerValue": {
+      "type": "component",
+      "component": "ai-plus-page.customer-value",
+      "repeatable": false
+    },
+    "duty": {
+      "type": "component",
+      "component": "ai-plus-page.duty",
+      "repeatable": false
+    }
+  }
+}

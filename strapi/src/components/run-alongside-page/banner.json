@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_run_alongside_page_banners",
+  "info": {
+    "displayName": "banner"
+  },
+  "options": {},
+  "attributes": {
+    "badge_text": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "btn_primary": {
+      "type": "component",
+      "component": "ui.link-button",
+      "repeatable": false
+    },
+    "btn_secondary": {
+      "type": "component",
+      "component": "ui.link-button",
+      "repeatable": false
+    },
+    "bg_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,56 @@
+{
+  "kind": "collectionType",
+  "collectionName": "insight_items",
+  "info": {
+    "singularName": "insight-item",
+    "pluralName": "insight-items",
+    "displayName": "洞察页-洞察列表insightItem"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "article_id": {
+      "type": "uid"
+    },
+    "title": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "cover_image_url": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "cover_image_alt": {
+      "type": "string"
+    },
+    "view_count": {
+      "type": "integer"
+    },
+    "reading_minutes": {
+      "type": "integer"
+    },
+    "sort_order": {
+      "type": "integer"
+    },
+    "is_featured": {
+      "type": "boolean",
+      "default": false
+    },
+    "category": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::insight-category.insight-category",
+      "inversedBy": "insight_items"
+    },
+    "published_time": {
+      "type": "date"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_run_alongside_page_customer_profiles",
+  "info": {
+    "displayName": "customer_profile",
+    "icon": "earth"
+  },
+  "options": {},
+  "attributes": {
+    "persona_title": {
+      "type": "string"
+    },
+    "persona_subtitle": {
+      "type": "string"
+    },
+    "persona_fit_title": {
+      "type": "string"
+    },
+    "persona_fit_items": {
+      "type": "json"
+    },
+    "persona_not_title": {
+      "type": "string"
+    },
+    "persona_not_items": {
+      "type": "json"
+    }
+  },
+  "config": {}
+}

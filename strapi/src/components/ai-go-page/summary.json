@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_ai_go_page_summaries",
+  "info": {
+    "displayName": "summary",
+    "icon": "envelop"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "firstDesc": {
+      "type": "string"
+    },
+    "secondDesc": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

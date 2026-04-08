@@ -1,0 +1,35 @@
+{
+  "kind": "singleType",
+  "collectionName": "insights",
+  "info": {
+    "singularName": "insight",
+    "pluralName": "insights",
+    "displayName": "新闻及出海洞察-出海洞察insight"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "banner": {
+      "type": "component",
+      "component": "insight-page.banner",
+      "repeatable": false
+    },
+    "featured_card": {
+      "type": "component",
+      "component": "insight-page.card",
+      "repeatable": false
+    },
+    "email_zone_config": {
+      "type": "component",
+      "component": "insight-page.email-zone-config",
+      "repeatable": false
+    },
+    "ctn_config": {
+      "type": "component",
+      "component": "insight-page.ctn-config",
+      "repeatable": false
+    }
+  }
+}

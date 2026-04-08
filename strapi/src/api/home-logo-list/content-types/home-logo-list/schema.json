@@ -1,0 +1,27 @@
+{
+  "kind": "collectionType",
+  "collectionName": "home_logo_lists",
+  "info": {
+    "singularName": "home-logo-list",
+    "pluralName": "home-logo-lists",
+    "displayName": "homeLogoList(首页logoList）"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "url": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "alt": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

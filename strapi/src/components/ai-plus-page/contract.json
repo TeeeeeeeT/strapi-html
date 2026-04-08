@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_ai_plus_page_contracts",
+  "info": {
+    "displayName": "contract"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "card": {
+      "type": "component",
+      "component": "ai-plus-page.contract-card",
+      "repeatable": true
+    },
+    "summary": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO Meta信息 -->
+    <title>AIC-GO™出海决策体系｜老板3分钟看懂｜顺佳出海</title>
+    <meta name="description" content="AI帮老板算清出海决策，3分钟搞懂要不要出海、先去哪，少犯致命错误">
+    <meta name="keywords" content="AIC-GO出海决策体系,老板出海决策,AI出海决策,出海决策模型,企业出海咨询">
+    <link rel="canonical" href="https://www.goglobalplus.com/solutions/aic-go-model/">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="AIC-GO™出海决策体系｜老板3分钟看懂｜顺佳出海">
+    <meta property="og:description" content="AI帮老板算清出海决策，3分钟搞懂要不要出海、先去哪，少犯致命错误">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.goglobalplus.com/solutions/aic-go-model/">
+
+    <!-- 结构化数据（Schema.org） -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": [
+                "Article",
+                "Product"
+            ],
+            "headline": "AIC-GO™ 出海决策体系｜老板 3 分钟看懂",
+            "description": "AI帮老板算清出海决策，3分钟搞懂要不要出海、先去哪、怎么做、什么时候调整，少犯致命错误",
+            "provider": {
+                "@type": "Organization",
+                "name": "顺佳出海Go Global Plus",
+                "url": "https://www.goglobalplus.com"
+            },
+            "productName": "AIC-GO™ 出海决策体系",
+            "audience": {
+                "@type": "Audience",
+                "audienceType": "企业老板、出海决策者、企业高层管理者"
+            },
+            "offers": {
+                "@type": "Offer",
+                "name": "免费AIC-GO决策评估",
+                "price": "0",
+                "priceCurrency": "CNY",
+                "availability": "https://schema.org/InStock",
+                "url": "https://www.goglobalplus.com/contact/"
+            },
+            "keyFeatures": [
+                "AI分析",
+                "机会识别",
+                "策略定制",
+                "执行优化"
+            ],
+            "keywords": "AIC-GO出海决策体系,老板出海决策,AI出海决策,出海决策模型,企业出海咨询",
+            "articleSection": "出海决策方法论",
+            "publisher": {
+                "@type": "Organization",
+                "name": "顺佳出海Go Global Plus",
+                "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://www.goglobalplus.com/images/logo.png"
+                }
+            }
+        }
+    </script>
+    <script src="../../globalConfig.js"></script>
+    <script src="../js/loadHeader.js"></script>
+
+    <link rel="stylesheet" href="../output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="../style/header.css">
+
+    <style>
+        :root {
+            --color-primary: #dc2626;
+            --color-primary-dark: #b91c1c;
+            --color-primary-light: #fee2e2;
+            --color-secondary: #065f46;
+            --color-accent: #3b82f6;
+            --color-success: #10b981;
+            --text-primary: #111827;
+            --text-secondary: #4b5563;
+            --text-muted: #6b7280;
+            --bg-primary: #ffffff;
+            --bg-secondary: #f9fafb;
+            --border-light: #e5e7eb;
+            --base-unit: 8px;
+        }
+
+        /* 基础重置 - Prompt标准 */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Inter, "PingFang SC", "Microsoft YaHei", sans-serif;
+            color: var(--text-primary);
+            background-color: var(--bg-secondary);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: calc(var(--base-unit) * 2) calc(var(--base-unit) * 2);
+        }
+
+        /* Prompt标准：导航栏滚动效果 */
+        .navbar-scrolled {
+            background-color: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Prompt标准：卡片悬停效果 */
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        /* Prompt标准：按钮点击反馈 */
+        .btn-click:active {
+            transform: scale(0.98);
+        }
+
+        /* Prompt标准：动画定义 */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.6s ease-out backwards;
+        }
+
+        /* Prompt标准：自定义滚动条 */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #3b82f6, #10b981);
+            border-radius: 3px;
+        }
+
+        /* Prompt标准：返回顶部按钮 */
+        .back-to-top {
+            position: fixed;
+            right: 24px;
+            bottom: 80px;
+            width: 48px;
+            height: 48px;
+            background-color: #dc2626;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 30;
+        }
+
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background-color: var(--color-primary-dark);
+            transform: translateY(-3px);
+        }
+
+        /* 原有卡片样式保留，添加Prompt标准类 */
+        .question-card {
+            border-radius: 12px;
+            padding: calc(var(--base-unit) * 3);
+            margin-bottom: calc(var(--base-unit) * 4);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            background-color: white;
+        }
+
+        .question-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background-color: var(--color-accent);
+        }
+
+        /* 按钮样式 - 已标准化颜色 */
+        .btn {
+            padding: 10px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border: none;
+            font-size: 16px;
+            min-width: 140px;
+        }
+
+        .btn-primary {
+            background-color: var(--color-primary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--color-primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 6px -1px rgba(220, 38, 38, 0.2);
+        }
+
+        .btn-primary:active {
+            transform: scale(0.98);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--color-primary);
+            border: 1px solid var(--color-primary);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--color-primary-light);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary:active {
+            transform: scale(0.98);
+        }
+
+        .btn-icon {
+            margin-left: 8px;
+            font-size: 14px;
+        }
+
+        /* 表格样式 */
+        .contrast-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            border-radius: 8px;
+            overflow: hidden;
+            margin: calc(var(--base-unit) * 2) 0;
+            border: 1px solid var(--border-light);
+        }
+
+        .contrast-table thead {
+            background-color: var(--bg-secondary);
+        }
+
+        .contrast-table th,
+        .contrast-table td {
+            padding: calc(var(--base-unit) * 2);
+            text-align: left;
+            border-bottom: 1px solid var(--border-light);
+            border-right: 1px solid var(--border-light);
+        }
+
+        .contrast-table th:last-child,
+        .contrast-table td:last-child {
+            border-right: none;
+        }
+
+        .contrast-table tbody tr:nth-child(even) {
+            background-color: var(--bg-secondary);
+        }
+
+        .contrast-table tbody tr:hover {
+            background-color: #f3f4f6;
+        }
+
+        .contrast-table th {
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        /* 文本样式 */
+        .definition {
+            font-size: 1.125rem;
+            line-height: 1.8;
+            color: var(--text-primary);
+            margin: calc(var(--base-unit) * 2) 0;
+        }
+
+        .key-point {
+            font-size: 1.125rem;
+            line-height: 1.8;
+            color: var(--color-primary);
+            font-weight: 600;
+            margin: calc(var(--base-unit) * 2) 0;
+        }
+
+        .conclusion {
+            color: #1e40af;
+            font-weight: 600;
+            margin: calc(var(--base-unit) * 2) 0;
+        }
+
+        .golden-sentence {
+            font-size: 1.25rem;
+            line-height: 2;
+            color: var(--text-primary);
+            font-weight: 600;
+            margin: calc(var(--base-unit) * 3) 0;
+            text-align: center;
+        }
+
+        /* 单列布局 */
+        .question-grid {
+            display: flex;
+            flex-direction: column;
+            gap: calc(var(--base-unit) * 3);
+        }
+
+        /* 辅助样式 */
+        .section-divider {
+            height: 1px;
+            background-color: var(--border-light);
+            margin: calc(var(--base-unit) * 4) 0;
+        }
+
+        .highlight {
+            display: inline-block;
+            padding: 2px 8px;
+            background-color: var(--color-primary-light);
+            color: var(--color-primary);
+            border-radius: 4px;
+            font-weight: 600;
+        }
+
+        .list-icon {
+            color: var(--color-accent);
+            margin-right: 8px;
+            width: 20px;
+            text-align: center;
+        }
+
+        /* 表单样式 */
+        .cta-form {
+            background-color: var(--bg-primary);
+            border-radius: 12px;
+            padding: calc(var(--base-unit) * 3);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            margin: calc(var(--base-unit) * 4) 0;
+        }
+
+        .form-group {
+            margin-bottom: calc(var(--base-unit) * 2);
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: calc(var(--base-unit) * 1);
+            font-weight: 500;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid var(--border-light);
+            font-size: 16px;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-color: var(--color-primary);
+            box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.1);
+        }
+
+        /* 面包屑样式 */
+        .breadcrumb {
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+            color: var(--text-secondary);
+            margin-bottom: calc(var(--base-unit) * 2);
+        }
+
+        .breadcrumb-item {
+            margin-right: 8px;
+        }
+
+        .breadcrumb-separator {
+            margin-right: 8px;
+            color: #9ca3af;
+        }
+
+        .breadcrumb-link {
+            color: var(--text-secondary);
+            text-decoration: none;
+        }
+
+        .breadcrumb-link:hover {
+            color: var(--color-primary);
+            text-decoration: underline;
+        }
+
+        .breadcrumb-current {
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+
+        /* 打印样式 */
+        @media print {
+            .navbar,
+            .btn,
+            .back-to-top,
+            .cta-form {
+                display: none !important;
+            }
+
+            .question-card {
+                box-shadow: none !important;
+                border: 1px solid #ddd !important;
+                margin-bottom: 20px !important;
+            }
+
+            body {
+                background-color: white !important;
+                color: black !important;
+            }
+        }
+    </style>
+
+</head>
+
+<body class="bg-gray-50">
+<!-- 导航栏 - 已按Prompt标准重构（固定定位+滚动效果） -->
+<div id="header-container"></div>
+
+<main class="pt-20">
+
+    <div class="container">
+        <!-- 面包屑导航 -->
+        <div class="breadcrumb">
+            <div class="breadcrumb-item">
+                <a href="/frontend/public" class="breadcrumb-link">首页</a>
+            </div>
+            <div class="breadcrumb-separator">
+                <i class="fas fa-chevron-right"></i>
+            </div>
+            <div class="breadcrumb-item">
+                <a href="/solutions/" class="breadcrumb-link">出海解决方案</a>
+            </div>
+            <div class="breadcrumb-separator">
+                <i class="fas fa-chevron-right"></i>
+            </div>
+            <div class="breadcrumb-item">
+                <a href="/solutions/ai-aic-go-model/" class="breadcrumb-link">AI+AIC-GO决策建模</a>
+            </div>
+            <div class="breadcrumb-separator">
+                <i class="fas fa-chevron-right"></i>
+            </div>
+            <div class="breadcrumb-item breadcrumb-current">
+                AIC-GO™ 出海决策体系
+            </div>
+        </div>
+
+        <!-- 顶部CTA -->
+        <div id="aigo-page-header" class="text-center mb-12"></div>
+
+        <!-- 一句话先讲清楚（定义区） -->
+        <section class="mb-12">
+            <div id="aigo-page-definition" class="bg-white rounded-xl p-6 shadow-sm card-hover">
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- 问题卡片 -->
+        <section id="aigo-page-pbCards" class="mb-12"></section>
+
+        <div class="section-divider"></div>
+
+        <!-- 痛点价值总结区 -->
+        <section id="aigo-page-value" class="mb-12"></section>
+
+        <!-- 对比区 -->
+        <section id="aigo-page-contractTable" class="mb-12"></section>
+
+        <!-- 人群匹配区 -->
+        <section id="aigo-page-applicable" class="mb-12"></section>
+
+        <!-- 结尾金句 -->
+        <section id="aigo-page-summary" class="mb-12"></section>
+
+        <!-- CTA区（表单） -->
+        <section class="cta-form card-hover" id="ctaSection">
+            <h2 class="text-2xl font-bold mb-6 text-center">立即获取AIC-GO决策评估</h2>
+            <form id="ctaForm" class="max-w-2xl mx-auto">
+                <div class="form-group">
+                    <label for="name" class="form-label">您的姓名 <span class="text-red-600">*</span></label>
+                    <input type="text" id="name" class="form-input" required placeholder="请输入您的姓名">
+                </div>
+                <div class="form-group">
+                    <label for="phone" class="form-label">联系电话 <span class="text-red-600">*</span></label>
+                    <input type="tel" id="phone" class="form-input" required placeholder="请输入您的联系电话">
+                </div>
+                <div class="form-group">
+                    <label for="email" class="form-label">企业邮箱或微信</label>
+                    <input type="text" id="email" class="form-input" placeholder="请输入您的企业邮箱或微信">
+                </div>
+                <div class="form-group">
+                    <label for="concern" class="form-label">您最关心的出海问题</label>
+                    <select id="concern" class="form-input">
+                        <option value="">请选择...</option>
+                        <option value="这个市场，值不值得进？">这个市场，值不值得进？</option>
+                        <option value="哪些国家最适合我？">哪些国家最适合我？</option>
+                        <option value="进入这个市场，应该怎么打？">进入这个市场，应该怎么打？</option>
+                        <option value="做了以后，怎么持续优化？">做了以后，怎么持续优化？</option>
+                        <option value="其他问题">其他问题</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary btn-click w-full">
+                    提交申请，获取免费决策评估
+                    <i class="fas fa-arrow-right btn-icon"></i>
+                </button>
+                <p class="text-center text-sm text-gray-500 mt-4">
+                    我们承诺：您的信息仅用于出海咨询服务，绝不会泄露给第三方
+                </p>
+            </form>
+        </section>
+    </div>
+
+    <button id="back-to-top" class="back-to-top" aria-label="返回顶部">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+</main>
+
+<!-- 页脚 - 已按Prompt标准重构 -->
+<div id="footer-container"></div>
+
+<script>
+    function fetchProtectedApi() {
+        const token = getGlobalToken();
+        // 使用获取到的令牌来请求受保护的API
+        fetch(`${GLOBAL_CONFIG.apiUrl}/api/aic-go?populate[header][populate]=*&populate[definiton][populate]=*&populate[problemCards][populate]=*&populate[value][populate]=*&populate[contractTable][populate]=*&populate[applicable][populate]=*&populate[summary][populate]=*`, {
+            headers: {
+                'Authorization': `bearer ${token}`
+            }
+        })
+            .then(response => response.json())
+            .then(data => {
+                const resData = data.data;
+                renderHeader(resData['header']);
+                renderDefinition(resData['definiton']);
+                renderProblemCards(resData['problemCards']);
+                renderValue(resData['value']);
+                renderContractTable(resData['contractTable']);
+                renderApplicable(resData['applicable']);
+                renderSummary(resData['summary']);
+            })
+            .catch(error => {
+                console.error('请求失败:', error);
+            });
+    }
+
+    fetchProtectedApi()
+
+    function renderHeader(data) {
+        const container = document.getElementById('aigo-page-header');
+        if (!container) return;
+        container.innerHTML = `<h1 class="text-3xl md:text-4xl font-bold mb-6">${data.title}</h1>
+            <button class="btn btn-primary btn-click" id="topCtaBtn">
+                ${data.buttonText}
+                <i class="fas fa-arrow-right btn-icon"></i>
+            </button>`
+    }
+
+    function renderDefinition(data) {
+        const container = document.getElementById('aigo-page-definition');
+        if (!container) return;
+        const card = `<h2 class="text-2xl md:text-2xl font-bold mb-4">${data.title}</h2>
+                <p class="definition">${data.definition}</p>
+                <p class="key-point">${data.keyPoint}</p>
+                <div class="text-center mt-8">
+                    <p class="text-secondary">${data.desc}</p>
+                </div>`;
+        container.innerHTML = card;
+    }
+
+    function renderProblemCards(data) {
+        // console.log('renderProblemCards data', data)
+        const container = document.getElementById('aigo-page-pbCards');
+        if (!container) return;
+        const card = `<h2 class="text-2xl md:text-2xl font-bold mb-6 text-center">${data.title}</h2>
+            <div class="question-grid">
+                ${data.cardList.map(item => `<div class="question-card card-hover" data-module="Analyze">
+                    <h3 class="text-xl font-bold mb-3 flex items-center">
+                        <i class="fas fa-chart-bar list-icon"></i>
+                        ${item.title}
+                    </h3>
+                    <h4 class="text-lg font-semibold text-blue-500 mb-4">${item.subTitle}</h4>
+                    ${item.supplement ? item.supplement : ''}
+                    <ul class="mb-4">
+                        ${item.list}
+                    </ul>
+                    <p class="conclusion">${item.desc}</p>
+                    <button class="btn btn-secondary btn-click mt-4 question-cta" data-question="这个市场，值不值得进？">
+                        ${item.buttonLabel}
+                        <i class="fas fa-arrow-right btn-icon"></i>
+                    </button>
+                </div>`).join('')}
+            </div>`;
+        container.innerHTML = card;
+    }
+
+    function renderValue(data) {
+        const container = document.getElementById('aigo-page-value');
+        if (!container) return;
+        const card = `<h2 class="text-2xl md:text-2xl font-bold mb-6">${data.title}</h2>
+            <div class="bg-white rounded-xl p-6 shadow-sm mb-6 card-hover">
+                <p class="definition text-center mb-8">${data.subTitle}</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    ${data.list.map(item => `
+                        <div class="flex items-start p-3 bg-gray-50 rounded-lg">
+                            <i class="fas fa-check-circle text-green-500 mr-3 mt-1"></i>
+                            <span>${item}</span>
+                        </div>
+                    `).join('')}
+                </div>
+            </div>`;
+
+        /*<h2 class="text-2xl md:text-2xl font-bold mb-6">AIC-GO™ 到底解决老板什么痛点？</h2>
+                <div class="bg-white rounded-xl p-6 shadow-sm mb-6 card-hover">
+                    <p class="definition text-center mb-8">把"凭感觉出海"，变成"算清楚再出海"。</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="flex items-start p-3 bg-gray-50 rounded-lg">
+                            <i class="fas fa-check-circle text-green-500 mr-3 mt-1"></i>
+                            <span>少走弯路</span>
+                        </div>
+                        <div class="flex items-start p-3 bg-gray-50 rounded-lg">
+                            <i class="fas fa-check-circle text-green-500 mr-3 mt-1"></i>
+                            <span>少交学费</span>
+                        </div>
+                        <div class="flex items-start p-3 bg-gray-50 rounded-lg">
+                            <i class="fas fa-check-circle text-green-500 mr-3 mt-1"></i>
+                            <span>少踩政策、市场和渠道的坑</span>
+                        </div>
+                        <div class="flex items-start p-3 bg-gray-50 rounded-lg">
+                            <i class="fas fa-check-circle text-green-500 mr-3 mt-1"></i>
+                            <span>提高每一分钱投入的成功概率</span>
+                        </div>
+                    </div>
+                </div>*/
+        container.innerHTML = card;
+    }
+
+    function renderContractTable(data) {
+        const container = document.getElementById('aigo-page-contractTable');
+        if (!container) return;
+        const card = `<h2 class="text-2xl md:text-2xl font-bold mb-6">${data.title}</h2>
+            <div class="bg-white rounded-xl p-6 shadow-sm card-hover">
+                <table class="contrast-table">
+                    <thead>
+                    <tr>
+                        <th>${data.leftColLabel}</th>
+                        <th>${data.rightColLabel}</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                        ${data.tableList.map(item => `<tr>
+                            <td>${item.request}</td>
+                            <td>${item.answer}</td>
+                        </tr>`).join('')}
+                    </tbody>
+                </table>
+            </div>`;
+        container.innerHTML = card;
+    }
+
+    function renderApplicable(data) {
+        const container = document.getElementById('aigo-page-applicable');
+        if (!container) return;
+        const card = `<h2 class="text-2xl md:text-2xl font-bold mb-6">${data.title}</h2>
+            <div class="bg-white rounded-xl p-6 shadow-sm card-hover">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="flex items-start">
+                        <i class="fas fa-user-plus text-red-600 mr-3 mt-1 text-xl"></i>
+                        <div>
+                            <h3 class="font-semibold mb-1">${data.list[0].request}</h3>
+                            <p class="text-secondary text-sm">${data.list[0].answer}</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fas fa-chart-line text-red-600 mr-3 mt-1 text-xl"></i>
+                        <div>
+                            <h3 class="font-semibold mb-1">${data.list[1].request}</h3>
+                            <p class="text-secondary text-sm">${data.list[1].answer}</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fas fa-globe-asia text-red-600 mr-3 mt-1 text-xl"></i>
+                        <div>
+                            <h3 class="font-semibold mb-1">${data.list[2].request}</h3>
+                            <p class="text-secondary text-sm">${data.list[2].request}</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fas fa-microchip text-red-600 mr-3 mt-1 text-xl"></i>
+                        <div>
+                            <h3 class="font-semibold mb-1">${data.list[3].request}</h3>
+                            <p class="text-secondary text-sm">${data.list[3].request}</p>
+                        </div>
+                    </div>
+                </div>
+            </div>`;
+        container.innerHTML = card;
+    }
+
+    function renderSummary(data) {
+        const container = document.getElementById('aigo-page-summary');
+        if (!container) return;
+        const card = `<h2 class="text-2xl md:text-2xl font-bold mb-6 text-center">${data.title}</h2>
+            <div class="bg-white rounded-xl p-8 shadow-sm card-hover">
+                <p class="golden-sentence">${data.firstDesc}</p>
+                <p class="golden-sentence">${data.secondDesc}</p>
+            </div>`;
+        container.innerHTML = card;
+    }
+
+    // ===== 防抖函数（性能优化） =====
+    function debounce(func, wait) {
+        let timeout;
+        return function executedFunction(...args) {
+            clearTimeout(timeout);
+            timeout = setTimeout(() => func.apply(this, args), wait);
+        };
+    }
+
+    // ===== 导航栏滚动效果 =====
+    window.addEventListener('scroll', debounce(function () {
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('back-to-top');
+
+        // 导航栏背景切换
+        if (window.scrollY > 50) {
+            navbar.classList.add('navbar-scrolled');
+        } else {
+            navbar.classList.remove('navbar-scrolled');
+        }
+
+        // 返回顶部按钮显示/隐藏
+        if (window.scrollY > 500) {
+            backToTop.classList.add('show');
+        } else {
+            backToTop.classList.remove('show');
+        }
+    }, 100));
+
+    // ===== 返回顶部 =====
+    document.getElementById('back-to-top').addEventListener('click', function () {
+        window.scrollTo({top: 0, behavior: 'smooth'});
+    });
+
+    // ===== 移动端菜单切换 =====
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', function () {
+            const icon = this.querySelector('i');
+            mobileMenu.classList.toggle('hidden');
+
+            // 切换图标和aria-expanded状态
+            if (mobileMenu.classList.contains('hidden')) {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+                this.setAttribute('aria-expanded', 'false');
+            } else {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+                this.setAttribute('aria-expanded', 'true');
+            }
+        });
+    }
+
+    // ===== 锚点平滑滚动 =====
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            const href = this.getAttribute('href');
+
+            // 跳过空锚点
+            if (href === '#' || !href) return;
+
+            e.preventDefault();
+            const target = document.querySelector(href);
+
+            if (target) {
+                const offsetTop = target.offsetTop - 100; // 导航栏高度偏移
+                window.scrollTo({
+                    top: offsetTop,
+                    behavior: 'smooth'
+                });
+
+                // 关闭移动端菜单
+                if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                    const icon = mobileMenuBtn.querySelector('i');
+                    if (icon) {
+                        icon.classList.remove('fa-times');
+                        icon.classList.add('fa-bars');
+                    }
+                    mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                }
+            }
+        });
+    });
+
+    // ===== 入场动画观察器 =====
+    const observerOptions = {threshold: 0.1, rootMargin: '0px 0px -50px 0px'};
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('fade-in-up');
+                entry.target.style.opacity = '1';
+                entry.target.style.transform = 'translateY(0)';
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+
+    // 观察卡片和标题
+    document.querySelectorAll('.question-card, section h2, .golden-sentence').forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+        observer.observe(el);
+    });
+
+    // ===== CTA按钮点击事件（示例） =====
+    document.querySelectorAll('.question-cta, #topCtaBtn').forEach(btn => {
+        btn.addEventListener('click', function () {
+            const question = this.getAttribute('data-question');
+            const ctaSection = document.getElementById('ctaSection');
+
+            if (ctaSection) {
+                // 滚动到表单
+                ctaSection.scrollIntoView({behavior: 'smooth', block: 'center'});
+
+                // 如果有特定问题，自动选择下拉框
+                if (question) {
+                    const concernSelect = document.getElementById('concern');
+                    if (concernSelect) {
+                        setTimeout(() => {
+                            concernSelect.value = question;
+                        }, 500);
+                    }
+                }
+            }
+        });
+    });
+
+    // ===== 表单提交处理 =====
+    document.getElementById('ctaForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        // 这里添加实际的表单提交逻辑
+        alert('感谢您的申请！我们的顾问将在1个工作日内与您联系。');
+    });
+</script>
+</body>
+
+</html>

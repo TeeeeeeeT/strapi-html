@@ -1,0 +1,34 @@
+{
+  "collectionName": "components_ai_plus_page_banners",
+  "info": {
+    "displayName": "banner"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "bg": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "mainBtn": {
+      "type": "component",
+      "component": "ui.link-button",
+      "repeatable": false
+    },
+    "minorBtn": {
+      "type": "component",
+      "component": "ui.link-button",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,34 @@
+{
+  "kind": "collectionType",
+  "collectionName": "home_solutions",
+  "info": {
+    "singularName": "home-solution",
+    "pluralName": "home-solutions",
+    "displayName": "homeSolution(首页痛点卡片）"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "phase": {
+      "type": "string"
+    },
+    "phaseText": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "btn": {
+      "type": "component",
+      "component": "ui.link-button",
+      "repeatable": false
+    },
+    "painPoints": {
+      "type": "component",
+      "component": "home-page.qa",
+      "repeatable": true
+    }
+  }
+}

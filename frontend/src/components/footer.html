@@ -1,0 +1,149 @@
+<footer id="contact" class="bg-slate-900 text-white py-12 px-4 md:px-8">
+    <div class="max-w-7xl mx-auto">
+
+        <!-- 移动端专属：顶部大二维码CTA（仅<1024px显示，桌面端自动隐藏） -->
+        <div class="lg:hidden flex flex-col items-center mb-10 pb-8 border-b border-gray-700">
+            <h3 class="text-xl font-bold mb-4 text-white">扫码咨询出海方案</h3>
+            <div class="bg-white p-3 rounded-xl shadow-lg w-48">
+                <img
+                        src="/images/qrcode-wechat.png"
+                        alt="顺佳出海官方微信二维码"
+                        class="w-full h-auto rounded-lg"
+                        onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22200%22 height=%22200%22%3E%3Crect fill=%22%23f3f4f6%22 width=%22200%22 height=%22200%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-family=%22Arial%22 font-size=%2216%22 fill=%22%23374151%22 text-anchor=%22middle%22 dy=%22.3em%22%3E微信二维码%3C/text%3E%3C/svg%3E'"
+                >
+            </div>
+            <p class="text-gray-400 text-sm mt-4 text-center">
+                <span class="inline-block bg-red-600 text-white text-xs px-3 py-1 rounded-full mr-2">快速回复</span>
+                获取免费出海诊断
+            </p>
+        </div>
+
+        <!-- 五栏布局：移动端2列，桌面端5列 -->
+        <div class="grid grid-cols-2 lg:grid-cols-5 gap-8 mb-8">
+            <!-- 栏1：公司信息 + 社交媒体图标（移动端占满2列，桌面端恢复正常） -->
+            <div class="col-span-2 lg:col-span-1">
+                <h3 class="text-xl font-bold mb-4">
+                    <span class="text-red-500">顺佳出海</span>
+                    <span class="text-emerald-400 ml-2 text-lg">Go Global Plus</span>
+                </h3>
+                <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                    AI驱动的全链路出海咨询与陪跑服务商，融合15年跨国人才服务积累的全球30+国政商资源，助力中小企业科学决策、高效落地、少走弯路。
+                </p>
+
+                <!-- 社交媒体图标 - 移到这里 -->
+                <div class="flex items-center gap-4">
+                    <button
+                            onclick="openSocialModal('wechat-official')"
+                            class="flex flex-col items-center gap-1 hover:opacity-80 transition-opacity"
+                    >
+                        <div class="w-12 h-12 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center transition-all duration-300">
+                            <i class="fab fa-weixin text-white text-2xl"></i>
+                        </div>
+                        <span class="text-xs text-gray-400">微信公众号</span>
+                    </button>
+
+                    <button
+                            onclick="openSocialModal('xiaohongshu')"
+                            class="flex flex-col items-center gap-1 hover:opacity-80 transition-opacity"
+                    >
+                        <div class="w-12 h-12 bg-red-500 hover:bg-red-600 rounded-full flex items-center justify-center transition-all duration-300">
+                            <i class="fas fa-book text-white text-xl"></i>
+                        </div>
+                        <span class="text-xs text-gray-400">小红书</span>
+                    </button>
+                </div>
+            </div>
+            <!-- 栏2：快速链接 -->
+            <div class="col-span-1">
+                <h4 class="text-lg font-bold mb-4">快速链接</h4>
+                <ul class="space-y-2 text-gray-400 text-sm">
+                    <li>
+                        <a href="#home" class="hover:text-red-500 transition-colors">首页</a>
+                    </li>
+                    <li>
+                        <a href="#solutions/pain-points"
+                           class="hover:text-red-500 transition-colors">出海痛点&解决方案</a>
+                    </li>
+                    <li>
+                        <a href="#success-cases" class="hover:text-red-500 transition-colors">成功案例</a>
+                    </li>
+                    <li>
+                        <a href="#contact" class="hover:text-red-500 transition-colors">合作咨询</a>
+                    </li>
+                    <li>
+                        <a href="#sitemap" class="hover:text-red-500 transition-colors">Sitemap</a>
+                    </li>
+                </ul>
+            </div>
+            <!-- 栏3：关于我们 -->
+            <div class="col-span-1">
+                <h4 class="text-lg font-bold mb-4">关于我们</h4>
+                <ul class="space-y-2 text-gray-400 text-sm">
+                    <li>
+                        <a href="#about-us" class="hover:text-red-500 transition-colors">公司概况</a>
+                    </li>
+                    <li>
+                        <a href="#core-business" class="hover:text-red-500 transition-colors">核心业务</a>
+                    </li>
+                    <li>
+                        <a href="#core-advantages" class="hover:text-red-500 transition-colors">核心优势（USPs)</a>
+                    </li>
+                    <li>
+                        <a href="#team" class="hover:text-red-500 transition-colors">团队简介</a>
+                    </li>
+                    <li>
+                        <a href="#privacy" class="hover:text-red-500 transition-colors">隐私政策</a>
+                    </li>
+                </ul>
+            </div>
+            <!-- 栏4：联系方式（移动端占满2列，桌面端恢复正常） -->
+            <div class="col-span-2 lg:col-span-1">
+                <h4 class="text-lg font-bold mb-4">联系方式</h4>
+                <ul class="space-y-3 text-gray-400 text-sm">
+                    <li class="flex items-start gap-2">
+                        <i class="fas fa-map-marker-alt mt-1 text-red-500 shrink-0"></i>
+                        <span id="home-footer-location">青岛市市南区东海中路2号环海大厦18层</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <i class="fas fa-phone mt-1 text-red-500 shrink-0"></i>
+                        <span id="home-footer-phone">186-5322-2466</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <i class="fas fa-envelope mt-1 text-red-500 flex-shrink-0"></i>
+                        <span id="home-footer-email">info@goglobalplus.com</span>
+                    </li>
+                    <li class="flex items-start gap-2 lg:hidden">
+                        <i class="fas fa-qrcode mt-1 text-red-500 flex-shrink-0"></i>
+                        <span class="text-gray-300">微信扫码请见上方 ↑</span>
+                    </li>
+                </ul>
+            </div>
+            <!-- 栏5：微信二维码（仅桌面端显示，移动端隐藏，社交图标已移除） -->
+            <div class="hidden lg:block lg:col-span-1">
+                <h4 class="text-lg font-bold mb-4">扫码咨询</h4>
+                <div class="bg-white p-3 rounded-xl shadow-lg">
+                    <img
+                            id="home-footer-wxCode"
+                            src=""
+                            alt="顺佳出海官方微信"
+                            class="w-full h-auto rounded-lg"
+                            onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22200%22 height=%22200%22%3E%3Crect fill=%22%23f3f4f6%22 width=%22200%22 height=%22200%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-family=%22Arial%22 font-size=%2214%22 fill=%22%236b7280%22 text-anchor=%22middle%22 dy=%22.3em%22%3E微信二维码%3C/text%3E%3C/svg%3E'"
+                    >
+                    <p class="text-center text-gray-800 text-xs mt-2 font-medium">添加微信 获取诊断</p>
+                </div>
+                <div class="mt-3 text-center">
+            <span class="inline-block bg-red-600 text-white text-xs px-2 py-1 rounded-full">
+              快速回复
+            </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 版权信息 -->
+        <div class="border-t border-gray-700 pt-8 mt-8 text-center text-gray-500 text-sm">
+            <p>© 2026 顺佳出海 Go Global Plus. 保留所有权利。</p>
+        </div>
+    </div>
+</footer>
+
+<script src="../../globalConfig.js"></script>

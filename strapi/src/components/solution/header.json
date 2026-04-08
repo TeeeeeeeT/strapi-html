@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_solution_headers",
+  "info": {
+    "displayName": "header"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "text"
+    },
+    "linkBtn": {
+      "type": "component",
+      "component": "ui.link-button",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

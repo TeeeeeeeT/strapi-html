@@ -1,0 +1,40 @@
+{
+  "kind": "singleType",
+  "collectionName": "cooperation_types",
+  "info": {
+    "singularName": "cooperation-type",
+    "pluralName": "cooperation-types",
+    "displayName": "解决方案-合作模式页cooperation-type"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "banner": {
+      "type": "component",
+      "component": "cooperation-model-page.banner",
+      "repeatable": false
+    },
+    "co_process": {
+      "type": "component",
+      "component": "cooperation-model-page.process",
+      "repeatable": false
+    },
+    "co_types": {
+      "type": "component",
+      "component": "cooperation-model-page.types",
+      "repeatable": false
+    },
+    "advantage": {
+      "type": "component",
+      "component": "cooperation-model-page.advantage",
+      "repeatable": false
+    },
+    "btnConfig": {
+      "type": "component",
+      "component": "run-alongside-page.action-zone",
+      "repeatable": false
+    }
+  }
+}
