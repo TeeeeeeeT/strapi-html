@@ -348,7 +348,6 @@
 
 <!-- 页面主体内容 -->
 <main class="pt-20">
-
     <!-- Hero区域 - 面包屑导航 -->
     <section class="bg-gradient-to-br from-emerald-50 via-white to-blue-50 py-12 md:py-16">
         <div id="banner" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"></div>
@@ -439,8 +438,7 @@
                     2025年最新洞察
                 </h2>
 
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-
+                <div id="first-list-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                     <!-- 洞察1 -->
                     <article class="insight-card bg-white rounded-xl shadow-md card-hover"
                              data-category="regional-insight">
@@ -690,7 +688,6 @@
                             </a>
                         </div>
                     </article>
-
                 </div>
             </div>
 
@@ -1095,6 +1092,89 @@
             </div>`
     }
 
+    // 获取第一个列表
+    function fetchFirstListData(sort = 'newest', category = 'all') {
+        const token = getGlobalToken();
+        // 使用获取到的令牌来请求受保护的API
+        let url = `${GLOBAL_CONFIG.apiUrl}/api/insight-items?populate=*&pagination[page]=1&pagination[pageSize]=6`;
+
+        if (sort === 'oldest') {
+            url += '&sort=published_time:asc';
+        } else if (sort === 'newest') {
+            url += '&sort=published_time:desc';
+        }
+        if (category !== 'all') {
+            url += '&filters[category][value][$eq]=' + category;
+        }
+        fetch(url, {
+            headers: {
+                'Authorization': `bearer ${token}`
+            }
+        })
+            .then(response => response.json())
+            .then(data => {
+                renderFirstList(data.data); // 传递listData和total参数
+            })
+            .catch(error => {
+                console.error('请求失败:', error);
+            });
+    }
+
+    fetchFirstListData(category = 'all')
+
+    function renderFirstList(listData) {
+        const container = document.getElementById('first-list-container');
+        if (!container) return;
+
+        // 清空原有的内容
+        container.innerHTML = '';
+
+        listData.forEach(item => {
+            // 检查封面图片是否存在
+            const coverImageUrl = item.cover_image_url ? `${GLOBAL_CONFIG.apiUrl}${item.cover_image_url.formats.small.url}` : '';
+            const coverImageAlt = item.cover_image_alt || '默认封面';
+
+            // 构建新闻项
+            const newsItem = `
+          <article class="insight-card bg-white rounded-xl shadow-md card-hover" data-category="${item.category.value}">
+            <div class="overflow-hidden rounded-t-xl">
+              ${coverImageUrl ? `<img src="${coverImageUrl}" alt="${coverImageAlt}" class="insight-image" loading="lazy">` : ''}
+            </div>
+
+            <div class="p-6">
+              <div class="flex flex-wrap items-center gap-2 mb-3">
+                <span class="category-tag ${item.category.value}">${item.category.label}</span>
+                <span class="reading-time">
+                  <i class="far fa-clock"></i> ${item.reading_minutes || '0'}分钟
+                </span>
+              </div>
+
+              <h3 class="text-xl font-bold text-gray-900 mb-3 hover:text-emerald-600 transition-colors cursor-pointer">
+                <a href="./new-detail.html?id=${item.documentId}">${item.title || '无标题'}</a>
+              </h3>
+
+              <p class="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">
+                ${item.summary || '无摘要'}
+              </p>
+
+              <div class="flex flex-wrap items-center gap-4 text-xs text-gray-500 mb-4">
+                <span><i class="far fa-calendar-alt mr-1"></i>${new Date(item.published_time).toLocaleDateString('zh-CN') || '未知日期'}</span>
+                <span><i class="far fa-eye mr-1"></i>${item.view_count || '0'} 阅读</span>
+              </div>
+
+              <a href="./new-detail.html?id=${item.documentId}"
+                 class="text-emerald-600 hover:text-emerald-700 font-medium text-sm inline-flex items-center gap-1 transition-colors">
+                阅读全文
+                <i class="fas fa-arrow-right text-xs"></i>
+              </a>
+            </div>
+          </article>
+        `;
+
+            container.insertAdjacentHTML('beforeend', newsItem);
+        });
+    }
+
     // 获取第二个列表
     function fetchSecondListData(sort, category = 'all') {
         const token = getGlobalToken();
@@ -1107,7 +1187,7 @@
             url += '&sort=published_time:desc';
         }
         if (category !== 'all') {
-            url += '&category=' + category;
+            url += '&filters[category][value][$eq]=' + category;
         }
         fetch(url, {
             headers: {
@@ -1218,7 +1298,7 @@
 
                 // 洞察分类筛选功能
                 const filterBtns = document.querySelectorAll('.filter-btn');
-                const insightCards = document.querySelectorAll('.insight-card');
+                // const insightCards = document.querySelectorAll('.insight-card');
 
                 filterBtns.forEach(btn => {
                     btn.addEventListener('click', () => {
@@ -1228,7 +1308,7 @@
                         btn.classList.add('active');
 
                         const category = btn.dataset.category;
-
+                        fetchSecondListData('newest', category);
                         // 筛选洞察卡片
                         /*insightCards.forEach(card => {
                             if (category === 'all' || card.dataset.category === category) {

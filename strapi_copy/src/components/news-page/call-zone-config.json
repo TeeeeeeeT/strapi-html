@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_news_page_call_zone_configs",
+  "info": {
+    "displayName": "call_zone_config"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "desc": {
+      "type": "string"
+    },
+    "primary_text": {
+      "type": "string"
+    },
+    "primary_url": {
+      "type": "string"
+    },
+    "secondary_text": {
+      "type": "string"
+    },
+    "secondary_url": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

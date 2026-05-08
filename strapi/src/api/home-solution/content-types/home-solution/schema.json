@@ -29,6 +29,12 @@
       "type": "component",
       "component": "home-page.qa",
       "repeatable": true
+    },
+    "color": {
+      "type": "string"
+    },
+    "icon": {
+      "type": "string"
     }
   }
 }

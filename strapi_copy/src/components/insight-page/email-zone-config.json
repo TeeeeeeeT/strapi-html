@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_insight_page_email_zone_configs",
+  "info": {
+    "displayName": "email_zone_config"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "placeholder": {
+      "type": "string"
+    },
+    "btn_text": {
+      "type": "string"
+    },
+    "disclaimer": {
+      "type": "string"
+    },
+    "success_msg": {
+      "type": "string"
+    },
+    "duplicate_msg": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

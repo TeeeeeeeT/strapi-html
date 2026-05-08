@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-transparent">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+
+            <!-- 品牌名（左侧）- 添加链接 -->
+            <div class="flex-shrink-0">
+                <a href="../homepage.html"
+                   class="text-xl md:text-2xl lg:text-3xl font-bold flex items-center gap-2 md:gap-3">
+                    <span class="text-red-600">顺佳出海</span>
+                    <span class="text-gray-400 text-lg md:text-xl">|</span>
+                    <span class="text-emerald-800">Go Global Plus</span>
+                </a>
+            </div>
+
+            <!-- 导航菜单（右侧，桌面端显示） -->
+            <nav class="hidden lg:flex items-center gap-6 xl:gap-8" aria-label="主导航">
+                <a href="../homepage.html"
+                   class="text-gray-700 hover:text-red-600 font-medium transition-colors text-sm xl:text-base">首页</a>
+
+                <!-- 出海解决方案下拉 -->
+                <div class="group relative">
+                    <button type="button"
+                            class="flex items-center gap-1 text-gray-700 hover:text-red-600 font-medium transition-colors py-2 text-sm xl:text-base bg-transparent border-0 cursor-pointer"
+                            aria-haspopup="true" aria-expanded="false">
+                        出海解决方案
+                        <i class="fas fa-chevron-down text-xs" aria-hidden="true"></i>
+                    </button>
+                    <div class="dropdown-menu absolute top-full left-0 mt-1 w-56 bg-white rounded-xl shadow-xl border border-gray-100 overflow-hidden"
+                         role="menu">
+                        <a href="../resolutionIndex.html"
+                           class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm"
+                           role="menuitem">出海痛点&解决方案</a>
+                        <a href="../AIPlus.html"
+                           class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm"
+                           role="menuitem">AI + 人工</a>
+                        <a href="../AIC-GO.html"
+                           class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm"
+                           role="menuitem">AIC-GO™出海决策模型</a>
+                        <a href="../solution-runAlongside.html"
+                           class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm"
+                           role="menuitem">陪跑服务</a>
+                        <a href="../solution-cooperation.html"
+                           class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm"
+                           role="menuitem">合作模式</a>
+                    </div>
+                </div>
+
+                <!-- 关于我们下拉 -->
+                <div class="group relative">
+                    <button type="button"
+                            class="flex items-center gap-1 text-gray-700 hover:text-red-600 font-medium transition-colors py-2 text-sm xl:text-base bg-transparent border-0 cursor-pointer"
+                            aria-haspopup="true" aria-expanded="false">
+                        关于我们
+                        <i class="fas fa-chevron-down text-xs" aria-hidden="true"></i>
+                    </button>
+                    <div class="dropdown-menu absolute top-full left-0 mt-1 w-48 bg-white rounded-xl shadow-xl border border-gray-100 overflow-hidden"
+                         role="menu">
+                        <a href="#about-us"
+                           class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm"
+                           role="menuitem">公司概况</a>
+                        <a href="#core-business"
+                           class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm"
+                           role="menuitem">核心业务</a>
+                        <a href="#core-advantages"
+                           class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm"
+                           role="menuitem">核心优势（USPs）</a>
+                        <a href="#team"
+                           class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm"
+                           role="menuitem">团队简介</a>
+                    </div>
+                </div>
+
+                <!-- 新闻及出海洞察下拉 -->
+                <div class="group relative">
+                    <button type="button"
+                            class="flex items-center gap-1 text-gray-700 hover:text-red-600 font-medium transition-colors py-2 text-sm xl:text-base bg-transparent border-0 cursor-pointer"
+                            aria-haspopup="true" aria-expanded="false">
+                        成功案例
+                        <i class="fas fa-chevron-down text-xs" aria-hidden="true"></i>
+                    </button>
+                    <div class="dropdown-menu absolute top-full left-0 mt-1 w-40 bg-white rounded-xl shadow-xl border border-gray-100 overflow-hidden"
+                         role="menu">
+                        <a href="../packaging-global-growth.html"
+                           class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm"
+                           role="menuitem">包装企业全球增长突破</a>
+                        <a href="../insight.html"
+                           class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm"
+                           role="menuitem">出海洞察</a>
+                    </div>
+                </div>
+
+                <!--                <a href="../new-detail.html"
+                                   class="text-gray-700 hover:text-red-600 font-medium transition-colors text-sm xl:text-base">成功案例</a>-->
+
+                <!-- 新闻及出海洞察下拉 -->
+                <div class="group relative">
+                    <button type="button"
+                            class="flex items-center gap-1 text-gray-700 hover:text-red-600 font-medium transition-colors py-2 text-sm xl:text-base bg-transparent border-0 cursor-pointer"
+                            aria-haspopup="true" aria-expanded="false">
+                        新闻及出海洞察
+                        <i class="fas fa-chevron-down text-xs" aria-hidden="true"></i>
+                    </button>
+                    <div class="dropdown-menu absolute top-full left-0 mt-1 w-40 bg-white rounded-xl shadow-xl border border-gray-100 overflow-hidden"
+                         role="menu">
+                        <a href="../news.html"
+                           class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm"
+                           role="menuitem">新闻</a>
+                        <a href="../insight.html"
+                           class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm"
+                           role="menuitem">出海洞察</a>
+                    </div>
+                </div>
+
+                <!-- 合作咨询下拉（右对齐，防止溢出） -->
+                <div class="group relative">
+                    <button type="button"
+                            class="flex items-center gap-1 text-gray-700 hover:text-red-600 font-medium transition-colors py-2 text-sm xl:text-base bg-transparent border-0 cursor-pointer"
+                            aria-haspopup="true" aria-expanded="false">
+                        合作咨询
+                        <i class="fas fa-chevron-down text-xs" aria-hidden="true"></i>
+                    </button>
+                    <div class="dropdown-menu absolute top-full mt-1 w-40 bg-white rounded-xl shadow-xl border border-gray-100 overflow-hidden right-0 left-auto"
+                         role="menu">
+                        <a href="../contact.html"
+                           class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm"
+                           role="menuitem">联系方式</a>
+                        <a href="../diagnosis-form.html"
+                           class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm"
+                           role="menuitem">出海诊断表单</a>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- 移动端汉堡菜单按钮（右侧） -->
+            <button type="button"
+                    class="lg:hidden flex items-center justify-center w-10 h-10 text-gray-700 hover:text-red-600 transition-colors"
+                    id="mobile-menu-btn" aria-label="打开移动菜单" aria-expanded="false" aria-controls="mobile-menu">
+                <i class="fas fa-bars text-2xl" aria-hidden="true"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- 移动端菜单（全宽下拉） -->
+    <div class="hidden lg:hidden bg-white border-t border-gray-100 shadow-lg" id="mobile-menu">
+        <div class="px-4 py-4 space-y-1 max-h-[80vh] overflow-y-auto">
+            <a href="../homepage.html"
+               class="block px-4 py-3 text-gray-700 hover:text-red-600 hover:bg-red-50 rounded-lg font-medium">首页</a>
+
+            <!-- 移动端下拉：出海解决方案 -->
+            <div class="mobile-dropdown">
+                <button type="button"
+                        class="w-full flex items-center justify-between px-4 py-3 text-gray-700 hover:text-red-600 hover:bg-red-50 rounded-lg font-medium mobile-dropdown-btn bg-transparent border-0 cursor-pointer"
+                        aria-expanded="false">
+                    <span>出海解决方案</span>
+                    <i class="fas fa-chevron-down transition-transform" aria-hidden="true"></i>
+                </button>
+                <div class="hidden pl-4 space-y-1 mobile-dropdown-content">
+                    <a href="#solutions/pain-points" class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">出海痛点&解决方案</a>
+                    <a href="#solutions/ai-empowerment"
+                       class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">AI + 人工</a>
+                    <a href="#solutions/aic-go-model" class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">AIC-GO™出海决策模型</a>
+                    <a href="#solutions/hands-on-consulting"
+                       class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">陪跑服务</a>
+                    <a href="#solutions/cooperation-model"
+                       class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">合作模式</a>
+                </div>
+            </div>
+
+            <!-- 移动端下拉：关于我们 -->
+            <div class="mobile-dropdown">
+                <button type="button"
+                        class="w-full flex items-center justify-between px-4 py-3 text-gray-700 hover:text-red-600 hover:bg-red-50 rounded-lg font-medium mobile-dropdown-btn bg-transparent border-0 cursor-pointer"
+                        aria-expanded="false">
+                    <span>关于我们</span>
+                    <i class="fas fa-chevron-down transition-transform" aria-hidden="true"></i>
+                </button>
+                <div class="hidden pl-4 space-y-1 mobile-dropdown-content">
+                    <a href="#about-us" class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">公司概况</a>
+                    <a href="#core-business"
+                       class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">核心业务</a>
+                    <a href="#core-advantages" class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">核心优势（USPs）</a>
+                    <a href="#team" class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">团队简介</a>
+                </div>
+            </div>
+
+            <a href="#success-cases"
+               class="block px-4 py-3 text-gray-700 hover:text-red-600 hover:bg-red-50 rounded-lg font-medium">成功案例</a>
+
+            <!-- 移动端下拉：新闻及出海洞察 -->
+            <div class="mobile-dropdown">
+                <button type="button"
+                        class="w-full flex items-center justify-between px-4 py-3 text-gray-700 hover:text-red-600 hover:bg-red-50 rounded-lg font-medium mobile-dropdown-btn bg-transparent border-0 cursor-pointer"
+                        aria-expanded="false">
+                    <span>新闻及出海洞察</span>
+                    <i class="fas fa-chevron-down transition-transform" aria-hidden="true"></i>
+                </button>
+                <div class="hidden pl-4 space-y-1 mobile-dropdown-content">
+                    <a href="#news" class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">新闻</a>
+                    <a href="#insights" class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">出海洞察</a>
+                </div>
+            </div>
+
+            <!-- 移动端下拉：合作咨询 -->
+            <div class="mobile-dropdown">
+                <button type="button"
+                        class="w-full flex items-center justify-between px-4 py-3 text-gray-700 hover:text-red-600 hover:bg-red-50 rounded-lg font-medium mobile-dropdown-btn bg-transparent border-0 cursor-pointer"
+                        aria-expanded="false">
+                    <span>合作咨询</span>
+                    <i class="fas fa-chevron-down transition-transform" aria-hidden="true"></i>
+                </button>
+                <div class="hidden pl-4 space-y-1 mobile-dropdown-content">
+                    <a href="#contact" class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">联系方式</a>
+                    <a href="#diagnosis-form"
+                       class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">出海诊断表单</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>

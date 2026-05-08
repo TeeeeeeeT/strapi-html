@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_ai_go_page_definitions",
+  "info": {
+    "displayName": "definition"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "definition": {
+      "type": "string"
+    },
+    "keyPoint": {
+      "type": "string"
+    },
+    "desc": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_cooperation_model_page_types",
+  "info": {
+    "displayName": "types"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "copBasic": {
+      "type": "json"
+    },
+    "copAdvanced": {
+      "type": "json"
+    },
+    "copPremium": {
+      "type": "json"
+    }
+  },
+  "config": {}
+}

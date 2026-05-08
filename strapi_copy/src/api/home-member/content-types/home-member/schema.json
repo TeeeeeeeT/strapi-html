@@ -1,0 +1,35 @@
+{
+  "kind": "collectionType",
+  "collectionName": "home_members",
+  "info": {
+    "singularName": "home-member",
+    "pluralName": "home-members",
+    "displayName": "homeMember"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": false
+    }
+  },
+  "attributes": {
+    "img": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "name": {
+      "type": "string"
+    },
+    "resume": {
+      "type": "json"
+    },
+    "post": {
+      "type": "string"
+    }
+  }
+}

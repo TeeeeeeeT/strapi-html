@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_ai_plus_page_contract_cards",
+  "info": {
+    "displayName": "contract-card"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "keyPoints": {
+      "type": "json"
+    }
+  },
+  "config": {}
+}

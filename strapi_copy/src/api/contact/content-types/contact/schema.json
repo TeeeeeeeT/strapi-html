@@ -1,0 +1,86 @@
+{
+  "kind": "singleType",
+  "collectionName": "contacts",
+  "info": {
+    "singularName": "contact",
+    "pluralName": "contacts",
+    "displayName": "联系方式页contact"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "quick_contact_cards": {
+      "type": "json"
+    },
+    "form_title": {
+      "type": "string"
+    },
+    "form_description": {
+      "type": "string"
+    },
+    "form_submit_text": {
+      "type": "string"
+    },
+    "form_privacy_note": {
+      "type": "string"
+    },
+    "inquiry_type_options": {
+      "type": "json"
+    },
+    "office_locations": {
+      "type": "json"
+    },
+    "social_section_subtitle": {
+      "type": "string"
+    },
+    "social_main_platforms": {
+      "type": "json"
+    },
+    "social_extra_platforms": {
+      "type": "json"
+    },
+    "qrcode_wechat_url": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "qrcode_wechat_official_url": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "qrcode_xiaohongshu_url": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "xiaohongshu_id": {
+      "type": "string"
+    },
+    "faq_section_title": {
+      "type": "string"
+    },
+    "faq_section_subtitle": {
+      "type": "string"
+    },
+    "faq_items": {
+      "type": "component",
+      "component": "home-page.qa",
+      "repeatable": true
+    }
+  }
+}

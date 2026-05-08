@@ -51,6 +51,29 @@
     },
     "published_time": {
       "type": "date"
+    },
+    "core_findings": {
+      "type": "json"
+    },
+    "tags": {
+      "type": "json"
+    },
+    "pre_acticle_id": {
+      "type": "string"
+    },
+    "next_acticle_id": {
+      "type": "string"
+    },
+    "author_introduction": {
+      "type": "component",
+      "component": "insight-page.author-introduction",
+      "repeatable": false
+    },
+    "related_ids": {
+      "type": "json"
+    },
+    "content": {
+      "type": "richtext"
     }
   }
 }

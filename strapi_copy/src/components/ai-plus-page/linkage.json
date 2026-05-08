@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_ai_plus_page_linkages",
+  "info": {
+    "displayName": "linkage"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "modelName": {
+      "type": "string"
+    },
+    "modelDesc": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

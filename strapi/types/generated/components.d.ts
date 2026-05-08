@@ -386,7 +386,9 @@ export interface HomePageAdvantage extends Struct.ComponentSchema {
     displayName: 'advantage';
   };
   attributes: {
+    color: Schema.Attribute.String;
     desc: Schema.Attribute.Text;
+    icon: Schema.Attribute.String;
     subTitle: Schema.Attribute.String;
     title: Schema.Attribute.String;
     value: Schema.Attribute.String;
@@ -476,6 +478,19 @@ export interface HomePageStatistics extends Struct.ComponentSchema {
     serviceCompanies: Schema.Attribute.String;
     successRate: Schema.Attribute.String;
     yearsOfService: Schema.Attribute.Integer;
+  };
+}
+
+export interface InsightPageAuthorIntroduction extends Struct.ComponentSchema {
+  collectionName: 'components_insight_page_author_introductions';
+  info: {
+    displayName: 'author_introduction';
+  };
+  attributes: {
+    desc: Schema.Attribute.String;
+    name: Schema.Attribute.String;
+    publication_quantity: Schema.Attribute.Integer;
+    title: Schema.Attribute.String;
   };
 }
 
@@ -821,6 +836,7 @@ declare module '@strapi/strapi' {
       'home-page.home-business-first': HomePageHomeBusinessFirst;
       'home-page.qa': HomePageQa;
       'home-page.statistics': HomePageStatistics;
+      'insight-page.author-introduction': InsightPageAuthorIntroduction;
       'insight-page.banner': InsightPageBanner;
       'insight-page.card': InsightPageCard;
       'insight-page.ctn-config': InsightPageCtnConfig;

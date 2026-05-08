@@ -728,6 +728,52 @@ export interface ApiCategoryCategory extends Struct.CollectionTypeSchema {
   };
 }
 
+export interface ApiContactContact extends Struct.SingleTypeSchema {
+  collectionName: 'contacts';
+  info: {
+    displayName: '\u8054\u7CFB\u65B9\u5F0F\u9875contact';
+    pluralName: 'contacts';
+    singularName: 'contact';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    faq_items: Schema.Attribute.Component<'home-page.qa', true>;
+    faq_section_subtitle: Schema.Attribute.String;
+    faq_section_title: Schema.Attribute.String;
+    form_description: Schema.Attribute.String;
+    form_privacy_note: Schema.Attribute.String;
+    form_submit_text: Schema.Attribute.String;
+    form_title: Schema.Attribute.String;
+    inquiry_type_options: Schema.Attribute.JSON;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::contact.contact'
+    > &
+      Schema.Attribute.Private;
+    office_locations: Schema.Attribute.JSON;
+    publishedAt: Schema.Attribute.DateTime;
+    qrcode_wechat_official_url: Schema.Attribute.Media<'images'>;
+    qrcode_wechat_url: Schema.Attribute.Media<'images'>;
+    qrcode_xiaohongshu_url: Schema.Attribute.Media<'images'>;
+    quick_contact_cards: Schema.Attribute.JSON;
+    social_extra_platforms: Schema.Attribute.JSON;
+    social_main_platforms: Schema.Attribute.JSON;
+    social_section_subtitle: Schema.Attribute.String;
+    subTitle: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    xiaohongshu_id: Schema.Attribute.String;
+  };
+}
+
 export interface ApiCooperationLeadCooperationLead
   extends Struct.CollectionTypeSchema {
   collectionName: 'cooperation_leads';
@@ -803,6 +849,85 @@ export interface ApiCooperationTypeCooperationType
     > &
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
+export interface ApiDiagnosisDiagnosis extends Struct.SingleTypeSchema {
+  collectionName: 'diagnoses';
+  info: {
+    displayName: '\u8BCA\u65AD\u8868\u5355\u9875diagnosis';
+    pluralName: 'diagnoses';
+    singularName: 'diagnosis';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    banner_badge_text: Schema.Attribute.String;
+    banner_desc_line1: Schema.Attribute.String;
+    banner_desc_line2: Schema.Attribute.String;
+    banner_subtitle: Schema.Attribute.String;
+    banner_title: Schema.Attribute.String;
+    cardConfig: Schema.Attribute.JSON;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::diagnosis.diagnosis'
+    > &
+      Schema.Attribute.Private;
+    publishedAt: Schema.Attribute.DateTime;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
+export interface ApiGlobalGrowthGlobalGrowth extends Struct.SingleTypeSchema {
+  collectionName: 'global_growths';
+  info: {
+    displayName: '\u6210\u529F\u6848\u4F8B-\u589E\u957F\u7A81\u7834\u9875 globalGrowth';
+    pluralName: 'global-growths';
+    singularName: 'global-growth';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    achievement_categories: Schema.Attribute.JSON;
+    cardList: Schema.Attribute.JSON;
+    challenge_title: Schema.Attribute.String;
+    challenges: Schema.Attribute.JSON;
+    core_values: Schema.Attribute.JSON;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    customer_bg: Schema.Attribute.String;
+    diagnosis_items: Schema.Attribute.JSON;
+    industry_tag1: Schema.Attribute.String;
+    industry_tag2: Schema.Attribute.String;
+    insight_cards: Schema.Attribute.JSON;
+    key_factors: Schema.Attribute.JSON;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::global-growth.global-growth'
+    > &
+      Schema.Attribute.Private;
+    publishedAt: Schema.Attribute.DateTime;
+    quote_author: Schema.Attribute.String;
+    quote_text: Schema.Attribute.String;
+    solution_steps: Schema.Attribute.JSON;
+    stage_tag: Schema.Attribute.String;
+    subTitle: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+    turning_point_content: Schema.Attribute.String;
+    turning_point_title: Schema.Attribute.String;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -953,9 +1078,11 @@ export interface ApiHomeSolutionHomeSolution
   };
   attributes: {
     btn: Schema.Attribute.Component<'ui.link-button', false>;
+    color: Schema.Attribute.String;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
+    icon: Schema.Attribute.String;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<
       'oneToMany',
@@ -1036,6 +1163,7 @@ export interface ApiInsightCategoryInsightCategory
     draftAndPublish: true;
   };
   attributes: {
+    color_class: Schema.Attribute.String;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -1070,10 +1198,16 @@ export interface ApiInsightItemInsightItem extends Struct.CollectionTypeSchema {
   };
   attributes: {
     article_id: Schema.Attribute.UID;
+    author_introduction: Schema.Attribute.Component<
+      'insight-page.author-introduction',
+      false
+    >;
     category: Schema.Attribute.Relation<
       'manyToOne',
       'api::insight-category.insight-category'
     >;
+    content: Schema.Attribute.RichText;
+    core_findings: Schema.Attribute.JSON;
     cover_image_alt: Schema.Attribute.String;
     cover_image_url: Schema.Attribute.Media<'images'>;
     createdAt: Schema.Attribute.DateTime;
@@ -1086,11 +1220,15 @@ export interface ApiInsightItemInsightItem extends Struct.CollectionTypeSchema {
       'api::insight-item.insight-item'
     > &
       Schema.Attribute.Private;
+    next_acticle_id: Schema.Attribute.String;
+    pre_acticle_id: Schema.Attribute.String;
     published_time: Schema.Attribute.Date;
     publishedAt: Schema.Attribute.DateTime;
     reading_minutes: Schema.Attribute.Integer;
+    related_ids: Schema.Attribute.JSON;
     sort_order: Schema.Attribute.Integer;
     summary: Schema.Attribute.String;
+    tags: Schema.Attribute.JSON;
     title: Schema.Attribute.String;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -1286,6 +1424,7 @@ export interface ApiSuccessCaseSuccessCase extends Struct.CollectionTypeSchema {
   };
   attributes: {
     achievements: Schema.Attribute.JSON;
+    color: Schema.Attribute.String;
     companyType: Schema.Attribute.String;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -1827,8 +1966,11 @@ declare module '@strapi/strapi' {
       'api::article.article': ApiArticleArticle;
       'api::author.author': ApiAuthorAuthor;
       'api::category.category': ApiCategoryCategory;
+      'api::contact.contact': ApiContactContact;
       'api::cooperation-lead.cooperation-lead': ApiCooperationLeadCooperationLead;
       'api::cooperation-type.cooperation-type': ApiCooperationTypeCooperationType;
+      'api::diagnosis.diagnosis': ApiDiagnosisDiagnosis;
+      'api::global-growth.global-growth': ApiGlobalGrowthGlobalGrowth;
       'api::global.global': ApiGlobalGlobal;
       'api::home-form.home-form': ApiHomeFormHomeForm;
       'api::home-logo-list.home-logo-list': ApiHomeLogoListHomeLogoList;

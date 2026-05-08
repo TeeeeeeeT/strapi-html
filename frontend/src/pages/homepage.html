@@ -425,9 +425,9 @@
                     muted
                     loop
                     playsinline
-                    poster="../../images/homePage/logo.webp"
+                    poster=""
             >
-                <source src="../../images/homePage/logo.webp" type="video/mp4">
+                <source src="" type="video/mp4">
             </video>
         </div>
         <!-- 渐变后备层（最底层） -->
@@ -706,7 +706,7 @@
         </div>
     </section>
     <!-- 核心业务板块 -->
-    <section id="core-business" class="py-16 px-4 md:px-8 lg:px-16 bg-white">
+    <section class="py-16 px-4 md:px-8 lg:px-16 bg-white">
         <div class="max-w-7xl mx-auto">
             <!-- 板块标题 -->
             <div class="text-center mb-12">
@@ -1454,14 +1454,14 @@
                 // 在这里可以处理接收到的数据，例如更新DOM元素
                 // displayImages(data.data);
                 resData = data.data;
-                // console.log('resData', resData);
                 const videoSource = document.getElementById('video');
                 const bannerTitle = document.getElementById('home-banner-title');
                 const bSubTitle = document.getElementById('home-banner-subTitle');
                 bannerTitle.innerHTML = resData.Banner.title;
                 bSubTitle.innerHTML = resData.Banner.subTitle;
-                if (videoSource) {
-                    videoSource.src = 'http://localhost:1337' + resData.Banner.video.url;
+                if (videoSource && resData.Banner.video?.url) {
+                    videoSource.src = `${GLOBAL_CONFIG.apiUrl}${resData.Banner.video.url}`
+                    // videoSource.src = 'http://localhost:1337' + resData.Banner.video.url;
                     // 重新加载视频以应用更改
                     const videoPlayer = document.getElementById('video');
                     videoPlayer.load();
@@ -1483,22 +1483,23 @@
     // 渲染函数区
     function renderCases(data) {
         const container = document.getElementById('case-studies-container');
-        data.forEach((item, index) => {
+        container.innerHTML = '';
+        data.forEach((item) => {
             const card = `
       <article class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden cursor-pointer">
         <div class="p-6">
           <h3 class="text-xl font-bold text-gray-900 mb-2">${item.title}</h3>
           <p class="text-gray-500 mb-3"><i class="fas fa-industry mr-2"></i>${item.companyType}</p>
-          <span class="inline-block bg-emerald-50 text-emerald-600 px-3 py-1 rounded-full text-sm font-medium mb-4">${item.subTitle}</span>
+          <span class="inline-block bg-${item.color}-50 text-${item.color}-600 px-3 py-1 rounded-full text-sm font-medium mb-4">${item.subTitle}</span>
           <div class="mt-4 space-y-3 text-gray-700">
             <ul class="list-disc pl-5 space-y-2 text-sm">
               ${item.achievements.map(achievement => `<li>${achievement}</li>`).join('')}
             </ul>
           </div>
-          <div class="mt-4 p-3 bg-emerald-50 rounded-lg">
-            <p class="text-sm text-gray-700"><i class="fas fa-lightbulb text-emerald-500 mr-2"></i><span class="font-semibold">关键策略：</span>${item.strategy}</p>
+          <div class="mt-4 p-3 bg-${item.color}-50 rounded-lg">
+            <p class="text-sm text-gray-700"><i class="fas fa-lightbulb text-${item.color}-500 mr-2"></i><span class="font-semibold">关键策略：</span>${item.strategy}</p>
           </div>
-          <div class="mt-4 p-3 bg-gray-50 rounded-lg border-l-4 border-emerald-500">
+          <div class="mt-4 p-3 bg-gray-50 rounded-lg border-l-4 border-${item.color}-500">
             <p class="text-sm text-gray-600 italic">${item.feedback}</p>
             <p class="text-xs text-gray-500 mt-1">— ${item.feedbackAuthor}</p>
           </div>
@@ -1555,57 +1556,15 @@
         if (membersData && Array.isArray(membersData)) {
             membersData.forEach(member => {
                 // 创建成员卡片
-                /*   const memberCard = document.createElement('article');
-                   memberCard.className = 'card-hover bg-white rounded-2xl shadow-md p-6 text-center';
-
-                   // 创建成员信息部分
-                   const memberInfo = document.createElement('div');
-                   memberInfo.className = 'flex justify-center mb-4';
-
-                   // 创建成员头像
-                   const memberImage = document.createElement('img');
-                   memberImage.src = `${GLOBAL_CONFIG.apiUrl}${member.img.url}`;
-                   memberImage.alt = member.name;
-                   memberImage.className = 'w-24 h-24 rounded-full border-4 border-blue-500 object-cover';
-                   memberCard.appendChild(memberImage);
-
-                   // 创建成员名称
-                   const memberName = document.createElement('h3');
-                   memberName.className = 'text-xl font-bold text-gray-900 mb-1';
-                   memberName.textContent = member.name;
-                   memberInfo.appendChild(memberName);
-
-                   // 创建成员职位
-                   const memberTitle = document.createElement('p');
-                   memberTitle.className = 'text-emerald-800 font-medium mb-3';
-                   memberTitle.textContent = member.post;
-                   memberInfo.appendChild(memberTitle);
-
-                   // 创建成员描述列表
-                   const ulDescription = document.createElement('div');
-                   ulDescription.className = 'text-gray-600 text-sm leading-relaxed line-clamp-6 text-left';
-                   member.resume.forEach(descriptionItem => {
-                       const li = document.createElement('p');
-                       li.className = 'mb-2';
-                       li.textContent = descriptionItem;
-                       ulDescription.appendChild(li);
-                   });
-                   memberInfo.appendChild(ulDescription);
-
-                   // 将成员信息添加到成员卡片
-                   memberCard.appendChild(memberInfo);
-
-                   // 将成员卡片添加到文档片段
-                   fragment.appendChild(memberCard);*/
                 const card = `
                 <article class="card-hover bg-white rounded-2xl shadow-md p-6 text-center">
               <div class="flex justify-center mb-4">
                   <img
-                          src="${GLOBAL_CONFIG.apiUrl}${member.img.url}"
-                          alt="${member.name}"
-                          class="w-24 h-24 rounded-full border-4 border-blue-500 object-cover"
-                          onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22100%22 height=%22100%22%3E%3Ccircle cx=%2250%22 cy=%2250%22 r=%2250%22 fill=%22%233b82f6%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-family=%22Arial%22 font-size=%2236%22 fill=%22white%22 text-anchor=%22middle%22 dy=%22.3em%22%3E王%3C/text%3E%3C/svg%3E'"
-                  >
+    src="${GLOBAL_CONFIG.apiUrl}${member.img?.url}"
+    alt="${member.name}"
+    class="w-24 h-24 rounded-full border-4 border-blue-500 object-cover"
+    onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22100%22 height=%22100%22%3E%3Crect width=%22100%22 height=%22100%22 fill=%22%232b7fff%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-family=%22Arial%22 font-size=%2236%22 fill=%22white%22 text-anchor=%22middle%22 dy=%22.3em%22%3E${member.name.charAt(0)}%3C/text%3E%3C/svg%3E'"
+>
               </div>
               <h3 class="text-xl font-bold text-gray-900 mb-1">${member.name}</h3>
               <p class="text-emerald-800 font-medium mb-3">${member.post}</p>
@@ -1627,7 +1586,6 @@
         if (btn1) {
             btn1.innerHTML = resData.Banner.ctaButton1Label;
             btn1.href = resData.Banner.ctaButton1Link;
-            console.log('btn1 href', resData.Banner.ctaButton1Link);
         }
         if (btn2) {
             btn2.innerHTML = resData.Banner.ctaButton2Label;
@@ -1648,16 +1606,16 @@
         if (dataList && Array.isArray(dataList)) {
             dataList.forEach(solution => {
                 const card = `<article
-                                class="stage-card bg-white rounded-2xl shadow-lg overflow-hidden border-t-4 border-blue-500 hover:border-blue-600">
+                                class="stage-card bg-white rounded-2xl shadow-lg overflow-hidden border-t-4 border-${solution.color}-500 hover:border-${solution.color}-600">
                             <div class="p-6 lg:p-8">
                                 <div class="flex items-center justify-between mb-6">
                                     <div>
-                                        <span class="inline-block px-3 py-1.5 bg-blue-100 text-blue-800 rounded-full text-sm font-bold">${solution.phase}</span>
+                                        <span class="inline-block px-3 py-1.5 bg-${solution.color}-100 text-${solution.color}-800 rounded-full text-sm font-bold">${solution.phase}</span>
                                         <h3 class="text-2xl font-bold text-gray-900 mt-3">${solution.phaseText}</h3>
                                     </div>
-                                    <div class="w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center"
+                                    <div class="w-14 h-14 bg-${solution.color}-100 rounded-full flex items-center justify-center"
                                          aria-hidden="true">
-                                        <i class="fas fa-rocket text-2xl text-blue-600"></i>
+                                        <i class="fas ${solution.icon} text-2xl text-${solution.color}-600"></i>
                                     </div>
                                 </div>
                                 <p class="text-gray-500 text-sm mb-6 pb-6 border-b border-gray-100">${solution.subTitle}</p>
@@ -1667,7 +1625,7 @@
                                             <i class="fas fa-question-circle text-red-500 mt-1" aria-hidden="true"></i>
                                             <div class="flex-1">
                                                 <p class="text-gray-800 font-semibold mb-1">${item.request}</p>
-                                                <p class="text-blue-600 text-sm flex items-center gap-2">
+                                                <p class="text-${solution.color}-600 text-sm flex items-center gap-2">
                                                     <i class="fas fa-check-circle" aria-hidden="true"></i><span>${item.answer}</span>
                                                 </p>
                                             </div>
@@ -1680,7 +1638,7 @@
                                     <span class="dot"></span>
                                 </div>
                                 <a href="${solution.btn.link}"
-                                   class="block w-full mt-4 bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-semibold py-3 rounded-lg transition-all duration-300 shadow-md hover:shadow-lg text-center">
+                                   class="block w-full mt-4 bg-gradient-to-r from-${solution.color}-500 to-${solution.color}-600 hover:from-${solution.color}-600 hover:to-${solution.color}-700 text-white font-semibold py-3 rounded-lg transition-all duration-300 shadow-md hover:shadow-lg text-center">
                                     ${solution.btn.label}
                                 </a>
                             </div>
@@ -1745,6 +1703,7 @@
     function renderBisSecond(data) {
         const container = document.getElementById('home-business-second');
         if (!container) return;
+        container.innerHTML = '';
         if (data) {
             const card = `<div class="flex items-center gap-4 mb-6">
                         <div class="w-16 h-16 bg-emerald-600 rounded-full flex items-center justify-center">
@@ -1800,13 +1759,14 @@
     function renderAdvantageList(dataList) {
         const container = document.getElementById('home-advantages');
         if (!container) return;
+        container.innerHTML = '';
         if (dataList && Array.isArray(dataList)) {
             dataList.forEach(item => {
                 const card = `<article class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden">
                 <!-- 标题栏 -->
-                <div class="bg-blue-500 text-white p-4 rounded-t-xl">
+                <div class="bg-${item.color}-500 text-white p-4 rounded-t-xl">
                     <div class="flex items-center justify-center mb-4">
-                        <i class="fas fa-microchip text-4xl"></i>
+                        <i class="fas ${item.icon} text-4xl"></i>
                     </div>
                     <h3 class="text-xl font-bold text-center">${item.title}</h3>
                 </div>
@@ -1819,9 +1779,9 @@
                         <p>${item.desc}</p>
                     </div>
 
-                    <div class="mt-4 bg-blue-50 rounded-lg p-3">
+                    <div class="mt-4 bg-${item.color}-50 rounded-lg p-3">
                         <p class="font-semibold text-gray-800 text-sm">
-                            <i class="fas fa-star text-blue-500 mr-2"></i>
+                            <i class="fas fa-star text-${item.color}-500 mr-2"></i>
                             客户价值：${item.value}
                         </p>
                     </div>

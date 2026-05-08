@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_ai_go_page_applicables",
+  "info": {
+    "displayName": "applicable",
+    "icon": "cloud"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "list": {
+      "type": "component",
+      "component": "home-page.qa",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

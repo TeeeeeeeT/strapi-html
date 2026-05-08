@@ -1,0 +1,72 @@
+{
+  "kind": "singleType",
+  "collectionName": "global_growths",
+  "info": {
+    "singularName": "global-growth",
+    "pluralName": "global-growths",
+    "displayName": "成功案例-增长突破页 globalGrowth"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "stage_tag": {
+      "type": "string"
+    },
+    "industry_tag1": {
+      "type": "string"
+    },
+    "industry_tag2": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "cardList": {
+      "type": "json"
+    },
+    "customer_bg": {
+      "type": "string"
+    },
+    "challenge_title": {
+      "type": "string"
+    },
+    "challenges": {
+      "type": "json"
+    },
+    "turning_point_title": {
+      "type": "string"
+    },
+    "turning_point_content": {
+      "type": "string"
+    },
+    "diagnosis_items": {
+      "type": "json"
+    },
+    "solution_steps": {
+      "type": "json"
+    },
+    "key_factors": {
+      "type": "json"
+    },
+    "achievement_categories": {
+      "type": "json"
+    },
+    "quote_text": {
+      "type": "string"
+    },
+    "quote_author": {
+      "type": "string"
+    },
+    "insight_cards": {
+      "type": "json"
+    },
+    "core_values": {
+      "type": "json"
+    }
+  }
+}

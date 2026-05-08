@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_about_us_page_teams",
+  "info": {
+    "displayName": "team"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "desc": {
+      "type": "string"
+    },
+    "role_tags": {
+      "type": "json"
+    },
+    "team_members": {
+      "type": "json"
+    }
+  },
+  "config": {}
+}

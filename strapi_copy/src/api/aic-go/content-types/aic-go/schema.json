@@ -1,0 +1,50 @@
+{
+  "kind": "singleType",
+  "collectionName": "aic_gos",
+  "info": {
+    "singularName": "aic-go",
+    "pluralName": "aic-gos",
+    "displayName": "AIC-GO出海决策模型"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "header": {
+      "type": "component",
+      "component": "ai-go-page.header",
+      "repeatable": false
+    },
+    "definiton": {
+      "type": "component",
+      "component": "ai-go-page.definition",
+      "repeatable": false
+    },
+    "problemCards": {
+      "type": "component",
+      "component": "ai-go-page.problem-cards",
+      "repeatable": false
+    },
+    "value": {
+      "type": "component",
+      "component": "ai-go-page.value",
+      "repeatable": false
+    },
+    "contractTable": {
+      "type": "component",
+      "component": "ai-go-page.contract-table",
+      "repeatable": false
+    },
+    "applicable": {
+      "type": "component",
+      "component": "ai-go-page.applicable",
+      "repeatable": false
+    },
+    "summary": {
+      "type": "component",
+      "component": "ai-go-page.summary",
+      "repeatable": false
+    }
+  }
+}

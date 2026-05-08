@@ -1,0 +1,1588 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>免费AI出海可行性诊断 - 顺佳出海 Go Global Plus | 10分钟解锁专属出海方案</title>
+    <meta name="description"
+          content="顺佳出海提供免费AI出海可行性诊断，10分钟获取产品出海匹配度评分、高潜力市场推荐、风险规避清单。基于15年经验，覆盖30+国家，72小时内发送专属诊断报告。">
+    <meta name="keywords" content="顺佳出海,Go Global Plus,出海诊断,AI诊断,免费评估,出海可行性,市场分析,风险评估">
+    <link rel="canonical" href="https://www.goglobalplus.com/diagnosis-form">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="免费AI出海可行性诊断 - 顺佳出海 Go Global Plus">
+    <meta property="og:description" content="10分钟解锁专属出海方案，72小时内获取AI诊断报告">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.goglobalplus.com/diagnosis-form">
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "免费AI出海可行性诊断",
+            "description": "顺佳出海AI出海诊断表单，专业评估企业出海可行性",
+            "url": "https://www.goglobalplus.com/diagnosis-form",
+            "publisher": {
+                "@type": "Organization",
+                "name": "顺佳出海 Go Global Plus",
+                "logo": "https://www.goglobalplus.com/images/logo.png"
+            }
+        }
+    </script>
+    <script src="./globalConfig.js"></script>
+    <script src="./loadHeader.js"></script>
+
+    <link rel="stylesheet" href="./output.css">
+    <link rel="stylesheet" href="./header.css">
+    <link href="https://cdn.staticfile.org/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        /* CSS变量 - 统一颜色管理 */
+        :root {
+            --color-primary: #dc2626;
+            --color-primary-dark: #b91c1c;
+            --color-secondary: #065f46;
+            --color-accent: #3b82f6;
+            --color-success: #10b981;
+            --bg-gray: #f9fafb;
+            --text-primary: #111827;
+            --text-secondary: #4b5563;
+            --text-muted: #6b7280;
+            --border-light: #e5e7eb;
+        }
+
+        /* 全局字体 */
+        body {
+            font-family: Inter, "PingFang SC", "Microsoft YaHei", sans-serif;
+        }
+
+        /* 平滑滚动 */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* 自定义滚动条 */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #3b82f6, #10b981);
+            border-radius: 3px;
+        }
+
+        /* 动画定义 */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.6s ease-out backwards;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .slide-in {
+            animation: slideIn 0.4s ease-out;
+        }
+
+        /* 导航栏滚动效果 */
+        .navbar-scrolled {
+            background-color: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        /* 下拉菜单动画 */
+        .dropdown-menu {
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+        }
+
+        .group:hover .dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        /* 按钮点击反馈 */
+        .btn-click:active {
+            transform: scale(0.98);
+        }
+
+        /* 返回顶部按钮 */
+        .back-to-top {
+            position: fixed;
+            right: 24px;
+            bottom: 80px;
+            width: 48px;
+            height: 48px;
+            background-color: #dc2626;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 30;
+        }
+
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* 移动端诊断按钮 - 在当前页面隐藏 */
+        @media (max-width: 1024px) {
+            .mobile-float-btn {
+                display: none !important;
+            }
+        }
+
+        @media (min-width: 1025px) {
+            .mobile-float-btn {
+                display: none !important;
+            }
+        }
+
+        /* 进度条样式 */
+        .progress-bar {
+            height: 6px;
+            background: linear-gradient(90deg, #dc2626 0%, #dc2626 var(--progress, 0%), #e5e7eb var(--progress, 0%), #e5e7eb 100%);
+            border-radius: 3px;
+            transition: all 0.3s ease;
+        }
+
+        /* 步骤指示器 */
+        .step-indicator {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .step-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #e5e7eb;
+            transition: all 0.3s ease;
+        }
+
+        .step-dot.active {
+            background: #dc2626;
+            width: 24px;
+            border-radius: 6px;
+        }
+
+        .step-dot.completed {
+            background: #10b981;
+        }
+
+        /* 表单分步容器 */
+        .form-step {
+            display: none;
+        }
+
+        .form-step.active {
+            display: block;
+        }
+
+        /* 表单输入样式 */
+        .form-input, .form-select, .form-textarea {
+            width: 100%;
+            border: 2px solid #e5e7eb;
+            border-radius: 0.5rem;
+            padding: 0.75rem 1rem;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-input:focus, .form-select:focus, .form-textarea:focus {
+            border-color: #dc2626;
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.1);
+        }
+
+        /* 复选框样式 */
+        .custom-checkbox {
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            border: 2px solid #d1d5db;
+            border-radius: 4px;
+            cursor: pointer;
+            position: relative;
+            transition: all 0.2s ease;
+        }
+
+        .custom-checkbox:checked {
+            background: #dc2626;
+            border-color: #dc2626;
+        }
+
+        .custom-checkbox:checked::after {
+            content: '✓';
+            position: absolute;
+            color: white;
+            font-size: 14px;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        /* 单选框样式 */
+        .custom-radio {
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            border: 2px solid #d1d5db;
+            border-radius: 50%;
+            cursor: pointer;
+            position: relative;
+            transition: all 0.2s ease;
+        }
+
+        .custom-radio:checked {
+            border-color: #dc2626;
+        }
+
+        .custom-radio:checked::after {
+            content: '';
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: #dc2626;
+            border-radius: 50%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        /* 必填标记 */
+        .required {
+            color: #dc2626;
+            font-weight: bold;
+        }
+
+        /* 提示框样式 */
+        .hint-box {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            border-left: 4px solid #f59e0b;
+            padding: 0.75rem 1rem;
+            border-radius: 0.5rem;
+            font-size: 0.875rem;
+            color: #78350f;
+        }
+
+        /* 成功提示动画 */
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .success-toast {
+            animation: slideDown 0.3s ease-out;
+        }
+
+        /* 加载动画 */
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .spinner {
+            border: 3px solid #f3f4f6;
+            border-top-color: #dc2626;
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            animation: spin 0.6s linear infinite;
+        }
+
+        /* 新增：成功Modal动画 */
+        @keyframes modalFadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .modal-animate {
+            animation: modalFadeIn 0.3s ease-out;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50">
+<div id="header-container"></div>
+
+<!-- 页面主体内容 -->
+<main class="pt-20">
+
+    <!-- Banner区域 -->
+    <section class="bg-gradient-to-br from-red-600 via-red-700 to-rose-800 py-16 md:py-20 relative overflow-hidden">
+        <!-- 背景装饰 -->
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 right-0 w-96 h-96 bg-white rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 left-0 w-96 h-96 bg-yellow-300 rounded-full blur-3xl"></div>
+        </div>
+
+        <div id="banner-container" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!--
+                        &lt;!&ndash; 面包屑导航 &ndash;&gt;
+                        <nav class="flex items-center gap-2 text-sm text-red-100 mb-8 fade-in-up">
+                            <a href="/" class="hover:text-white transition-colors">首页</a>
+                            <i class="fas fa-chevron-right text-xs"></i>
+                            <span class="text-white font-medium">免费AI出海诊断</span>
+                        </nav>
+
+                        &lt;!&ndash; 标题区域 &ndash;&gt;
+                        <div class="text-center text-white fade-in-up" style="animation-delay: 0.2s;">
+                            <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full mb-6">
+                                <i class="fas fa-robot text-yellow-300"></i>
+                                <span class="text-sm font-medium">AI赋能 · 数据驱动 · 专业诊断</span>
+                            </div>
+
+                            <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-6">
+                                免费AI出海可行性诊断
+                            </h1>
+
+                            <p class="text-xl md:text-2xl text-red-100 mb-4">
+                                10分钟解锁专属出海方案
+                            </p>
+
+                            <p class="text-lg text-red-50 max-w-3xl mx-auto">
+                                填写即享：产品出海匹配度评分 + 高潜力市场推荐 + 风险规避清单<br>
+                                72小时内发送至您的邮箱，全程免费无广告
+                            </p>
+                        </div>
+
+                        &lt;!&ndash; 特色标签 &ndash;&gt;
+                        <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto fade-in-up"
+                             style="animation-delay: 0.4s;">
+                            <div class="bg-white/10 backdrop-blur-sm rounded-xl p-6 text-center border border-white/20">
+                                <i class="fas fa-database text-4xl text-yellow-300 mb-3"></i>
+                                <h3 class="text-white font-bold mb-2">全球数据支撑</h3>
+                                <p class="text-red-100 text-sm">覆盖90+国家市场数据</p>
+                            </div>
+                            <div class="bg-white/10 backdrop-blur-sm rounded-xl p-6 text-center border border-white/20">
+                                <i class="fas fa-brain text-4xl text-yellow-300 mb-3"></i>
+                                <h3 class="text-white font-bold mb-2">AI智能分析</h3>
+                                <p class="text-red-100 text-sm">10万+企业案例训练</p>
+                            </div>
+                            <div class="bg-white/10 backdrop-blur-sm rounded-xl p-6 text-center border border-white/20">
+                                <i class="fas fa-user-tie text-4xl text-yellow-300 mb-3"></i>
+                                <h3 class="text-white font-bold mb-2">专家人工校准</h3>
+                                <p class="text-red-100 text-sm">20+年出海经验把关</p>
+                            </div>
+                        </div>-->
+        </div>
+    </section>
+
+    <!-- 表单主体区域 -->
+    <section class="py-12 md:py-16 lg:py-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- 进度条 -->
+            <div class="mb-12 bg-white rounded-xl shadow-lg p-6">
+                <div class="flex items-center justify-between mb-4">
+                    <h3 class="text-lg font-bold text-gray-900">
+                        <span id="currentStepTitle">一、基础信息</span>
+                    </h3>
+                    <span class="text-sm text-gray-600">
+              <span id="currentStep">1</span> / 7
+            </span>
+                </div>
+
+                <!-- 进度条 -->
+                <div class="progress-bar mb-4" id="progressBar" style="--progress: 14.28%"></div>
+
+                <!-- 步骤指示器 -->
+                <div class="step-indicator">
+                    <div class="step-dot active" data-step="1"></div>
+                    <div class="step-dot" data-step="2"></div>
+                    <div class="step-dot" data-step="3"></div>
+                    <div class="step-dot" data-step="4"></div>
+                    <div class="step-dot" data-step="5"></div>
+                    <div class="step-dot" data-step="6"></div>
+                    <div class="step-dot" data-step="7"></div>
+                </div>
+
+                <!-- 自动保存提示 -->
+                <div class="mt-4 flex items-center gap-2 text-xs text-emerald-600">
+                    <i class="fas fa-check-circle"></i>
+                    <span id="autoSaveStatus">您的填写进度已自动保存</span>
+                </div>
+            </div>
+
+            <!-- 表单容器 -->
+            <form id="diagnosisForm" class="space-y-8">
+
+                <!-- 第1步：基础信息 -->
+                <div class="form-step active slide-in" data-step="1">
+                    <div class="bg-white rounded-xl shadow-lg p-8 space-y-6">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-3">
+                            <span class="w-10 h-10 bg-red-600 text-white rounded-full flex items-center justify-center font-bold">1</span>
+                            基础信息
+                        </h2>
+
+                        <!-- 问题1：公司名称 -->
+                        <div>
+                            <label class="block text-gray-900 font-medium mb-2">
+                                1️⃣ 公司名称 <span class="required">*</span>
+                            </label>
+                            <p class="text-sm text-gray-500 mb-3">用于生成专属诊断报告</p>
+                            <input
+                                    type="text"
+                                    name="company_name"
+                                    required
+                                    placeholder="请输入您的公司名称"
+                                    class="form-input"
+                            >
+                        </div>
+
+                        <!-- 问题2：职位/角色 -->
+                        <div>
+                            <label class="block text-gray-900 font-medium mb-2">
+                                2️⃣ 您的职位/角色 <span class="required">*</span>
+                            </label>
+                            <p class="text-sm text-gray-500 mb-3">用于生成专属诊断报告</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="radio" name="position" value="创始人/总经理/CEO" required
+                                           class="custom-radio">
+                                    <span class="text-gray-700">创始人/总经理/CEO</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="radio" name="position" value="市场/出海负责人" class="custom-radio">
+                                    <span class="text-gray-700">市场/出海负责人</span>
+                                </label>
+                                <div class="flex items-center gap-3">
+                                    <label class="flex items-center gap-3 cursor-pointer">
+                                        <input type="radio" name="position" value="其他" class="custom-radio"
+                                               id="positionOther">
+                                        <span class="text-gray-700">其他</span>
+                                    </label>
+                                    <input
+                                            type="text"
+                                            name="position_other"
+                                            placeholder="如运营总监、商务经理等"
+                                            class="form-input flex-1"
+                                            id="positionOtherInput"
+                                            disabled
+                                    >
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 问题3：公司规模 -->
+                        <div>
+                            <label class="block text-gray-900 font-medium mb-2">
+                                3️⃣ 公司规模 <span class="required">*</span>
+                            </label>
+                            <p class="text-sm text-gray-500 mb-3">用于生成专属诊断报告</p>
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                                <label class="flex items-center justify-center gap-2 p-4 border-2 border-gray-200 rounded-lg cursor-pointer hover:border-red-600 transition-all">
+                                    <input type="radio" name="company_size" value="1-10人" required
+                                           class="custom-radio">
+                                    <span class="text-gray-700">1–10人</span>
+                                </label>
+                                <label class="flex items-center justify-center gap-2 p-4 border-2 border-gray-200 rounded-lg cursor-pointer hover:border-red-600 transition-all">
+                                    <input type="radio" name="company_size" value="11-50人" class="custom-radio">
+                                    <span class="text-gray-700">11–50人</span>
+                                </label>
+                                <label class="flex items-center justify-center gap-2 p-4 border-2 border-gray-200 rounded-lg cursor-pointer hover:border-red-600 transition-all">
+                                    <input type="radio" name="company_size" value="51-200人" class="custom-radio">
+                                    <span class="text-gray-700">51–200人</span>
+                                </label>
+                                <label class="flex items-center justify-center gap-2 p-4 border-2 border-gray-200 rounded-lg cursor-pointer hover:border-red-600 transition-all">
+                                    <input type="radio" name="company_size" value="200人以上" class="custom-radio">
+                                    <span class="text-gray-700">200人以上</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- 问题4：报告接收邮箱 -->
+                        <div>
+                            <label class="block text-gray-900 font-medium mb-2">
+                                4️⃣ 报告接收邮箱 <span class="required">*</span>
+                            </label>
+                            <p class="text-sm text-gray-500 mb-3">诊断报告将在72小时内发送至此邮箱，全程免费无广告</p>
+                            <input
+                                    type="email"
+                                    name="email"
+                                    required
+                                    placeholder="请输入您的邮箱地址"
+                                    class="form-input"
+                            >
+                        </div>
+
+                        <!-- 问题5：联系电话 -->
+                        <div>
+                            <label class="block text-gray-900 font-medium mb-2">
+                                5️⃣ 联系电话
+                            </label>
+                            <p class="text-sm text-gray-500 mb-3">非必填，方便后续1对1深度沟通</p>
+                            <!-- 【修改处】添加 inputmode="numeric" 优化移动端键盘 -->
+                            <input
+                                    type="tel"
+                                    name="phone"
+                                    pattern="^1[3-9]\d{9}$"
+                                    placeholder="请输入您的手机号码"
+                                    class="form-input"
+                                    inputmode="numeric"
+                            >
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 第2步：产品与业务核心信息 -->
+                <div class="form-step" data-step="2">
+                    <div class="bg-white rounded-xl shadow-lg p-8 space-y-6">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-3">
+                            <span class="w-10 h-10 bg-red-600 text-white rounded-full flex items-center justify-center font-bold">2</span>
+                            产品与业务核心信息
+                        </h2>
+
+                        <div class="hint-box mb-6">
+                            <i class="fas fa-lightbulb mr-2"></i>
+                            精准填写将提升AI对海外市场匹配度的判断精度
+                        </div>
+
+                        <!-- 问题6：产品类型 -->
+                        <div>
+                            <label class="block text-gray-900 font-medium mb-2">
+                                6️⃣ 您的主要产品类型是？ <span class="required">*</span>
+                            </label>
+                            <div class="space-y-3">
+                                <label class="flex items-start gap-3 cursor-pointer p-4 border-2 border-gray-200 rounded-lg hover:border-red-600 transition-all">
+                                    <input type="radio" name="product_type" value="消费品" required
+                                           class="custom-radio mt-1">
+                                    <div>
+                                        <span class="text-gray-900 font-medium">消费品</span>
+                                        <p class="text-sm text-gray-500">如：美妆、家居、服饰、3C配件等</p>
+                                    </div>
+                                </label>
+                                <label class="flex items-start gap-3 cursor-pointer p-4 border-2 border-gray-200 rounded-lg hover:border-red-600 transition-all">
+                                    <input type="radio" name="product_type" value="工业/制造类产品"
+                                           class="custom-radio mt-1">
+                                    <div>
+                                        <span class="text-gray-900 font-medium">工业/制造类产品</span>
+                                        <p class="text-sm text-gray-500">如：设备整机、零部件、原材料等</p>
+                                    </div>
+                                </label>
+                                <label class="flex items-start gap-3 cursor-pointer p-4 border-2 border-gray-200 rounded-lg hover:border-red-600 transition-all">
+                                    <input type="radio" name="product_type" value="软件/SaaS/技术服务"
+                                           class="custom-radio mt-1">
+                                    <div>
+                                        <span class="text-gray-900 font-medium">软件/SaaS/技术服务</span>
+                                        <p class="text-sm text-gray-500">如：企业管理软件、营销工具、跨境服务等</p>
+                                    </div>
+                                </label>
+                                <div class="flex items-center gap-3 p-4 border-2 border-gray-200 rounded-lg">
+                                    <input type="radio" name="product_type" value="其他" class="custom-radio"
+                                           id="productTypeOther">
+                                    <span class="text-gray-900 font-medium">其他</span>
+                                    <input
+                                            type="text"
+                                            name="product_type_other"
+                                            placeholder="填写具体产品类型"
+                                            class="form-input flex-1"
+                                            id="productTypeOtherInput"
+                                            disabled
+                                    >
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 问题7：产品售价区间 -->
+                        <div>
+                            <label class="block text-gray-900 font-medium mb-2">
+                                7️⃣ 产品的主要售价区间（单价） <span class="required">*</span>
+                            </label>
+                            <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                                <label class="flex items-center justify-center gap-2 p-4 border-2 border-gray-200 rounded-lg cursor-pointer hover:border-red-600 transition-all">
+                                    <input type="radio" name="price_range" value="<USD 10" required
+                                           class="custom-radio">
+                                    <span class="text-gray-700">＜USD 10</span>
+                                </label>
+                                <label class="flex items-center justify-center gap-2 p-4 border-2 border-gray-200 rounded-lg cursor-pointer hover:border-red-600 transition-all">
+                                    <input type="radio" name="price_range" value="USD 10-50" class="custom-radio">
+                                    <span class="text-gray-700">USD 10–50</span>
+                                </label>
+                                <label class="flex items-center justify-center gap-2 p-4 border-2 border-gray-200 rounded-lg cursor-pointer hover:border-red-600 transition-all">
+                                    <input type="radio" name="price_range" value="USD 50-200" class="custom-radio">
+                                    <span class="text-gray-700">USD 50–200</span>
+                                </label>
+                                <label class="flex items-center justify-center gap-2 p-4 border-2 border-gray-200 rounded-lg cursor-pointer hover:border-red-600 transition-all">
+                                    <input type="radio" name="price_range" value="USD 200-1000" class="custom-radio">
+                                    <span class="text-gray-700">USD 200–1000</span>
+                                </label>
+                                <label class="flex items-center justify-center gap-2 p-4 border-2 border-gray-200 rounded-lg cursor-pointer hover:border-red-600 transition-all">
+                                    <input type="radio" name="price_range" value=">USD 1000" class="custom-radio">
+                                    <span class="text-gray-700">＞USD 1000</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 第3步：当前出海阶段与目标 -->
+                <div class="form-step" data-step="3">
+                    <div class="bg-white rounded-xl shadow-lg p-8 space-y-6">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-3">
+                            <span class="w-10 h-10 bg-red-600 text-white rounded-full flex items-center justify-center font-bold">3</span>
+                            当前出海阶段与目标
+                        </h2>
+
+                        <div class="hint-box mb-6">
+                            <i class="fas fa-lightbulb mr-2"></i>
+                            此信息将帮助我们聚焦您的核心需求（初步评估 vs 规模扩张）
+                        </div>
+
+                        <!-- 问题8：出海阶段 -->
+                        <div>
+                            <label class="block text-gray-900 font-medium mb-2">
+                                8️⃣ 您目前的出海阶段是？ <span class="required">*</span>
+                            </label>
+                            <div class="space-y-3">
+                                <label class="flex items-center gap-3 cursor-pointer p-4 border-2 border-gray-200 rounded-lg hover:border-red-600 transition-all">
+                                    <input type="radio" name="overseas_stage" value="尚未出海，正在评估可行性" required
+                                           class="custom-radio">
+                                    <span class="text-gray-700">尚未出海，正在评估可行性</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer p-4 border-2 border-gray-200 rounded-lg hover:border-red-600 transition-all">
+                                    <input type="radio" name="overseas_stage" value="已有初步尝试" class="custom-radio">
+                                    <span class="text-gray-700">已有初步尝试（如小批量试销、线上开店，效果一般）</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer p-4 border-2 border-gray-200 rounded-lg hover:border-red-600 transition-all">
+                                    <input type="radio" name="overseas_stage" value="已有稳定海外订单"
+                                           class="custom-radio">
+                                    <span class="text-gray-700">已有稳定海外订单，希望扩大规模/开拓新市场</span>
+                                </label>
+                                <div class="flex items-center gap-3 p-4 border-2 border-gray-200 rounded-lg">
+                                    <input type="radio" name="overseas_stage" value="其他" class="custom-radio"
+                                           id="stageOther">
+                                    <span class="text-gray-700">其他</span>
+                                    <input
+                                            type="text"
+                                            name="overseas_stage_other"
+                                            placeholder="填写具体情况"
+                                            class="form-input flex-1"
+                                            id="stageOtherInput"
+                                            disabled
+                                    >
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 问题9：目标国家/地区 -->
+                        <div>
+                            <label class="block text-gray-900 font-medium mb-2">
+                                9️⃣ 目前是否已有明确目标国家/地区？ <span class="required">*</span>
+                            </label>
+                            <div class="space-y-3">
+                                <label class="flex items-center gap-3 cursor-pointer p-4 border-2 border-gray-200 rounded-lg hover:border-red-600 transition-all">
+                                    <input type="radio" name="target_market" value="没有，希望通过诊断确定" required
+                                           class="custom-radio">
+                                    <span class="text-gray-700">没有，希望通过诊断确定高潜力市场</span>
+                                </label>
+                                <div class="flex items-start gap-3 p-4 border-2 border-gray-200 rounded-lg">
+                                    <input type="radio" name="target_market" value="有1-2个候选国家"
+                                           class="custom-radio mt-1" id="targetMarket1">
+                                    <div class="flex-1">
+                                        <span class="text-gray-700">有1–2个候选国家</span>
+                                        <input
+                                                type="text"
+                                                name="target_market_candidates"
+                                                placeholder="填写：如美国、东南亚、欧洲等"
+                                                class="form-input mt-2"
+                                                id="targetMarketCandidatesInput"
+                                                disabled
+                                        >
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-3 p-4 border-2 border-gray-200 rounded-lg">
+                                    <input type="radio" name="target_market" value="已确定目标国家"
+                                           class="custom-radio mt-1" id="targetMarket2">
+                                    <div class="flex-1">
+                                        <span class="text-gray-700">已确定目标国家</span>
+                                        <input
+                                                type="text"
+                                                name="target_market_confirmed"
+                                                placeholder="填写具体国家/地区"
+                                                class="form-input mt-2"
+                                                id="targetMarketConfirmedInput"
+                                                disabled
+                                        >
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 第4步：核心诉求与潜在顾虑 -->
+                <div class="form-step" data-step="4">
+                    <div class="bg-white rounded-xl shadow-lg p-8 space-y-6">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-3">
+                            <span class="w-10 h-10 bg-red-600 text-white rounded-full flex items-center justify-center font-bold">4</span>
+                            核心诉求与潜在顾虑
+                        </h2>
+
+                        <div class="hint-box mb-6">
+                            <i class="fas fa-lightbulb mr-2"></i>
+                            真实描述将帮助AI更精准识别风险点，给出针对性建议
+                        </div>
+
+                        <!-- 问题10：核心诉求 -->
+                        <div>
+                            <label class="block text-gray-900 font-medium mb-2">
+                                🔟 您最想通过本次AI诊断解决的问题是？ <span class="required">*</span>
+                            </label>
+                            <p class="text-sm text-gray-500 mb-3">可多选</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center gap-3 cursor-pointer p-4 border-2 border-gray-200 rounded-lg hover:border-red-600 transition-all">
+                                    <input type="checkbox" name="core_demands[]" value="判断产品是否真的适合出海"
+                                           class="custom-checkbox">
+                                    <span class="text-gray-700">判断产品是否真的适合出海</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer p-4 border-2 border-gray-200 rounded-lg hover:border-red-600 transition-all">
+                                    <input type="checkbox" name="core_demands[]" value="筛选最优进入国家/地区"
+                                           class="custom-checkbox">
+                                    <span class="text-gray-700">筛选最优进入国家/地区</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer p-4 border-2 border-gray-200 rounded-lg hover:border-red-600 transition-all">
+                                    <input type="checkbox" name="core_demands[]"
+                                           value="避免文化差异、定价策略、渠道选择等踩坑" class="custom-checkbox">
+                                    <span class="text-gray-700">避免文化差异、定价策略、渠道选择等踩坑</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer p-4 border-2 border-gray-200 rounded-lg hover:border-red-600 transition-all">
+                                    <input type="checkbox" name="core_demands[]" value="验证当前出海方向/方案是否正确"
+                                           class="custom-checkbox">
+                                    <span class="text-gray-700">验证当前出海方向/方案是否正确</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer p-4 border-2 border-gray-200 rounded-lg hover:border-red-600 transition-all">
+                                    <input type="checkbox" name="core_demands[]" value="为下一步投资/扩张提供数据支撑"
+                                           class="custom-checkbox">
+                                    <span class="text-gray-700">为下一步投资/扩张提供数据支撑</span>
+                                </label>
+                                <div class="flex items-center gap-3 p-4 border-2 border-gray-200 rounded-lg">
+                                    <input type="checkbox" name="core_demands[]" value="其他" class="custom-checkbox"
+                                           id="demandOther">
+                                    <span class="text-gray-700">其他</span>
+                                    <input
+                                            type="text"
+                                            name="core_demands_other"
+                                            placeholder="填写具体诉求"
+                                            class="form-input flex-1"
+                                            id="demandOtherInput"
+                                            disabled
+                                    >
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 问题11：担心的风险 -->
+                        <div>
+                            <label class="block text-gray-900 font-medium mb-2">
+                                1️⃣1️⃣ 如果不做这次评估，您最担心的出海风险是？ <span class="required">*</span>
+                            </label>
+                            <p class="text-sm text-gray-500 mb-3">必填，可具体描述</p>
+                            <div class="space-y-3 mb-4">
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" name="concerns[]" value="选错市场" class="custom-checkbox">
+                                    <span class="text-gray-700">选错市场</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" name="concerns[]" value="合规被罚" class="custom-checkbox">
+                                    <span class="text-gray-700">合规被罚</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" name="concerns[]" value="渠道烧钱" class="custom-checkbox">
+                                    <span class="text-gray-700">渠道烧钱</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" name="concerns[]" value="文化踩坑" class="custom-checkbox">
+                                    <span class="text-gray-700">文化踩坑</span>
+                                </label>
+                                <div class="flex items-center gap-3">
+                                    <input type="checkbox" name="concerns[]" value="其他" class="custom-checkbox"
+                                           id="concernOther">
+                                    <span class="text-gray-700">其他</span>
+                                    <input
+                                            type="text"
+                                            name="concerns_other"
+                                            placeholder="填写具体担忧"
+                                            class="form-input flex-1"
+                                            id="concernOtherInput"
+                                            disabled
+                                    >
+                                </div>
+                            </div>
+                            <textarea
+                                    name="risk_description"
+                                    rows="4"
+                                    required
+                                    placeholder="请具体描述您最担心的出海风险..."
+                                    class="form-textarea"
+                            ></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 第5步：出海执行规划 -->
+                <div class="form-step" data-step="5">
+                    <div class="bg-white rounded-xl shadow-lg p-8 space-y-6">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-3">
+                            <span class="w-10 h-10 bg-red-600 text-white rounded-full flex items-center justify-center font-bold">5</span>
+                            出海执行规划
+                        </h2>
+
+                        <div class="hint-box mb-6">
+                            <i class="fas fa-lightbulb mr-2"></i>
+                            此信息仅用于判断出海执行优先级，不影响诊断结果
+                        </div>
+
+                        <!-- 问题12：推进时间 -->
+                        <div>
+                            <label class="block text-gray-900 font-medium mb-2">
+                                1️⃣2️⃣ 若诊断结论为"出海机会大"，您预计多久内推进？ <span class="required">*</span>
+                            </label>
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                                <label class="flex items-center justify-center gap-2 p-4 border-2 border-gray-200 rounded-lg cursor-pointer hover:border-red-600 transition-all">
+                                    <input type="radio" name="timeline" value="1-3个月" required class="custom-radio">
+                                    <span class="text-gray-700">1–3个月</span>
+                                </label>
+                                <label class="flex items-center justify-center gap-2 p-4 border-2 border-gray-200 rounded-lg cursor-pointer hover:border-red-600 transition-all">
+                                    <input type="radio" name="timeline" value="3-6个月" class="custom-radio">
+                                    <span class="text-gray-700">3–6个月</span>
+                                </label>
+                                <label class="flex items-center justify-center gap-2 p-4 border-2 border-gray-200 rounded-lg cursor-pointer hover:border-red-600 transition-all">
+                                    <input type="radio" name="timeline" value="6个月以上" class="custom-radio">
+                                    <span class="text-gray-700">6个月以上</span>
+                                </label>
+                                <label class="flex items-center justify-center gap-2 p-4 border-2 border-gray-200 rounded-lg cursor-pointer hover:border-red-600 transition-all">
+                                    <input type="radio" name="timeline" value="仅了解，暂不确定" class="custom-radio">
+                                    <span class="text-gray-700">仅了解</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- 问题13：预算规划 -->
+                        <div>
+                            <label class="block text-gray-900 font-medium mb-2">
+                                1️⃣3️⃣ 您是否有出海相关预算规划？ <span class="required">*</span>
+                            </label>
+                            <p class="text-sm text-gray-500 mb-3">无需填写具体金额</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center gap-3 cursor-pointer p-4 border-2 border-gray-200 rounded-lg hover:border-red-600 transition-all">
+                                    <input type="radio" name="budget" value="已有明确预算" required
+                                           class="custom-radio">
+                                    <span class="text-gray-700">已有明确预算</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer p-4 border-2 border-gray-200 rounded-lg hover:border-red-600 transition-all">
+                                    <input type="radio" name="budget" value="有大致预算范围" class="custom-radio">
+                                    <span class="text-gray-700">有大致预算范围</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer p-4 border-2 border-gray-200 rounded-lg hover:border-red-600 transition-all">
+                                    <input type="radio" name="budget" value="尚未确定预算" class="custom-radio">
+                                    <span class="text-gray-700">尚未确定预算</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer p-4 border-2 border-gray-200 rounded-lg hover:border-red-600 transition-all">
+                                    <input type="radio" name="budget" value="暂无预算" class="custom-radio">
+                                    <span class="text-gray-700">暂无预算</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 第6步：补充说明与沟通共识 -->
+                <div class="form-step" data-step="6">
+                    <div class="bg-white rounded-xl shadow-lg p-8 space-y-6">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-3">
+                            <span class="w-10 h-10 bg-red-600 text-white rounded-full flex items-center justify-center font-bold">6</span>
+                            补充说明与沟通共识
+                        </h2>
+
+                        <!-- 问题14：额外需求补充 -->
+                        <div>
+                            <label class="block text-gray-900 font-medium mb-2">
+                                1️⃣4️⃣ 额外需求补充
+                            </label>
+                            <p class="text-sm text-gray-500 mb-3">
+                                若您有特定关注的市场（如小众国家）、渠道（如独立站、跨境电商平台）或政策需求，可在此填写（非必填）</p>
+                            <textarea
+                                    name="additional_needs"
+                                    rows="5"
+                                    placeholder="请填写您的额外需求或特殊关注点..."
+                                    class="form-textarea"
+                            ></textarea>
+                        </div>
+
+                        <!-- 问题15：接受诊断结论 -->
+                        <div>
+                            <label class="block text-gray-900 font-medium mb-2">
+                                1️⃣5️⃣ 您是否接受"暂不建议出海"的诊断结论？ <span class="required">*</span>
+                            </label>
+                            <div class="space-y-3">
+                                <label class="flex items-start gap-3 cursor-pointer p-4 border-2 border-gray-200 rounded-lg hover:border-emerald-600 transition-all">
+                                    <input type="radio" name="accept_negative" value="可以，真实判断比积极建议更重要"
+                                           required class="custom-radio mt-1">
+                                    <div>
+                                        <span class="text-gray-900 font-medium">可以，真实判断比"积极建议"更重要</span>
+                                        <p class="text-sm text-gray-500 mt-1">我们将基于客观数据给出最真实的评估</p>
+                                    </div>
+                                </label>
+                                <label class="flex items-start gap-3 cursor-pointer p-4 border-2 border-gray-200 rounded-lg hover:border-amber-600 transition-all">
+                                    <input type="radio" name="accept_negative" value="需要进一步讨论"
+                                           class="custom-radio mt-1">
+                                    <div>
+                                        <span class="text-gray-900 font-medium">需要进一步讨论，希望了解优化方向后再评估</span>
+                                        <p class="text-sm text-gray-500 mt-1">我们将提供优化建议和改进方向</p>
+                                    </div>
+                                </label>
+                                <label class="flex items-start gap-3 cursor-pointer p-4 border-2 border-gray-200 rounded-lg hover:border-gray-400 transition-all">
+                                    <input type="radio" name="accept_negative" value="只希望获得积极建议"
+                                           class="custom-radio mt-1">
+                                    <div>
+                                        <span class="text-gray-900 font-medium">只希望获得积极建议</span>
+                                        <p class="text-sm text-red-500 mt-1">
+                                            注意：将影响诊断报告的客观性，建议理性看待</p>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 第7步：提交前确认 -->
+                <div class="form-step" data-step="7">
+                    <div class="bg-white rounded-xl shadow-lg p-8 space-y-6">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-3">
+                            <span class="w-10 h-10 bg-red-600 text-white rounded-full flex items-center justify-center font-bold">7</span>
+                            提交前确认
+                        </h2>
+
+                        <!-- 温馨提示 -->
+                        <div class="bg-blue-50 border-l-4 border-blue-600 p-6 rounded-r-lg">
+                            <h3 class="text-lg font-bold text-gray-900 mb-3 flex items-center gap-2">
+                                <i class="fas fa-info-circle text-blue-600"></i>
+                                温馨提示
+                            </h3>
+                            <p class="text-gray-700 leading-relaxed mb-4">
+                                本次AI出海诊断基于全球市场数据、行业趋势及合规要求生成，核心目标是帮您<strong>"少走弯路、精准投入"</strong>，诊断结果可能包含风险提示或暂缓建议，全程坚持专业、客观、无套路。
+                            </p>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-check text-emerald-600 mt-1"></i>
+                                    <span>72小时内将AI诊断报告发送至您的邮箱</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-check text-emerald-600 mt-1"></i>
+                                    <span>全程免费，无广告，无推销</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-check text-emerald-600 mt-1"></i>
+                                    <span>您的信息将被严格保密</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-check text-emerald-600 mt-1"></i>
+                                    <span>可选择是否接受后续1对1深度沟通</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- 【修改处】新增：信任背书与安全标识 -->
+                        <div class="mb-6 space-y-4">
+                            <!-- 社会证明 -->
+                            <div class="flex items-center justify-center gap-2 text-gray-600 text-sm">
+                  <span class="inline-flex items-center gap-1 bg-emerald-50 text-emerald-700 px-3 py-1.5 rounded-full">
+                    <i class="fas fa-check-circle"></i>
+                    <span>已有 <strong class="text-emerald-800">316</strong> 家企业完成AI出海诊断</span>
+                  </span>
+                            </div>
+
+                            <!-- 安全标识 -->
+                            <div class="flex items-center justify-center gap-4 text-xs text-gray-500">
+                  <span class="flex items-center gap-1">
+                    <i class="fas fa-lock text-emerald-600"></i>
+                    SSL加密传输
+                  </span>
+                                <span class="flex items-center gap-1">
+                    <i class="fas fa-shield-alt text-emerald-600"></i>
+                    信息严格保密
+                  </span>
+                                <span class="flex items-center gap-1">
+                    <i class="fas fa-user-shield text-emerald-600"></i>
+                    隐私保护承诺
+                  </span>
+                            </div>
+                        </div>
+
+                        <!-- 同意条款 -->
+                        <div>
+                            <label class="flex items-start gap-3 cursor-pointer p-6 border-2 border-red-600 rounded-lg bg-red-50">
+                                <input type="checkbox" name="agree" required class="custom-checkbox mt-1">
+                                <div>
+                                    <span class="text-gray-900 font-medium text-lg">我已了解并接受以上说明，同意提交信息用于生成专属AI诊断报告</span>
+                                    <p class="text-sm text-gray-600 mt-2">
+                                        您的信息仅用于生成诊断报告，我们承诺严格保密</p>
+                                </div>
+                            </label>
+                        </div>
+
+                        <!-- 提交按钮 -->
+                        <div class="pt-4">
+                            <button
+                                    type="submit"
+                                    id="submitBtn"
+                                    class="w-full bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-bold py-4 rounded-lg transition-all shadow-lg btn-click text-lg flex items-center justify-center gap-3"
+                            >
+                                <i class="fas fa-paper-plane"></i>
+                                <span>立即提交，解锁免费AI诊断报告</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 导航按钮 -->
+                <div class="flex items-center justify-between mt-8">
+                    <button
+                            type="button"
+                            id="prevBtn"
+                            class="bg-gray-100 hover:bg-gray-200 text-gray-700 font-medium px-8 py-3 rounded-lg transition-all btn-click flex items-center gap-2"
+                            style="display: none;"
+                    >
+                        <i class="fas fa-chevron-left"></i>
+                        上一步
+                    </button>
+                    <button
+                            type="button"
+                            id="nextBtn"
+                            class="bg-red-600 hover:bg-red-700 text-white font-medium px-8 py-3 rounded-lg transition-all btn-click flex items-center gap-2 ml-auto"
+                    >
+                        下一步
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+
+            </form>
+
+        </div>
+    </section>
+
+</main>
+
+<div id="footer-container"></div>
+
+<!-- 返回顶部按钮 -->
+<div class="back-to-top" id="backToTop">
+    <i class="fas fa-arrow-up"></i>
+</div>
+
+<!-- 【修改处】替换为全屏居中成功Modal（含二次转化） -->
+<div id="successModal" class="hidden fixed inset-0 z-50 overflow-y-auto" aria-labelledby="modal-title" role="dialog"
+     aria-modal="true">
+    <!-- 背景遮罩 -->
+    <div class="fixed inset-0 bg-gray-900 bg-opacity-75 transition-opacity backdrop-blur-sm"
+         id="successModalOverlay"></div>
+
+    <div class="flex items-center justify-center min-h-screen pt-4 px-4 pb-20 text-center sm:block sm:p-0">
+        <span class="hidden sm:inline-block sm:align-middle sm:h-screen" aria-hidden="true">&#8203;</span>
+
+        <!-- Modal内容 -->
+        <div class="relative inline-block align-bottom bg-white rounded-2xl text-left overflow-hidden shadow-2xl transform transition-all sm:my-8 sm:align-middle sm:max-w-lg w-full modal-animate">
+            <!-- 顶部装饰条 -->
+            <div class="h-2 bg-gradient-to-r from-emerald-500 to-emerald-600"></div>
+
+            <div class="px-4 pt-6 pb-4 sm:p-6 sm:pb-4">
+                <div class="sm:flex sm:items-start">
+                    <div class="mx-auto flex-shrink-0 flex items-center justify-center h-16 w-16 rounded-full bg-emerald-100 sm:mx-0 sm:h-12 sm:w-12 mb-4 sm:mb-0">
+                        <i class="fas fa-check text-emerald-600 text-2xl"></i>
+                    </div>
+                    <div class="mt-3 text-center sm:mt-0 sm:ml-4 sm:text-left w-full">
+                        <h3 class="text-2xl leading-6 font-bold text-gray-900 mb-2" id="modal-title">
+                            提交成功！
+                        </h3>
+                        <div class="mt-2">
+                            <p class="text-sm text-gray-500 mb-4">
+                                AI诊断报告将在 <span class="font-semibold text-emerald-600">72小时内</span>
+                                发送至您的邮箱，请留意查收。
+                            </p>
+
+                            <!-- 二次转化区域 -->
+                            <div class="bg-gradient-to-br from-gray-50 to-gray-100 rounded-xl p-5 mt-4 border border-gray-200">
+                                <h4 class="text-sm font-bold text-gray-900 mb-3 flex items-center gap-2">
+                                    <i class="fas fa-gift text-red-500"></i>
+                                    获取专属出海顾问1对1解读
+                                </h4>
+                                <p class="text-xs text-gray-600 mb-4">
+                                    添加专属顾问微信，免费获取报告解读+定制出海策略建议（限时福利）
+                                </p>
+
+                                <!-- 微信二维码区域 -->
+                                <div class="flex flex-col items-center gap-3 mb-4">
+                                    <div class="bg-white p-3 rounded-lg shadow-sm border border-gray-200">
+                                        <div class="w-32 h-32 bg-gray-100 rounded-lg flex flex-col items-center justify-center text-gray-400">
+                                            <i class="fab fa-weixin text-4xl mb-1"></i>
+                                            <span class="text-xs">微信二维码</span>
+                                        </div>
+                                    </div>
+                                    <span class="text-sm font-medium text-gray-700">扫码添加微信：GoGlobalPlus</span>
+                                </div>
+
+                                <!-- 预约咨询按钮 -->
+                                <a href="#"
+                                   class="block w-full bg-red-600 hover:bg-red-700 text-white text-center font-semibold py-3 rounded-lg transition-all shadow-md mb-2">
+                                    <i class="fas fa-calendar-check mr-2"></i>
+                                    预约1对1咨询
+                                </a>
+                                <p class="text-xs text-center text-gray-500">
+                                    或拨打热线：+86-XXX-XXXX-XXXX
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 关闭按钮 -->
+            <div class="bg-gray-50 px-4 py-3 sm:px-6 sm:flex sm:flex-row-reverse">
+                <button type="button" id="closeSuccessModal"
+                        class="w-full inline-flex justify-center rounded-lg border border-gray-300 shadow-sm px-4 py-2 bg-white text-base font-medium text-gray-700 hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-emerald-500 sm:mt-0 sm:ml-3 sm:w-auto sm:text-sm transition-all">
+                    关闭
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- JavaScript -->
+<script>
+    // 当前步骤
+    let currentStep = 1;
+    const totalSteps = 7;
+
+    // DOM元素
+    const form = document.getElementById('diagnosisForm');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    const submitBtn = document.getElementById('submitBtn');
+    const progressBar = document.getElementById('progressBar');
+    const currentStepEl = document.getElementById('currentStep');
+    const currentStepTitle = document.getElementById('currentStepTitle');
+    const stepDots = document.querySelectorAll('.step-dot');
+    const formSteps = document.querySelectorAll('.form-step');
+    const autoSaveStatus = document.getElementById('autoSaveStatus');
+    // 【修改处】改为新的Modal
+    const successModal = document.getElementById('successModal');
+    const closeSuccessModal = document.getElementById('closeSuccessModal');
+    const successModalOverlay = document.getElementById('successModalOverlay');
+
+    // 步骤标题
+    const stepTitles = [
+        '一、基础信息',
+        '二、产品与业务核心信息',
+        '三、当前出海阶段与目标',
+        '四、核心诉求与潜在顾虑',
+        '五、出海执行规划',
+        '六、补充说明与沟通共识',
+        '七、提交前确认'
+    ];
+
+    // 显示指定步骤
+    function showStep(step) {
+        // 隐藏所有步骤
+        formSteps.forEach(s => s.classList.remove('active'));
+
+        // 显示当前步骤
+        const currentFormStep = document.querySelector(`.form-step[data-step="${step}"]`);
+        if (currentFormStep) {
+            currentFormStep.classList.add('active');
+            currentFormStep.classList.add('slide-in');
+        }
+
+        // 更新进度条
+        const progress = (step / totalSteps) * 100;
+        progressBar.style.setProperty('--progress', `${progress}%`);
+
+        // 更新步骤指示器
+        stepDots.forEach((dot, index) => {
+            dot.classList.remove('active', 'completed');
+            if (index + 1 < step) {
+                dot.classList.add('completed');
+            } else if (index + 1 === step) {
+                dot.classList.add('active');
+            }
+        });
+
+        // 更新步骤文本
+        currentStepEl.textContent = step;
+        currentStepTitle.textContent = stepTitles[step - 1];
+
+        // 更新按钮显示
+        prevBtn.style.display = step === 1 ? 'none' : 'flex';
+        nextBtn.style.display = step === totalSteps ? 'none' : 'flex';
+
+        // 滚动到顶部
+        window.scrollTo({top: 0, behavior: 'smooth'});
+
+        // 自动保存
+        saveFormData();
+    }
+
+    // 验证当前步骤
+    function validateCurrentStep() {
+        const currentFormStep = document.querySelector(`.form-step[data-step="${currentStep}"]`);
+        const requiredInputs = currentFormStep.querySelectorAll('[required]');
+
+        for (let input of requiredInputs) {
+            if (!input.value && input.type !== 'radio' && input.type !== 'checkbox') {
+                input.focus();
+                alert('请填写所有必填项');
+                return false;
+            }
+
+            // 验证单选框组
+            if (input.type === 'radio') {
+                const radioGroup = currentFormStep.querySelectorAll(`[name="${input.name}"]`);
+                const checked = Array.from(radioGroup).some(r => r.checked);
+                if (!checked) {
+                    alert('请选择一个选项');
+                    return false;
+                }
+            }
+        }
+
+        return true;
+    }
+
+    // 下一步
+    nextBtn.addEventListener('click', () => {
+        if (validateCurrentStep()) {
+            if (currentStep < totalSteps) {
+                currentStep++;
+                showStep(currentStep);
+            }
+        }
+    });
+
+    // 上一步
+    prevBtn.addEventListener('click', () => {
+        if (currentStep > 1) {
+            currentStep--;
+            showStep(currentStep);
+        }
+    });
+
+    // 自动保存到 localStorage
+    function saveFormData() {
+        const formData = new FormData(form);
+        const data = {};
+
+        for (let [key, value] of formData.entries()) {
+            if (data[key]) {
+                if (Array.isArray(data[key])) {
+                    data[key].push(value);
+                } else {
+                    data[key] = [data[key], value];
+                }
+            } else {
+                data[key] = value;
+            }
+        }
+
+        localStorage.setItem('diagnosisFormData', JSON.stringify(data));
+        localStorage.setItem('diagnosisFormStep', currentStep);
+
+        // 更新保存状态
+        const now = new Date();
+        autoSaveStatus.innerHTML = `<i class="fas fa-check-circle"></i> 已自动保存于 ${now.toLocaleTimeString()}`;
+    }
+
+    // 恢复表单数据
+    function restoreFormData() {
+        const savedData = localStorage.getItem('diagnosisFormData');
+        const savedStep = localStorage.getItem('diagnosisFormStep');
+
+        if (savedData) {
+            const data = JSON.parse(savedData);
+
+            for (let key in data) {
+                const input = form.querySelector(`[name="${key}"]`);
+                if (input) {
+                    if (input.type === 'radio' || input.type === 'checkbox') {
+                        const inputs = form.querySelectorAll(`[name="${key}"]`);
+                        const values = Array.isArray(data[key]) ? data[key] : [data[key]];
+                        inputs.forEach(i => {
+                            if (values.includes(i.value)) {
+                                i.checked = true;
+                            }
+                        });
+                    } else {
+                        input.value = data[key];
+                    }
+                }
+            }
+        }
+
+        if (savedStep) {
+            currentStep = parseInt(savedStep);
+            showStep(currentStep);
+        }
+    }
+
+    // 表单提交
+    form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        if (!validateCurrentStep()) {
+            return;
+        }
+
+        // 禁用提交按钮
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = `
+        <div class="spinner"></div>
+        <span>提交中...</span>
+      `;
+
+        // 收集表单数据
+        const formData = new FormData(form);
+        const data = {};
+
+        for (let [key, value] of formData.entries()) {
+            if (data[key]) {
+                if (Array.isArray(data[key])) {
+                    data[key].push(value);
+                } else {
+                    data[key] = [data[key], value];
+                }
+            } else {
+                data[key] = value;
+            }
+        }
+
+        console.log('提交的表单数据：', data);
+
+        // 模拟提交
+        setTimeout(() => {
+            // 清除保存的数据
+            localStorage.removeItem('diagnosisFormData');
+            localStorage.removeItem('diagnosisFormStep');
+
+            // 【修改处】显示成功Modal（替代原有的Toast）
+            successModal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden'; // 防止背景滚动
+
+            // 重置表单
+            form.reset();
+            currentStep = 1;
+            showStep(1);
+
+            // 恢复提交按钮
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = `
+          <i class="fas fa-paper-plane"></i>
+          <span>立即提交，解锁免费AI诊断报告</span>
+        `;
+        }, 2000);
+    });
+
+    // 【新增】关闭Modal事件
+    closeSuccessModal.addEventListener('click', () => {
+        successModal.classList.add('hidden');
+        document.body.style.overflow = '';
+    });
+
+    // 【新增】点击遮罩关闭Modal
+    successModalOverlay.addEventListener('click', () => {
+        successModal.classList.add('hidden');
+        document.body.style.overflow = '';
+    });
+
+    // 【新增】ESC键关闭Modal
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !successModal.classList.contains('hidden')) {
+            successModal.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+    });
+
+    // 监听表单输入变化，自动保存
+    form.addEventListener('change', saveFormData);
+    form.addEventListener('input', saveFormData);
+
+    // 页面加载时恢复数据
+    window.addEventListener('load', () => {
+        restoreFormData();
+    });
+
+    // 返回顶部按钮
+    const backToTop = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 500) {
+            backToTop.classList.add('show');
+        } else {
+            backToTop.classList.remove('show');
+        }
+    });
+    backToTop.addEventListener('click', () => {
+        window.scrollTo({top: 0, behavior: 'smooth'});
+    });
+
+    // 条件输入框启用/禁用
+    // 职位"其他"选项
+    document.getElementById('positionOther').addEventListener('change', function () {
+        document.getElementById('positionOtherInput').disabled = !this.checked;
+        if (this.checked) {
+            document.getElementById('positionOtherInput').focus();
+        }
+    });
+
+    // 产品类型"其他"选项
+    document.getElementById('productTypeOther').addEventListener('change', function () {
+        document.getElementById('productTypeOtherInput').disabled = !this.checked;
+        if (this.checked) {
+            document.getElementById('productTypeOtherInput').focus();
+        }
+    });
+
+    // 出海阶段"其他"选项
+    document.getElementById('stageOther').addEventListener('change', function () {
+        document.getElementById('stageOtherInput').disabled = !this.checked;
+        if (this.checked) {
+            document.getElementById('stageOtherInput').focus();
+        }
+    });
+
+    // 目标市场选项
+    document.getElementById('targetMarket1').addEventListener('change', function () {
+        document.getElementById('targetMarketCandidatesInput').disabled = !this.checked;
+        if (this.checked) {
+            document.getElementById('targetMarketCandidatesInput').focus();
+        }
+    });
+
+    document.getElementById('targetMarket2').addEventListener('change', function () {
+        document.getElementById('targetMarketConfirmedInput').disabled = !this.checked;
+        if (this.checked) {
+            document.getElementById('targetMarketConfirmedInput').focus();
+        }
+    });
+
+    // 核心诉求"其他"选项
+    document.getElementById('demandOther').addEventListener('change', function () {
+        document.getElementById('demandOtherInput').disabled = !this.checked;
+        if (this.checked) {
+            document.getElementById('demandOtherInput').focus();
+        }
+    });
+
+    // 担心的风险"其他"选项
+    document.getElementById('concernOther').addEventListener('change', function () {
+        document.getElementById('concernOtherInput').disabled = !this.checked;
+        if (this.checked) {
+            document.getElementById('concernOtherInput').focus();
+        }
+    });
+
+    function fetchCmsConfig() {
+        const token = getGlobalToken();
+        // 使用获取到的令牌来请求受保护的API
+        fetch(`${GLOBAL_CONFIG.apiUrl}/api/diagnosis?populate=*`, {
+            headers: {
+                'Authorization': `bearer ${token}`
+            }
+        })
+            .then(response => response.json())
+            .then(data => {
+                renderMainMessage(data.data);
+            })
+            .catch(error => {
+                console.error('请求失败:', error);
+            });
+    }
+
+    fetchCmsConfig();
+
+    function renderMainMessage(data) {
+        const container = document.getElementById('banner-container');
+        if (!container) return;
+        container.innerHTML = `<nav class="flex items-center gap-2 text-sm text-red-100 mb-8 fade-in-up">
+                <a href="/" class="hover:text-white transition-colors">首页</a>
+                <i class="fas fa-chevron-right text-xs"></i>
+                <span class="text-white font-medium">免费AI出海诊断</span>
+            </nav>
+
+
+        <div class="text-center text-white fade-in-up" style="animation-delay: 0.2s;">
+        <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full mb-6">
+        <i class="fas fa-robot text-yellow-300"></i>
+        <span class="text-sm font-medium">${data.banner_badge_text}</span>
+        </div>
+
+        <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-6">
+            ${data.banner_title}
+        </h1>
+
+        <p class="text-xl md:text-2xl text-red-100 mb-4">
+            ${data.subtitle}
+        </p>
+
+        <p class="text-lg text-red-50 max-w-3xl mx-auto">
+            ${data.banner_desc_line1}<br>
+            ${data.banner_desc_line2}
+        </p>
+        </div>
+
+
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto fade-in-up"
+        style="animation-delay: 0.4s;">
+            ${data.cardConfig.map(item => `
+            <div class="bg-white/10 backdrop-blur-sm rounded-xl p-6 text-center border border-white/20">
+                <i class="fas ${item.icon} text-4xl text-yellow-300 mb-3"></i>
+                <h3 class="text-white font-bold mb-2">${item.title}</h3>
+                <p class="text-red-100 text-sm">${item.description}覆盖90+国家市场数据</p>
+            </div>`).join('')}
+        </div>`;
+    }
+</script>
+</body>
+</html>

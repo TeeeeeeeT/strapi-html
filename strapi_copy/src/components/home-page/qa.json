@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_home_page_qas",
+  "info": {
+    "displayName": "QA",
+    "icon": "clock"
+  },
+  "options": {},
+  "attributes": {
+    "request": {
+      "type": "string"
+    },
+    "answer": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

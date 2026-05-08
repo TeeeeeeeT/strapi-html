@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_about_us_page_advantages",
+  "info": {
+    "displayName": "advantages"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "cards": {
+      "type": "json"
+    }
+  },
+  "config": {}
+}

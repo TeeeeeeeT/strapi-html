@@ -16,6 +16,11 @@
       "component": "home-page.banner",
       "repeatable": false
     },
+    "solutionList": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::home-solution.home-solution"
+    },
     "success_cases": {
       "type": "relation",
       "relation": "oneToMany",
@@ -35,11 +40,6 @@
       "type": "relation",
       "relation": "oneToMany",
       "target": "api::home-member.home-member"
-    },
-    "solutionList": {
-      "type": "relation",
-      "relation": "oneToMany",
-      "target": "api::home-solution.home-solution"
     },
     "businessFirst": {
       "type": "component",

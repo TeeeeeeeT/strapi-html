@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_ai_plus_page_customer_values",
+  "info": {
+    "displayName": "customerValue"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "cardList": {
+      "type": "component",
+      "component": "home-page.qa",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

@@ -1,5 +1,6 @@
 window.GLOBAL_CONFIG = {
     apiUrl: 'http://localhost:1337', // 替换为您的API基础URL
+    // apiUrl: 'http://8.134.23.35:1337',
 };
 
 // 设置全局token

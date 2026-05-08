@@ -31,6 +31,9 @@
     },
     "feedbackAuthor": {
       "type": "string"
+    },
+    "color": {
+      "type": "string"
     }
   }
 }

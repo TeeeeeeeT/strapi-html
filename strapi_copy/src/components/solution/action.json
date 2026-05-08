@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_solution_actions",
+  "info": {
+    "displayName": "action"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "aLink": {
+      "type": "component",
+      "component": "ui.link-button",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

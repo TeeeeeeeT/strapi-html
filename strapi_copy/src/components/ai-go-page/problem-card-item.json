@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_ai_go_page_problem_card_items",
+  "info": {
+    "displayName": "problemCardItem"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "supplement": {
+      "type": "string"
+    },
+    "desc": {
+      "type": "string"
+    },
+    "buttonLabel": {
+      "type": "string"
+    },
+    "list": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

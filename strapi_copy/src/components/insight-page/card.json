@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_insight_page_cards",
+  "info": {
+    "displayName": "card"
+  },
+  "options": {},
+  "attributes": {
+    "related_article_id": {
+      "type": "string"
+    },
+    "insight_enabled": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "config": {}
+}

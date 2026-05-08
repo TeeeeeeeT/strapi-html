@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_home_page_business_seconds",
+  "info": {
+    "displayName": "businessSecond",
+    "icon": "code"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "target": {
+      "type": "json"
+    },
+    "coreServe": {
+      "type": "json"
+    },
+    "coreRelation": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

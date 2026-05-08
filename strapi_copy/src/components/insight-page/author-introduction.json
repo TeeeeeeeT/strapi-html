@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_insight_page_author_introductions",
+  "info": {
+    "displayName": "author_introduction"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "desc": {
+      "type": "string"
+    },
+    "publication_quantity": {
+      "type": "integer"
+    }
+  },
+  "config": {}
+}

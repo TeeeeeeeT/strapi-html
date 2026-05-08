@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>出海全阶段痛点解决方案 - 顺佳出海 Go Global Plus | 精准破局·全程护航</title>
+    <meta name="description"
+          content="覆盖0→1/1→10/10→100出海阶段难题，AI辅助+全程陪跑，拒绝纸上谈兵。顺佳出海15年经验，30+国资源，已助力50+企业成功出海。">
+    <meta name="keywords"
+          content="顺佳出海,Go Global Plus,出海痛点解决方案,企业出海咨询,出海阶段难题,外贸流程指导,国际市场拓展">
+    <link rel="canonical" href="https://www.goglobalplus.com/solutions/pain-points">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="出海全阶段痛点解决方案 - 顺佳出海 Go Global Plus">
+    <meta property="og:description" content="覆盖0→1/1→10/10→100出海阶段难题，AI辅助+全程陪跑，拒绝纸上谈兵">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.goglobalplus.com/solutions/pain-points">
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "出海全阶段痛点解决方案",
+            "description": "覆盖0→1/1→10/10→100出海阶段难题，AI辅助+全程陪跑，拒绝纸上谈兵，已助力50+企业成功出海",
+            "provider": {
+                "@type": "Organization",
+                "name": "顺佳出海 Go Global Plus",
+                "url": "https://www.goglobalplus.com"
+            },
+            "serviceType": "出海痛点解决、市场调研、合规指导、渠道拓展、品牌建设",
+            "audience": {
+                "@type": "Audience",
+                "audienceType": "准备出海企业、成长型出海企业、行业领袖企业"
+            },
+            "areaServed": [
+                "东南亚",
+                "澳洲",
+                "北美",
+                "欧洲",
+                "中东"
+            ],
+            "keywords": "出海痛点解决方案,企业出海咨询,出海阶段难题,外贸流程指导,国际市场拓展"
+        }
+    </script>
+    <script src="./globalConfig.js"></script>
+    <script src="./loadHeader.js"></script>
+
+    <!-- External Resources -->
+    <link rel="stylesheet" href="./output.css">
+    <link rel="stylesheet" href="./header.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Custom Styles -->
+    <style>
+        /* ===== CSS变量 - 统一颜色管理 ===== */
+        :root {
+            --color-primary: #dc2626;
+            --color-primary-dark: #b91c1c;
+            --color-secondary: #065f46;
+            --color-accent: #3b82f6;
+            --color-success: #10b981;
+            --bg-gray: #f9fafb;
+            --text-primary: #111827;
+            --text-secondary: #4b5563;
+            --text-muted: #6b7280;
+            --border-light: #e5e7eb;
+        }
+
+        /* ===== 基础重置 ===== */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Inter, "PingFang SC", "Microsoft YaHei", sans-serif;
+        }
+
+        /* ===== 自定义滚动条 ===== */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #3b82f6, #10b981);
+            border-radius: 3px;
+        }
+
+        /* ===== 动画定义 ===== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.6s ease-out backwards;
+        }
+
+        /* ===== 导航栏滚动效果 ===== */
+        .navbar-scrolled {
+            background-color: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        /* ===== 卡片悬停效果 ===== */
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        /* ===== 按钮点击反馈 ===== */
+        .btn-click:active {
+            transform: scale(0.98);
+        }
+
+        /* ===== 返回顶部按钮 ===== */
+        .back-to-top {
+            position: fixed;
+            right: 24px;
+            bottom: 80px;
+            width: 48px;
+            height: 48px;
+            background-color: #dc2626;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 30;
+        }
+
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background-color: var(--color-primary-dark);
+            transform: translateY(-3px);
+        }
+
+        /* ===== 下拉菜单动画 ===== */
+        .dropdown-menu {
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+        }
+
+        .group:hover .dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        /* ===== Hero Banner 背景图样式 ===== */
+        .hero-banner {
+            position: relative;
+            background-image: url('questions-answers.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        /* 遮罩层已移除 - 直接显示背景图 */
+
+        /* 文字内容置顶 */
+        .hero-banner .relative-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        /* 移动端适配 */
+        @media (max-width: 768px) {
+            .hero-banner {
+                background-position: center;
+            }
+        }
+
+        /* ===== 面包屑导航 ===== */
+        .breadcrumb-nav {
+            background-color: #f3f4f6;
+            padding: 12px 0;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .breadcrumb-list {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .breadcrumb-item {
+            font-size: 14px;
+        }
+
+        .breadcrumb-link {
+            color: #6b7280;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .breadcrumb-link:hover {
+            color: #dc2626;
+        }
+
+        .breadcrumb-separator {
+            color: #9ca3af;
+            margin: 0 10px;
+            font-size: 10px;
+        }
+
+        .breadcrumb-item.active {
+            color: #111827;
+            font-weight: 500;
+        }
+
+        /* 移动端隐藏面包屑 */
+        @media (max-width: 768px) {
+            .breadcrumb-nav {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+<!-- 导航栏 -->
+<div id="header-container"></div>
+
+<!-- 主内容区（添加顶部间距以避免被固定导航遮挡） -->
+<main class="pt-20">
+    <!-- 面包屑导航 -->
+    <nav class="breadcrumb-nav" aria-label="面包屑导航">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <ol class="breadcrumb-list" itemscope itemtype="https://schema.org/BreadcrumbList">
+                <li class="breadcrumb-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <a href="/" class="breadcrumb-link" itemprop="item">
+                        <span itemprop="name">首页</span>
+                    </a>
+                    <meta itemprop="position" content="1"/>
+                </li>
+                <li class="breadcrumb-separator">
+                    <i class="fas fa-chevron-right"></i>
+                </li>
+                <li class="breadcrumb-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <a href="/solutions" class="breadcrumb-link" itemprop="item">
+                        <span itemprop="name">出海解决方案</span>
+                    </a>
+                    <meta itemprop="position" content="2"/>
+                </li>
+                <li class="breadcrumb-separator">
+                    <i class="fas fa-chevron-right"></i>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page" itemprop="itemListElement" itemscope
+                    itemtype="https://schema.org/ListItem">
+                    <span itemprop="name">出海痛点&解决方案</span>
+                    <meta itemprop="position" content="3"/>
+                </li>
+            </ol>
+        </div>
+    </nav>
+
+    <section class="hero-banner py-20 md:py-28 lg:py-64">
+        <div id="solution-page-header"
+             class="relative-content max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center"></div>
+    </section>
+
+    <!-- 核心总述 -->
+    <section class="py-16 md:py-20 bg-white">
+        <div id="solution-page-keyPoint" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"></div>
+    </section>
+
+    <!-- 分割线 -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="h-px bg-gradient-to-r from-transparent via-gray-300 to-transparent my-12"></div>
+    </div>
+
+    <!-- 三大阶段卡片区 -->
+    <section class="py-16 md:py-20 bg-gray-50">
+        <div id="solution-page-stageCards" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"></div>
+    </section>
+
+    <!-- CTA 行动号召区域（替代表单） -->
+    <section class="py-16 md:py-20 bg-gradient-to-r from-red-600 to-orange-600">
+        <div id="solution-page-action" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center"></div>
+    </section>
+
+</main>
+
+<!-- 页脚 -->
+<div id="footer-container"></div>
+
+<!-- 返回顶部按钮 -->
+<button id="back-to-top" class="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
+        aria-label="返回顶部">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- JavaScript 交互逻辑 -->
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+<script>
+    function fetchProtectedApi() {
+        const token = getGlobalToken();
+        // 使用获取到的令牌来请求受保护的API
+        fetch(`${GLOBAL_CONFIG.apiUrl}/api/solution?populate[header][populate]=*&populate[keyPoint][populate]=*&populate[stageCards][populate]=*&populate[action][populate]=*`, {
+            headers: {
+                'Authorization': `bearer ${token}`
+            }
+        })
+            .then(response => response.json())
+            .then(data => {
+                const resData = data.data;
+                renderHeader(resData['header']);
+                renderKeyPoint(resData['keyPoint']);
+                renderStageCards(resData['stageCards']);
+                renderAction(resData['action']);
+            })
+            .catch(error => {
+                console.error('请求失败:', error);
+            });
+    }
+
+    fetchProtectedApi()
+
+    function renderHeader(data) {
+        const container = document.getElementById('solution-page-header');
+        if (!container) return;
+        container.innerHTML = `<h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6 fade-in-up drop-shadow-lg">
+                ${data.title}
+            </h1>
+            <p class="text-lg md:text-xl text-gray-600 mb-8 max-w-3xl mx-auto leading-relaxed fade-in-up drop-shadow-md">
+                ${data.subTitle}
+            </p>
+            <a href="/contact"
+               class="btn-click inline-flex items-center justify-center bg-red-600 hover:bg-red-700 text-white px-8 py-4 rounded-xl font-bold transition-all shadow-lg hover:shadow-xl text-lg">
+                ${data.linkBtn.label}
+                <i class="fas fa-arrow-right ml-2"></i>
+            </a>`;
+    }
+
+    function renderKeyPoint(data) {
+        const container = document.getElementById('solution-page-keyPoint');
+        if (!container) return;
+        container.innerHTML = `<h2 class="text-2xl md:text-3xl font-bold mb-6 text-gray-900">${data.title}</h2>
+            <div class="bg-gradient-to-br from-white to-gray-50 rounded-2xl p-6 md:p-8 shadow-lg border border-gray-100">
+                ${data.firstDesc ? data.firstDesc : ''}
+                ${data.secondDesc ? data.secondDesc : ''}
+            </div>`
+    }
+
+    function renderStageCards(data) {
+        const container = document.getElementById('solution-page-stageCards');
+        if (!container) return;
+        container.innerHTML = ` <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold mb-12 text-gray-900 text-center">
+                ${data.title}
+            </h2>
+
+            <div class="space-y-8">
+                <!-- 阶段一：出海新手（0→1） -->
+                ${data.firstContent ? data.firstContent : ''}
+                ${data.secondContent ? data.secondContent : ''}
+                ${data.thirdContent ? data.thirdContent : ''}
+            </div>`
+    }
+
+    function renderAction(data) {
+        const container = document.getElementById('solution-page-action');
+        if (!container) return;
+        container.innerHTML = `<h2 class="text-2xl md:text-3xl lg:text-4xl font-bold mb-4 text-white">
+                ${data.title}
+            </h2>
+            <p class="text-lg md:text-xl text-white/90 mb-8 max-w-3xl mx-auto leading-relaxed">
+                ${data.subTitle}
+            </p>
+            <a href="/contact"
+               class="btn-click inline-flex items-center justify-center bg-white text-red-600 hover:bg-gray-100 px-8 py-4 rounded-xl font-bold transition-all shadow-lg hover:shadow-xl text-lg">
+                ${data.aLink.label}
+                <i class="fas fa-arrow-right ml-2"></i>
+            </a>`
+    }
+
+
+    // ===== 防抖函数（性能优化） =====
+    function debounce(func, wait) {
+        let timeout;
+        return function executedFunction(...args) {
+            clearTimeout(timeout);
+            timeout = setTimeout(() => func.apply(this, args), wait);
+        };
+    }
+
+    // ===== 导航栏滚动效果 =====
+    window.addEventListener('scroll', debounce(function () {
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('back-to-top');
+
+        // 导航栏背景切换
+        if (window.scrollY > 50) {
+            navbar.classList.add('navbar-scrolled');
+        } else {
+            navbar.classList.remove('navbar-scrolled');
+        }
+
+        // 返回顶部按钮显示/隐藏
+        if (window.scrollY > 300) {
+            backToTop.classList.add('show');
+        } else {
+            backToTop.classList.remove('show');
+        }
+    }, 100));
+
+    // ===== 移动端菜单切换 =====
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', function () {
+            const icon = this.querySelector('i');
+            mobileMenu.classList.toggle('hidden');
+
+            // 切换图标和aria-expanded状态
+            if (mobileMenu.classList.contains('hidden')) {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+                this.setAttribute('aria-expanded', 'false');
+            } else {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+                this.setAttribute('aria-expanded', 'true');
+            }
+        });
+    }
+
+    // ===== 锚点平滑滚动 =====
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            const href = this.getAttribute('href');
+
+            // 跳过空锚点
+            if (href === '#' || href === '#!') return;
+
+            e.preventDefault();
+            const target = document.querySelector(href);
+
+            if (target) {
+                const offsetTop = target.offsetTop - 100; // 导航栏高度偏移
+                window.scrollTo({
+                    top: offsetTop,
+                    behavior: 'smooth'
+                });
+
+                // 关闭移动端菜单
+                if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                    const icon = mobileMenuBtn.querySelector('i');
+                    if (icon) {
+                        icon.classList.remove('fa-times');
+                        icon.classList.add('fa-bars');
+                    }
+                    mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                }
+            }
+        });
+    });
+
+    // ===== 入场动画观察器 =====
+    const fadeElements = document.querySelectorAll('.fade-in-up');
+
+    if (fadeElements.length > 0) {
+        const fadeObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                    fadeObserver.unobserve(entry.target);
+                }
+            });
+        }, {threshold: 0.1});
+
+        fadeElements.forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+            fadeObserver.observe(el);
+        });
+    }
+</script>
+
+</body>
+</html>

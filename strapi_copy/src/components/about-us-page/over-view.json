@@ -1,0 +1,44 @@
+{
+  "collectionName": "components_about_us_page_over_views",
+  "info": {
+    "displayName": "overView"
+  },
+  "options": {},
+  "attributes": {
+    "main_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "brand_cn": {
+      "type": "string"
+    },
+    "brand_en": {
+      "type": "string"
+    },
+    "caption": {
+      "type": "string"
+    },
+    "badge_number": {
+      "type": "string"
+    },
+    "badge_label": {
+      "type": "string"
+    },
+    "overview_title": {
+      "type": "string"
+    },
+    "overview_subtitle": {
+      "type": "string"
+    },
+    "overview_info_items": {
+      "type": "json"
+    },
+    "overview_stats": {
+      "type": "json"
+    }
+  },
+  "config": {}
+}

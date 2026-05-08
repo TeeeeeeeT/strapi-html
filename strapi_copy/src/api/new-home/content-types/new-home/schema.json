@@ -1,0 +1,30 @@
+{
+  "kind": "singleType",
+  "collectionName": "new_homes",
+  "info": {
+    "singularName": "new-home",
+    "pluralName": "new-homes",
+    "displayName": "新闻-首页newHome"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "banner": {
+      "type": "component",
+      "component": "news-page.banner",
+      "repeatable": false
+    },
+    "email_form_config": {
+      "type": "component",
+      "component": "news-page.email-form-config",
+      "repeatable": false
+    },
+    "call_zone_config": {
+      "type": "component",
+      "component": "news-page.call-zone-config",
+      "repeatable": false
+    }
+  }
+}

@@ -22,6 +22,9 @@
     },
     "value": {
       "type": "string"
+    },
+    "color_class": {
+      "type": "string"
     }
   }
 }

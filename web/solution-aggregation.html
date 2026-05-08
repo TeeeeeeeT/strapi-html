@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>AI驱动的全链路出海解决方案 - 顺佳出海 Go Global Plus | 出海咨询服务</title>
+    <meta name="description" content="顺佳出海五大模块覆盖出海痛点及解决方案、AI+人工分析、AIC-GO决策模型、陪跑落地、合作模式，助力企业降低60%试错成本，实现全球增长。15年经验，30+国资源网络。">
+    <meta name="keywords" content="顺佳出海,Go Global Plus,出海解决方案,AI出海,出海陪跑服务,AIC-GO决策模型,企业出海咨询,产品如何出口">
+    <link rel="canonical" href="https://www.goglobalplus.com/solutions">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="AI驱动的全链路出海解决方案 - 顺佳出海 Go Global Plus">
+    <meta property="og:description" content="五大协同服务模块，覆盖从「是否适合出海」到「如何持续全球增长」的全流程">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.goglobalplus.com/solutions">
+      
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "顺佳出海全链路出海解决方案",
+        "provider": {
+            "@type": "Organization",
+            "name": "顺佳出海 Go Global Plus",
+            "logo": "https://www.goglobalplus.com/images/logo.png",
+            "url": "https://www.goglobalplus.com"
+        },
+        "description": "覆盖出海痛点及解决方案、AI+人工分析、AIC-GO决策模型、陪跑落地、合作模式的全链路出海服务，助力企业降低试错成本，实现全球增长",
+        "serviceType": "出海咨询、产品出口咨询、市场调研、合规适配、陪跑落地",
+        "audience": {
+            "@type": "Audience",
+            "name": "准备出海企业、增长乏力出海企业、行业领先企业"
+        },
+        "areaServed": ["东南亚", "澳洲", "北美", "欧洲", "中东"],
+        "keywords": "出海解决方案,出海咨询,出口咨询,AI出海,出海陪跑,AIC-GO模型"
+    }
+    </script>
+    
+    <!-- External Resources -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <style>
+        /* ===== CSS变量 - 统一颜色管理 ===== */
+        :root {
+            --color-primary: #dc2626;
+            --color-primary-dark: #b91c1c;
+            --color-secondary: #065f46;
+            --color-accent: #3b82f6;
+            --color-success: #10b981;
+            --bg-gray: #f9fafb;
+            --text-primary: #111827;
+            --text-secondary: #4b5563;
+            --text-muted: #6b7280;
+            --border-light: #e5e7eb;
+        }
+
+/* ===== Hero Banner 背景图样式 ===== */
+.hero-banner {
+    position: relative;
+    background-image: url('office sunset11.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* 图片预加载优化（添加渐变遮罩层提升文字可读性） */
+.hero-banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(255,255,255,0.1), rgba(255,255,255,0.05));
+    z-index: 1;
+}
+
+/* 文字内容置顶 */
+.hero-banner .relative-content {
+    position: relative;
+    z-index: 2;
+}
+
+/* 移动端适配 */
+@media (max-width: 768px) {
+    .hero-banner {
+        background-position: 60% center;
+    }
+    .hero-banner::before {
+        background: linear-gradient(to bottom, rgba(0,0,0,0.5), rgba(0,0,0,0.6));
+    }
+}
+
+/* ===== 面包屑导航 ===== */
+.breadcrumb-nav {
+    background-color: #f3f4f6;
+    padding: 12px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.breadcrumb-list {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.breadcrumb-item {
+    font-size: 14px;
+}
+
+.breadcrumb-link {
+    color: #6b7280;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.breadcrumb-link:hover {
+    color: #dc2626;
+}
+
+.breadcrumb-separator {
+    color: #9ca3af;
+    margin: 0 10px;
+    font-size: 10px;
+}
+
+.breadcrumb-item.active {
+    color: #111827;
+    font-weight: 500;
+}
+
+/* 移动端隐藏面包屑 */
+@media (max-width: 768px) {
+    .breadcrumb-nav {
+        display: none;
+    }
+}
+        
+        /* ===== 基础重置 ===== */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: Inter, "PingFang SC", "Microsoft YaHei", sans-serif;
+        }
+        
+        /* ===== 自定义滚动条 ===== */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #3b82f6, #10b981);
+            border-radius: 3px;
+        }
+        
+        /* ===== 动画定义 ===== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .fade-in-up {
+            animation: fadeInUp 0.6s ease-out backwards;
+        }
+        
+        /* ===== 导航栏滚动效果 ===== */
+        .navbar-scrolled {
+            background-color: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* ===== 卡片悬停效果 ===== */
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+        }
+        
+        /* ===== 按钮点击反馈 ===== */
+        .btn-click:active {
+            transform: scale(0.98);
+        }
+        
+        /* ===== 返回顶部按钮 ===== */
+        .back-to-top {
+            position: fixed;
+            right: 24px;
+            bottom: 80px;
+            width: 48px;
+            height: 48px;
+            background-color: #dc2626;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 30;
+        }
+        
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .back-to-top:hover {
+            background-color: var(--color-primary-dark);
+            transform: translateY(-3px);
+        }
+        
+        /* ===== 下拉菜单动画 ===== */
+        .dropdown-menu {
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+        }
+        
+        .group:hover .dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        
+        /* ===== 省略号动画 ===== */
+        @keyframes dotPulse {
+            0%, 100% {
+                opacity: 0.3;
+                transform: scale(1);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(1.2);
+            }
+        }
+        
+        .dot {
+            width: 4px;
+            height: 4px;
+            background: #d1d5db;
+            border-radius: 50%;
+            display: inline-block;
+            animation: dotPulse 1.5s ease-in-out infinite;
+        }
+        
+        .dot:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+        
+        .dot:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- 固定导航栏 -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="/" class="flex-shrink-0">
+                    <div class="text-xl md:text-2xl lg:text-3xl font-bold flex items-center gap-2 md:gap-3">
+                        <span class="text-red-600">顺佳出海</span>
+                        <span class="text-gray-400 text-lg md:text-xl">|</span>
+                        <span class="text-emerald-800">Go Global Plus</span>
+                    </div>
+                </a>
+                
+                <!-- 桌面端导航（>1024px显示） -->
+                 <nav class="hidden lg:flex items-center gap-6 xl:gap-8" aria-label="主导航">
+          <a href="#home" class="text-gray-700 hover:text-red-600 font-medium transition-colors text-sm xl:text-base">首页</a>
+          
+          <!-- 出海解决方案下拉 -->
+          <div class="group relative">
+            <button type="button" class="flex items-center gap-1 text-gray-700 hover:text-red-600 font-medium transition-colors py-2 text-sm xl:text-base bg-transparent border-0 cursor-pointer" aria-haspopup="true" aria-expanded="false">
+              出海解决方案
+              <i class="fas fa-chevron-down text-xs" aria-hidden="true"></i>
+            </button>
+            <div class="dropdown-menu absolute top-full left-0 mt-1 w-56 bg-white rounded-xl shadow-xl border border-gray-100 overflow-hidden" role="menu">
+              <a href="#pain-points" class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm" role="menuitem">出海痛点&解决方案</a>
+              <a href="#" class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm" role="menuitem">AI + 人工</a>
+              <a href="#" class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm" role="menuitem">AIC-GO™出海决策模型</a>
+              <a href="#" class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm" role="menuitem">陪跑服务</a>
+              <a href="#" class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm" role="menuitem">合作模式</a>
+            </div>
+          </div>
+          
+          <!-- 关于我们下拉 -->
+          <div class="group relative">
+            <button type="button" class="flex items-center gap-1 text-gray-700 hover:text-red-600 font-medium transition-colors py-2 text-sm xl:text-base bg-transparent border-0 cursor-pointer" aria-haspopup="true" aria-expanded="false">
+              关于我们
+              <i class="fas fa-chevron-down text-xs" aria-hidden="true"></i>
+            </button>
+            <div class="dropdown-menu absolute top-full left-0 mt-1 w-48 bg-white rounded-xl shadow-xl border border-gray-100 overflow-hidden" role="menu">
+              <a href="#" class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm" role="menuitem">公司概况</a>
+              <a href="#core-business" class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm" role="menuitem">核心业务</a>
+              <a href="#core-advantages" class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm" role="menuitem">核心优势（USPs）</a>
+              <a href="#core-team" class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm" role="menuitem">团队简介</a>
+            </div>
+          </div>
+          
+          <a href="#success-cases" class="text-gray-700 hover:text-red-600 font-medium transition-colors text-sm xl:text-base">成功案例</a>
+          
+          <!-- 新闻及出海洞察下拉 -->
+          <div class="group relative">
+            <button type="button" class="flex items-center gap-1 text-gray-700 hover:text-red-600 font-medium transition-colors py-2 text-sm xl:text-base bg-transparent border-0 cursor-pointer" aria-haspopup="true" aria-expanded="false">
+              新闻及出海洞察
+              <i class="fas fa-chevron-down text-xs" aria-hidden="true"></i>
+            </button>
+            <div class="dropdown-menu absolute top-full left-0 mt-1 w-40 bg-white rounded-xl shadow-xl border border-gray-100 overflow-hidden" role="menu">
+              <a href="#news" class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm" role="menuitem">新闻</a>
+              <a href="#insights" class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm" role="menuitem">出海洞察</a>
+            </div>
+          </div>
+          
+          <!-- 合作咨询下拉（右对齐，防止溢出） -->
+          <div class="group relative">
+            <button type="button" class="flex items-center gap-1 text-gray-700 hover:text-red-600 font-medium transition-colors py-2 text-sm xl:text-base bg-transparent border-0 cursor-pointer" aria-haspopup="true" aria-expanded="false">
+              合作咨询
+              <i class="fas fa-chevron-down text-xs" aria-hidden="true"></i>
+            </button>
+            <div class="dropdown-menu absolute top-full mt-1 w-40 bg-white rounded-xl shadow-xl border border-gray-100 overflow-hidden right-0 left-auto" role="menu">
+              <a href="#" class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm" role="menuitem">联系方式</a>
+              <a href="#diagnosis-form" class="block px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors text-sm" role="menuitem">出海诊断表单</a>
+            </div>
+          </div>
+        </nav>
+        
+        <!-- 移动端汉堡菜单按钮（右侧） -->
+        <button type="button" class="lg:hidden flex items-center justify-center w-10 h-10 text-gray-700 hover:text-red-600 transition-colors" id="mobile-menu-btn" aria-label="打开移动菜单" aria-expanded="false" aria-controls="mobile-menu">
+          <i class="fas fa-bars text-2xl" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+    
+    <!-- 移动端菜单（全宽下拉） -->
+    <div class="hidden lg:hidden bg-white border-t border-gray-100 shadow-lg" id="mobile-menu">
+      <div class="px-4 py-4 space-y-1 max-h-[80vh] overflow-y-auto">
+        <a href="#home" class="block px-4 py-3 text-gray-700 hover:text-red-600 hover:bg-red-50 rounded-lg font-medium">首页</a>
+        
+        <!-- 移动端下拉：出海解决方案 -->
+        <div class="mobile-dropdown">
+          <button type="button" class="w-full flex items-center justify-between px-4 py-3 text-gray-700 hover:text-red-600 hover:bg-red-50 rounded-lg font-medium mobile-dropdown-btn bg-transparent border-0 cursor-pointer" aria-expanded="false">
+            <span>出海解决方案</span>
+            <i class="fas fa-chevron-down transition-transform" aria-hidden="true"></i>
+          </button>
+          <div class="hidden pl-4 space-y-1 mobile-dropdown-content">
+            <a href="#pain-points" class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">出海痛点&解决方案</a>
+            <a href="#" class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">AI + 人工</a>
+            <a href="#" class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">AIC-GO™出海决策模型</a>
+            <a href="#" class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">陪跑服务</a>
+            <a href="#" class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">合作模式</a>
+          </div>
+        </div>
+        
+        <!-- 移动端下拉：关于我们 -->
+        <div class="mobile-dropdown">
+          <button type="button" class="w-full flex items-center justify-between px-4 py-3 text-gray-700 hover:text-red-600 hover:bg-red-50 rounded-lg font-medium mobile-dropdown-btn bg-transparent border-0 cursor-pointer" aria-expanded="false">
+            <span>关于我们</span>
+            <i class="fas fa-chevron-down transition-transform" aria-hidden="true"></i>
+          </button>
+          <div class="hidden pl-4 space-y-1 mobile-dropdown-content">
+            <a href="#" class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">公司概况</a>
+            <a href="#core-business" class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">核心业务</a>
+            <a href="#core-advantages" class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">核心优势（USPs）</a>
+            <a href="#core-team" class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">团队简介</a>
+          </div>
+        </div>
+        
+        <a href="#success-cases" class="block px-4 py-3 text-gray-700 hover:text-red-600 hover:bg-red-50 rounded-lg font-medium">成功案例</a>
+        
+        <!-- 移动端下拉：新闻及出海洞察 -->
+        <div class="mobile-dropdown">
+          <button type="button" class="w-full flex items-center justify-between px-4 py-3 text-gray-700 hover:text-red-600 hover:bg-red-50 rounded-lg font-medium mobile-dropdown-btn bg-transparent border-0 cursor-pointer" aria-expanded="false">
+            <span>新闻及出海洞察</span>
+            <i class="fas fa-chevron-down transition-transform" aria-hidden="true"></i>
+          </button>
+          <div class="hidden pl-4 space-y-1 mobile-dropdown-content">
+            <a href="#news" class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">新闻</a>
+            <a href="#insights" class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">出海洞察</a>
+          </div>
+        </div>
+        
+        <!-- 移动端下拉：合作咨询 -->
+        <div class="mobile-dropdown">
+          <button type="button" class="w-full flex items-center justify-between px-4 py-3 text-gray-700 hover:text-red-600 hover:bg-red-50 rounded-lg font-medium mobile-dropdown-btn bg-transparent border-0 cursor-pointer" aria-expanded="false">
+            <span>合作咨询</span>
+            <i class="fas fa-chevron-down transition-transform" aria-hidden="true"></i>
+          </button>
+          <div class="hidden pl-4 space-y-1 mobile-dropdown-content">
+            <a href="#" class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">联系方式</a>
+            <a href="#diagnosis-form" class="block px-4 py-2 text-sm text-gray-600 hover:text-red-600">出海诊断表单</a>
+          </div>
+        </div>
+        
+        <!-- 移动端底部 CTA -->
+        <div class="pt-3 mt-2 border-t border-gray-100">
+          <a href="#diagnosis-form" class="block px-4 py-3 bg-red-600 text-white rounded-lg font-semibold text-center hover:bg-red-700 transition-colors">
+            立即预约诊断
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+    <!-- 主内容区（添加顶部间距以避免被固定导航遮挡） -->
+    <main class="pt-20">
+        
+   <!-- Hero 区域 -->
+<section class="hero-banner py-20 md:py-28 lg:py-64">
+    <div class="relative-content max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-red-600 mb-6 fade-in-up drop-shadow-lg">
+            AI驱动的全链路出海解决方案
+        </h1>
+        <p class="text-lg md:text-xl text-white-500/90 max-w-3xl mx-auto leading-relaxed fade-in-up drop-shadow-md">
+            顺佳出海（Go Global Plus）整合AI技术、资深顾问经验与海外资源，拆解为五大可独立执行又彼此协同的核心服务模块，覆盖从「是否适合出海」到「如何持续全球增长」的全流程。
+        </p>
+    </div>
+</section>
+
+       <!-- 面包屑导航 -->
+<nav class="breadcrumb-nav" aria-label="面包屑导航">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <ol class="breadcrumb-list" itemscope itemtype="https://schema.org/BreadcrumbList">
+            <li class="breadcrumb-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                <a href="/" class="breadcrumb-link" itemprop="item">
+                    <span itemprop="name">首页</span>
+                </a>
+                <meta itemprop="position" content="1" />
+            </li>
+            <li class="breadcrumb-separator">
+                <i class="fas fa-chevron-right"></i>
+            </li>
+            <li class="breadcrumb-item active" aria-current="page" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                <span itemprop="name">出海解决方案</span>
+                <meta itemprop="position" content="2" />
+            </li>
+        </ol>
+    </div>
+</nav>
+
+        <!-- 解决什么问题 -->
+        <section class="py-16 md:py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-white rounded-2xl shadow-lg p-6 md:p-8 border border-gray-100">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-6 text-gray-900 flex items-center">
+                        <i class="fas fa-question-circle text-red-600 mr-3 text-3xl"></i>
+                        顺佳出海解决什么问题：
+                    </h2>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        中国企业在出海过程中面临的问题，往往不是单一问题，而是一连串相互影响的决策与执行难题。我们重点解决以下核心问题：
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="flex items-start p-4 rounded-lg hover:bg-gray-50 transition-colors">
+                            <i class="fas fa-check-circle text-emerald-600 mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-gray-700">您的公司想把产品卖到国外，但没做过外贸，不知道从哪里开始？</span>
+                        </div>
+                        <div class="flex items-start p-4 rounded-lg hover:bg-gray-50 transition-colors">
+                            <i class="fas fa-check-circle text-emerald-600 mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-gray-700">已有海外客户或订单，但规模不大，增长不稳定，开始遇到"复杂问题"。</span>
+                        </div>
+                        <div class="flex items-start p-4 rounded-lg hover:bg-gray-50 transition-colors">
+                            <i class="fas fa-check-circle text-emerald-600 mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-gray-700">如何降低出海试错成本与合规风险？</span>
+                        </div>
+                        <div class="flex items-start p-4 rounded-lg hover:bg-gray-50 transition-colors">
+                            <i class="fas fa-check-circle text-emerald-600 mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-gray-700">不仅仅是"卖货型出海"， 如何打造真正的国际品牌？</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 五大服务模块 -->
+        <section class="py-16 md:py-20 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold mb-12 text-gray-900 text-center">
+                    五大协同出海服务模块 · 出海全链路护航
+                </h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- 模块1：出海痛点识别与精准解决方案 -->
+                    <article class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden border-t-4 border-red-600">
+                        <div class="p-6 md:p-8">
+                            <div class="flex items-center mb-4">
+                                <div class="w-14 h-14 rounded-full bg-red-100 flex items-center justify-center mr-4">
+                                    <i class="fas fa-exclamation-triangle text-red-500 text-2xl"></i>
+                                </div>
+                                <h3 class="text-xl md:text-2xl font-bold text-gray-900">出海痛点识别与精准解决方案</h3>
+                            </div>
+                            
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-3 py-1 bg-red-100 text-red-700 rounded-full text-xs font-medium">#出海痛点</span>
+                                <span class="px-3 py-1 bg-red-100 text-red-700 rounded-full text-xs font-medium">#风险规避</span>
+                                <span class="px-3 py-1 bg-red-100 text-red-700 rounded-full text-xs font-medium">#0→1出海</span>
+                            </div>
+                            
+                            <p class="text-gray-600 mb-6 leading-relaxed">
+                                我们通过系统性梳理中国企业在不同出海阶段（0→1 / 1→10 / 10→100）所面临的典型痛点，帮助企业识别风险，并提供精准解决方案。
+                            </p>
+                            
+                            <div class="mb-6">
+                                <p class="text-sm font-semibold text-gray-900 mb-3">核心问策：</p>
+                                <ul class="text-gray-600 text-sm space-y-2 leading-relaxed">
+                                    <li class="flex items-start">
+                                        <i class="fas fa-circle text-red-600 mr-2 mt-1.5" style="font-size: 6px;"></i>
+                                        <span>公司从未出海 /刚开始接触外贸 / 老板有想法但团队没经验。</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-circle text-red-600 mr-2 mt-1.5" style="font-size: 6px;"></i>
+                                        <span>已有海外客户或订单，但规模不大，增长不稳定，开始遇到管理经销商、合规等"复杂问题"。</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-circle text-red-600 mr-2 mt-1.5" style="font-size: 6px;"></i>
+                                        <span>已在多个国家布局，但不知道如何规模化、提高效率和长期竞争力？</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <div class="flex flex-col sm:flex-row gap-3">
+                                <a href="/solutions/pain-points" class="btn-click bg-red-600 hover:bg-red-700 text-white px-6 py-3 rounded-xl font-semibold transition-all shadow-md hover:shadow-lg text-center">
+                                    查阅解决方案详情
+                                </a>
+                                <a href="/contact" class="btn-click border-2 border-red-600 text-red-600 hover:bg-red-50 px-6 py-3 rounded-xl font-semibold transition-all text-center">
+                                    免费诊断出海痛点
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 模块2：AI+人工协同出海分析服务 -->
+                    <article class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden border-t-4 border-blue-500">
+                        <div class="p-6 md:p-8">
+                            <div class="flex items-center mb-4">
+                                <div class="w-14 h-14 rounded-full bg-blue-100 flex items-center justify-center mr-4">
+                                    <i class="fas fa-microchip text-blue-500 text-2xl"></i>
+                                </div>
+                                <h3 class="text-xl md:text-2xl font-bold text-gray-900">AI+人工协同出海分析服务</h3>
+                            </div>
+                            
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-xs font-medium">#AI+人工</span>
+                                <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-xs font-medium">#数据校准</span>
+                                <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-xs font-medium">#科学决策</span>
+                            </div>
+                            
+                            <p class="text-gray-600 mb-6 leading-relaxed">
+                                AI 处理数据+人工校准决策，避免"数据对但决策错"。AI处理复杂数据与趋势识别，人工顾问负责商业判断、经验校准与落地决策。
+                            </p>
+                            
+                            <div class="mb-6">
+                                <p class="text-sm font-semibold text-gray-900 mb-3">核心问策：</p>
+                                <ul class="text-gray-600 text-sm space-y-2 leading-relaxed">
+                                    <li class="flex items-start">
+                                        <i class="fas fa-circle text-blue-600 mr-2 mt-1.5" style="font-size: 6px;"></i>
+                                        <span>AI在出海决策中能做什么？不能做什么？</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-circle text-blue-600 mr-2 mt-1.5" style="font-size: 6px;"></i>
+                                        <span>为什么纯人工或纯工具都不可靠？</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-circle text-blue-600 mr-2 mt-1.5" style="font-size: 6px;"></i>
+                                        <span>如何平衡数据效率与商业判断？</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <div class="flex flex-col sm:flex-row gap-3">
+                                <a href="/solutions/ai-empowerment" class="btn-click bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-xl font-semibold transition-all shadow-md hover:shadow-lg text-center">
+                                    了解协同逻辑
+                                </a>
+                                <a href="/contact" class="btn-click border-2 border-blue-600 text-blue-600 hover:bg-blue-50 px-6 py-3 rounded-xl font-semibold transition-all text-center">
+                                    咨询AI分析能力
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 模块3：AIC-GO™ 出海决策模型 -->
+                    <article class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden border-t-4 border-teal-500">
+                        <div class="p-6 md:p-8">
+                            <div class="flex items-center mb-4">
+                                <div class="w-14 h-14 rounded-full bg-teal-100 flex items-center justify-center mr-4">
+                                    <i class="fas fa-sitemap text-teal-500 text-2xl"></i>
+                                </div>
+                                <h3 class="text-xl md:text-2xl font-bold text-gray-900">AIC-GO™ 出海决策模型</h3>
+                            </div>
+                            
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-3 py-1 bg-teal-100 text-teal-700 rounded-full text-xs font-medium">#决策模型</span>
+                                <span class="px-3 py-1 bg-teal-100 text-teal-700 rounded-full text-xs font-medium">#市场选择</span>
+                                <span class="px-3 py-1 bg-teal-100 text-teal-700 rounded-full text-xs font-medium">#资源配置</span>
+                            </div>
+                            
+                            <p class="text-gray-600 mb-6 leading-relaxed">
+                                顺佳出海自主构建的出海决策模型，用于指导企业在市场选择、进入路径、风险评估与资源配置上的关键决策。该模型将 AI 数据分析、行业经验与海外本地变量统一纳入决策框架，避免企业在出海过程中依赖单点经验或主观判断。
+                            </p>
+                            
+                            <div class="mb-6">
+                                <p class="text-sm font-semibold text-gray-900 mb-3">核心问策：</p>
+                                <ul class="text-gray-600 text-sm space-y-2 leading-relaxed">
+                                    <li class="flex items-start">
+                                        <i class="fas fa-circle text-teal-600 mr-2 mt-1.5" style="font-size: 6px;"></i>
+                                        <span>市场优先级如何科学排序？</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-circle text-teal-600 mr-2 mt-1.5" style="font-size: 6px;"></i>
+                                        <span>如何平衡增长机会与合规风险？</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-circle text-teal-600 mr-2 mt-1.5" style="font-size: 6px;"></i>
+                                        <span>复杂决策如何转化为可执行路径？</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <div class="flex flex-col sm:flex-row gap-3">
+                                <a href="/solutions/aic-go-model" class="btn-click bg-teal-600 hover:bg-teal-700 text-white px-6 py-3 rounded-xl font-semibold transition-all shadow-md hover:shadow-lg text-center">
+                                    查看模型详情
+                                </a>
+                                <a href="/contact" class="btn-click border-2 border-teal-600 text-teal-600 hover:bg-teal-50 px-6 py-3 rounded-xl font-semibold transition-all text-center">
+                                    预约模型演示
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 模块4：出海全程陪跑服务 -->
+                    <article class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden border-t-4 border-pink-500">
+                        <div class="p-6 md:p-8">
+                            <div class="flex items-center mb-4">
+                                <div class="w-14 h-14 rounded-full bg-pink-100 flex items-center justify-center mr-4">
+                                    <i class="fas fa-running text-pink-500 text-2xl"></i>
+                                </div>
+                                <h3 class="text-xl md:text-2xl font-bold text-gray-900">出海全程陪跑服务</h3>
+                            </div>
+                            
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-3 py-1 bg-pink-100 text-pink-700 rounded-full text-xs font-medium">#全程跟进</span>
+                                <span class="px-3 py-1 bg-pink-100 text-pink-700 rounded-full text-xs font-medium">#执行落地</span>
+                                <span class="px-3 py-1 bg-pink-100 text-pink-700 rounded-full text-xs font-medium">#动态优化</span>
+                            </div>
+                            
+                            <p class="text-gray-600 mb-6 leading-relaxed">
+                                出海失败，往往不是因为方案错误，而是因为执行过程中缺乏持续支持。顺佳出海提供长期陪跑服务，从战略制定到执行落地，全程参与并持续优化，包括市场分析、产品准入、网站制作、海外社媒运营、参展辅助、客户联系、员工培训、代理商选择和管理等出海全链路环节。
+                            </p>
+                            
+                            <div class="mb-6">
+                                <p class="text-sm font-semibold text-gray-900 mb-3">核心价值：</p>
+                                <ul class="text-gray-600 text-sm space-y-2 leading-relaxed">
+                                    <li class="flex items-start">
+                                        <i class="fas fa-circle text-pink-600 mr-2 mt-1.5" style="font-size: 6px;"></i>
+                                        <span>不止给建议，而是对结果负责</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-circle text-pink-600 mr-2 mt-1.5" style="font-size: 6px;"></i>
+                                        <span>动态调整策略，应对市场变化</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-circle text-pink-600 mr-2 mt-1.5" style="font-size: 6px;"></i>
+                                        <span>确保方法论真正落地</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <div class="flex flex-col sm:flex-row gap-3">
+                                <a href="/solutions/hands-on-consulting" class="btn-click bg-pink-600 hover:bg-pink-700 text-white px-6 py-3 rounded-xl font-semibold transition-all shadow-md hover:shadow-lg text-center">
+                                    了解陪跑流程
+                                </a>
+                                <a href="/contact" class="btn-click border-2 border-pink-600 text-pink-600 hover:bg-pink-50 px-6 py-3 rounded-xl font-semibold transition-all text-center">
+                                    咨询陪跑周期
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 模块5：合作模式 -->
+                    <article class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden border-t-4 border-green-600 md:col-span-2">
+                        <div class="p-6 md:p-8">
+                            <div class="flex items-center mb-4">
+                                <div class="w-14 h-14 rounded-full bg-green-100 flex items-center justify-center mr-4">
+                                    <i class="fas fa-handshake text-green-600 text-2xl"></i>
+                                </div>
+                                <h3 class="text-xl md:text-2xl font-bold text-gray-900">合作与服务模式</h3>
+                            </div>
+                            
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs font-medium">#灵活定制</span>
+                                <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs font-medium">#效果导向</span>
+                                <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs font-medium">#长期合作</span>
+                            </div>
+                            
+                            <p class="text-gray-600 mb-6 leading-relaxed">
+                                顺佳出海提供灵活的合作模式，从单次项目制咨询到年度陪跑制，从单一服务到全链路合作，可根据企业阶段与需求自由组合。我们的目标不仅是完成服务，更是成为长期出海伙伴，与企业共同成长。
+                            </p>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
+                                <div class="bg-green-50 p-4 rounded-lg">
+                                    <h4 class="text-sm font-semibold text-gray-900 mb-2">项目制咨询</h4>
+                                    <p class="text-gray-600 text-sm">针对单一需求，提供快速专业的咨询服务，如市场调研、准入分析等</p>
+                                </div>
+                                <div class="bg-green-50 p-4 rounded-lg">
+                                    <h4 class="text-sm font-semibold text-gray-900 mb-2">陪跑制合作</h4>
+                                    <p class="text-gray-600 text-sm">长期深度参与企业出海全流程，从战略到执行全程陪跑</p>
+                                </div>
+                                <div class="bg-green-50 p-4 rounded-lg">
+                                    <h4 class="text-sm font-semibold text-gray-900 mb-2">战略合作伙伴</h4>
+                                    <p class="text-gray-600 text-sm">深度绑定，成为企业国际化战略顾问，共同承担风险与收益</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex flex-col sm:flex-row gap-3">
+                                <a href="/solutions/cooperation-model" class="btn-click bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-xl font-semibold transition-all shadow-md hover:shadow-lg text-center">
+                                    了解合作模式
+                                </a>
+                                <a href="/contact" class="btn-click border-2 border-green-600 text-green-600 hover:bg-green-50 px-6 py-3 rounded-xl font-semibold transition-all text-center">
+                                    定制合作方案
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 服务流程可视化 -->
+        <section class="py-16 md:py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-gradient-to-br from-gray-50 to-blue-50 rounded-2xl shadow-lg p-8 md:p-12">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-8 text-gray-900 text-center">
+                        服务流程：五大模块协同工作机制
+                    </h2>
+                    <p class="text-gray-600 text-center mb-12 max-w-3xl mx-auto">
+                        五大服务模块并非孤立存在，而是环环相扣、相互支撑的完整体系
+                    </p>
+                    
+                    <!-- 桌面端流程图 -->
+                    <div class="hidden md:flex items-center justify-between max-w-5xl mx-auto">
+                        <div class="text-center flex-1">
+                            <div class="w-20 h-20 rounded-full bg-red-100 flex items-center justify-center mx-auto mb-3 shadow-md">
+                                <i class="fas fa-exclamation-triangle text-red-500 text-2xl"></i>
+                            </div>
+                            <p class="text-sm font-semibold text-gray-800">出海痛点及解决方案</p>
+                        </div>
+                        
+                        <i class="fas fa-arrow-right text-red-600 text-2xl mx-3"></i>
+                        
+                        <div class="text-center flex-1">
+                            <div class="w-20 h-20 rounded-full bg-blue-100 flex items-center justify-center mx-auto mb-3 shadow-md">
+                                <i class="fas fa-microchip text-blue-500 text-2xl"></i>
+                            </div>
+                            <p class="text-sm font-semibold text-gray-800">AI+人工分析</p>
+                        </div>
+                        
+                        <i class="fas fa-arrow-right text-blue-600 text-2xl mx-3"></i>
+                        
+                        <div class="text-center flex-1">
+                            <div class="w-20 h-20 rounded-full bg-teal-100 flex items-center justify-center mx-auto mb-3 shadow-md">
+                                <i class="fas fa-sitemap text-teal-500 text-2xl"></i>
+                            </div>
+                            <p class="text-sm font-semibold text-gray-800">AIC-GO™出海决策模型</p>
+                        </div>
+                        
+                        <i class="fas fa-arrow-right text-teal-600 text-2xl mx-3"></i>
+                        
+                        <div class="text-center flex-1">
+                            <div class="w-20 h-20 rounded-full bg-pink-100 flex items-center justify-center mx-auto mb-3 shadow-md">
+                                <i class="fas fa-running text-pink-500 text-2xl"></i>
+                            </div>
+                            <p class="text-sm font-semibold text-gray-800">陪跑落地</p>
+                        </div>
+                        
+                        <i class="fas fa-arrow-right text-pink-600 text-2xl mx-3"></i>
+                        
+                        <div class="text-center flex-1">
+                            <div class="w-20 h-20 rounded-full bg-green-100 flex items-center justify-center mx-auto mb-3 shadow-md">
+                                <i class="fas fa-handshake text-green-600 text-2xl"></i>
+                            </div>
+                            <p class="text-sm font-semibold text-gray-800">合作放大</p>
+                        </div>
+                    </div>
+                    
+                    <!-- 移动端流程图（垂直布局） -->
+                    <div class="md:hidden space-y-4">
+                        <div class="flex items-center">
+                            <div class="w-16 h-16 rounded-full bg-red-100 flex items-center justify-center mr-4 flex-shrink-0 shadow-md">
+                                <i class="fas fa-exclamation-triangle text-red-500 text-xl"></i>
+                            </div>
+                            <p class="text-sm font-semibold text-gray-800">出海痛点及解决方案</p>
+                        </div>
+                        <div class="flex justify-center">
+                            <i class="fas fa-arrow-down text-red-600 text-xl"></i>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-16 h-16 rounded-full bg-blue-100 flex items-center justify-center mr-4 flex-shrink-0 shadow-md">
+                                <i class="fas fa-microchip text-blue-500 text-xl"></i>
+                            </div>
+                            <p class="text-sm font-semibold text-gray-800">AI+人工分析</p>
+                        </div>
+                        <div class="flex justify-center">
+                            <i class="fas fa-arrow-down text-blue-600 text-xl"></i>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-16 h-16 rounded-full bg-teal-100 flex items-center justify-center mr-4 flex-shrink-0 shadow-md">
+                                <i class="fas fa-sitemap text-teal-500 text-xl"></i>
+                            </div>
+                            <p class="text-sm font-semibold text-gray-800">AIC-GO™出海决策模型</p>
+                        </div>
+                        <div class="flex justify-center">
+                            <i class="fas fa-arrow-down text-teal-600 text-xl"></i>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-16 h-16 rounded-full bg-pink-100 flex items-center justify-center mr-4 flex-shrink-0 shadow-md">
+                                <i class="fas fa-running text-pink-500 text-xl"></i>
+                            </div>
+                            <p class="text-sm font-semibold text-gray-800">陪跑落地</p>
+                        </div>
+                        <div class="flex justify-center">
+                            <i class="fas fa-arrow-down text-pink-600 text-xl"></i>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-16 h-16 rounded-full bg-green-100 flex items-center justify-center mr-4 flex-shrink-0 shadow-md">
+                                <i class="fas fa-handshake text-green-600 text-xl"></i>
+                            </div>
+                            <p class="text-sm font-semibold text-gray-800">合作放大</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 适合人群 -->
+        <section class="py-16 md:py-20 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-white rounded-2xl shadow-lg p-6 md:p-8 border border-gray-100">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-8 text-gray-900 flex items-center justify-center">
+                        <i class="fas fa-user-circle text-purple-600 mr-3 text-3xl"></i>
+                        适合哪些企业？
+                    </h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="card-hover border-2 border-purple-100 rounded-xl p-6 bg-gradient-to-br from-white to-purple-50">
+                            <div class="w-14 h-14 rounded-full bg-purple-100 flex items-center justify-center mb-4 shadow-sm">
+                                <i class="fas fa-flag text-purple-600 text-2xl"></i>
+                            </div>
+                            <h3 class="text-lg font-bold mb-3 text-gray-900">准备出海的企业</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                正在评估"是否出海""如何起步"，缺乏经验与资源的企业
+                            </p>
+                        </div>
+                        
+                        <div class="card-hover border-2 border-purple-100 rounded-xl p-6 bg-gradient-to-br from-white to-purple-50">
+                            <div class="w-14 h-14 rounded-full bg-purple-100 flex items-center justify-center mb-4 shadow-sm">
+                                <i class="fas fa-chart-line text-purple-600 text-2xl"></i>
+                            </div>
+                            <h3 class="text-lg font-bold mb-3 text-gray-900">增长乏力的出海企业</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                已有海外业务，但增长不稳定、遇到瓶颈，需突破困局的企业
+                            </p>
+                        </div>
+                        
+                        <div class="card-hover border-2 border-purple-100 rounded-xl p-6 bg-gradient-to-br from-white to-purple-50">
+                            <div class="w-14 h-14 rounded-full bg-purple-100 flex items-center justify-center mb-4 shadow-sm">
+                                <i class="fas fa-trophy text-purple-600 text-2xl"></i>
+                            </div>
+                            <h3 class="text-lg font-bold mb-3 text-gray-900">行业领先企业</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                希望构建长期国际竞争力，实现规模化、全球化布局的企业
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA 行动号召区域 -->
+        <section class="py-16 md:py-20 bg-gradient-to-r from-red-600 to-orange-600">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold mb-4 text-white">
+                    获取出海可行性诊断报告
+                </h2>
+                <p class="text-lg md:text-xl text-white/90 mb-8 max-w-3xl mx-auto leading-relaxed">
+                    顺佳出海已助力50+企业降低60%试错成本、缩短40%调研周期，填写表单即可获得资深顾问1对1分析，1个工作日内响应
+                </p>
+                <a href="/contact" class="btn-click inline-flex items-center justify-center bg-white text-red-600 hover:bg-gray-100 px-8 py-4 rounded-xl font-bold transition-all shadow-lg hover:shadow-xl text-lg">
+                    立即领取诊断报告
+                    <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+                <p class="text-sm text-white/75 mt-6">
+                    填写后将有专业顾问与您联系，全程无隐形消费
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 页脚 -->
+    <footer id="contact" class="bg-gray-900 text-white py-12 px-4 md:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                
+                <!-- 栏1：公司信息 -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">
+                        <span class="text-red-500">顺佳出海</span>
+                        <span class="text-emerald-400 ml-2">Go Global Plus</span>
+                    </h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        AI驱动的全链路出海咨询与陪跑服务商，融合15年跨国人才服务积累的全球30+国政商资源，助力中小企业科学决策、高效落地、少走弯路。
+                    </p>
+                </div>
+                
+                <!-- 栏2：核心业务 -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4">核心业务</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="/solutions" class="hover:text-red-500 transition-colors">出海解决方案</a></li>
+                        <li><a href="/solutions/pain-points" class="hover:text-red-500 transition-colors">痛点解决方案</a></li>
+                        <li><a href="/solutions/aic-go-model" class="hover:text-red-500 transition-colors">AIC-GO模型</a></li>
+                        <li><a href="/solutions/hands-on-consulting" class="hover:text-red-500 transition-colors">陪跑服务</a></li>
+                    </ul>
+                </div>
+                
+                <!-- 栏3：关于我们 -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4">关于我们</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="/about-us#overview" class="hover:text-red-500 transition-colors">公司概况</a></li>
+                        <li><a href="/about-us#team" class="hover:text-red-500 transition-colors">核心团队</a></li>
+                        <li><a href="/cases" class="hover:text-red-500 transition-colors">成功案例</a></li>
+                        <li><a href="/insights" class="hover:text-red-500 transition-colors">出海洞察</a></li>
+                    </ul>
+                </div>
+                
+                <!-- 栏4：联系我们 -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4">联系我们</h4>
+                    <ul class="space-y-3 text-gray-400 text-sm">
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-map-marker-alt mt-1 text-red-500"></i>
+                            <span>地址：中国·青岛</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-phone mt-1 text-red-500"></i>
+                            <span>电话：+86-186-5322-2466</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-envelope mt-1 text-red-500"></i>
+                            <span>邮箱：<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="63000c0d1702001723040c040f0c01020f130f16104d000c0e">[email&#160;protected]</a></span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fab fa-weixin mt-1 text-red-500"></i>
+                            <span>微信：扫描二维码添加</span>
+                        </li>
+                    </ul>
+                    <div class="mt-4 w-24 h-24 bg-white rounded-lg flex items-center justify-center">
+                        <img src="/images/qrcode-wechat.png" alt="微信二维码" 
+                             class="w-full h-full object-cover rounded-lg" 
+                             loading="lazy"
+                             onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22100%22 height=%22100%22%3E%3Crect fill=%22%23e5e7eb%22 width=%22100%22 height=%22100%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-family=%22Arial%22 font-size=%2212%22 fill=%22%236b7280%22 text-anchor=%22middle%22 dy=%22.3em%22%3EWeChat%3C/text%3E%3C/svg%3E'">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-8 mt-8 text-center text-gray-500 text-sm">
+                <p>© 2026 顺佳出海 Go Global Plus. 保留所有权利。</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button id="back-to-top" class="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="返回顶部">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript 交互逻辑 -->
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        // ===== 防抖函数（性能优化） =====
+        function debounce(func, wait) {
+            let timeout;
+            return function executedFunction(...args) {
+                clearTimeout(timeout);
+                timeout = setTimeout(() => func.apply(this, args), wait);
+            };
+        }
+
+        // ===== 导航栏滚动效果 =====
+        window.addEventListener('scroll', debounce(function() {
+            const navbar = document.getElementById('navbar');
+            const backToTop = document.getElementById('back-to-top');
+            
+            // 导航栏背景切换
+            if (window.scrollY > 50) {
+                navbar.classList.add('navbar-scrolled');
+            } else {
+                navbar.classList.remove('navbar-scrolled');
+            }
+            
+            // 返回顶部按钮显示/隐藏
+            if (window.scrollY > 500) {
+                backToTop.classList.add('show');
+            } else {
+                backToTop.classList.remove('show');
+            }
+        }, 100));
+
+        // ===== 移动端菜单切换 =====
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', function() {
+                const icon = this.querySelector('i');
+                mobileMenu.classList.toggle('hidden');
+                
+                // 切换图标和aria-expanded状态
+                if (mobileMenu.classList.contains('hidden')) {
+                    icon.classList.remove('fa-times');
+                    icon.classList.add('fa-bars');
+                    this.setAttribute('aria-expanded', 'false');
+                } else {
+                    icon.classList.remove('fa-bars');
+                    icon.classList.add('fa-times');
+                    this.setAttribute('aria-expanded', 'true');
+                }
+            });
+        }
+
+  // ===== 移动端下拉菜单（箭头旋转）=====
+    document.querySelectorAll('.mobile-dropdown-btn').forEach(btn => {
+      btn.addEventListener('click', function() {
+        const content = this.nextElementSibling;
+        const icon = this.querySelector('i');
+        
+        // 切换展开/收起
+        content.classList.toggle('hidden');
+        
+        // 旋转箭头图标
+        if (content.classList.contains('hidden')) {
+          icon.style.transform = 'rotate(0deg)';
+        } else {
+          icon.style.transform = 'rotate(180deg)';
+        }
+      });
+    });
+
+        // ===== 锚点平滑滚动 =====
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                
+                // 跳过空锚点
+                if (href === '#' || href === '#!') return;
+                
+                e.preventDefault();
+                const target = document.querySelector(href);
+                
+                if (target) {
+                    const offsetTop = target.offsetTop - 100; // 导航栏高度偏移
+                    window.scrollTo({
+                        top: offsetTop,
+                        behavior: 'smooth'
+                    });
+                    
+                    // 关闭移动端菜单
+                    if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                        const icon = mobileMenuBtn.querySelector('i');
+                        if (icon) {
+                            icon.classList.remove('fa-times');
+                            icon.classList.add('fa-bars');
+                        }
+                        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                    }
+                }
+            });
+        });
+
+        // ===== 入场动画观察器 =====
+        const fadeElements = document.querySelectorAll('.fade-in-up');
+
+        if (fadeElements.length > 0) {
+            const fadeObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                        fadeObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            fadeElements.forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(20px)';
+                el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+                fadeObserver.observe(el);
+            });
+        }
+
+        // ===== 控制台输出（开发提示） =====
+        console.log('%c顺佳出海 Go Global Plus', 'color: #dc2626; font-size: 24px; font-weight: bold;');
+        console.log('%c网站已加载完成！', 'color: #10b981; font-size: 14px;');
+       console.log('✅ 导航栏滚动效果');
+        console.log('✅ 移动端菜单图标切换');
+        console.log('✅ 返回顶部按钮');
+        console.log('✅ 平滑滚动');
+        console.log('✅ 动画效果');
+    </script>
+
+</body>
+</html>

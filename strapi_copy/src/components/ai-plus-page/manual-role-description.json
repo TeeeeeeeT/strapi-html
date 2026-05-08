@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_ai_plus_page_manual_role_descriptions",
+  "info": {
+    "displayName": "manualRoleDescription"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "actions": {
+      "type": "json"
+    },
+    "difference": {
+      "type": "string"
+    },
+    "emphase": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

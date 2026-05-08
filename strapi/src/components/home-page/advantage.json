@@ -16,6 +16,12 @@
     },
     "value": {
       "type": "string"
+    },
+    "icon": {
+      "type": "string"
+    },
+    "color": {
+      "type": "string"
     }
   },
   "config": {}

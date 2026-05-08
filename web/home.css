@@ -1,0 +1,40 @@
+/* styles.css */
+.team-members-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.member-card {
+    width: calc(33.33% - 20px); /* 每行显示3个卡片 */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+}
+
+.member-card:hover {
+    transform: translateY(-5px);
+}
+
+.member-card img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.member-card h3 {
+    margin-top: 0;
+}
+
+@media (max-width: 768px) {
+    .member-card {
+        width: calc(50% - 20px); /* 每行显示2个卡片 */
+    }
+}
+
+@media (max-width: 480px) {
+    .member-card {
+        width: 100%; /* 每行显示1个卡片 */
+    }
+}

@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_run_alongside_page_methods",
+  "info": {
+    "displayName": "method"
+  },
+  "options": {},
+  "attributes": {
+    "process_title": {
+      "type": "string"
+    },
+    "process_subtitle": {
+      "type": "string"
+    },
+    "process_steps": {
+      "type": "json"
+    }
+  },
+  "config": {}
+}

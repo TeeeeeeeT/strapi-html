@@ -1,0 +1,33 @@
+{
+  "kind": "singleType",
+  "collectionName": "diagnoses",
+  "info": {
+    "singularName": "diagnosis",
+    "pluralName": "diagnoses",
+    "displayName": "诊断表单页diagnosis"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "banner_badge_text": {
+      "type": "string"
+    },
+    "banner_title": {
+      "type": "string"
+    },
+    "banner_subtitle": {
+      "type": "string"
+    },
+    "banner_desc_line1": {
+      "type": "string"
+    },
+    "banner_desc_line2": {
+      "type": "string"
+    },
+    "cardConfig": {
+      "type": "json"
+    }
+  }
+}

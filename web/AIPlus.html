@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+          content="AI + 人工 - 顺佳出海双擎驱动的出海决策模式。顺佳出海采用AI+人工双擎驱动的出海决策模式，结合15年跨国人才服务经验与全球30+国政商资源，为企业提供可落地的出海咨询服务。">
+    <meta name="keywords" content="顺佳出海,Go Global Plus,出海咨询,AI出海,跨国人才服务,AI人工协同,出海决策">
+    <link rel="canonical" href="https://www.goglobalplus.com/solutions/ai-empowerment">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="AI + 人工 - 顺佳出海 Go Global Plus | 双擎驱动出海决策模式">
+    <meta property="og:description"
+          content="顺佳出海采用AI+人工双擎驱动的出海决策模式，结合15年跨国人才服务经验与全球30+国政商资源，为企业提供可落地的出海咨询服务。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.goglobalplus.com/solutions/ai-empowerment">
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "headline": "AI + 人工 - 顺佳出海 Go Global Plus",
+            "description": "顺佳出海采用AI+人工双擎驱动的出海决策模式，结合15年跨国人才服务经验与全球30+国政商资源，为企业提供可落地的出海咨询服务。",
+            "url": "https://www.goglobalplus.com/solutions/ai-empowerment",
+            "publisher": {
+                "@type": "Organization",
+                "name": "顺佳出海 Go Global Plus",
+                "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://www.goglobalplus.com/images/logo.png"
+                }
+            }
+        }
+    </script>
+    <script src="./globalConfig.js"></script>
+    <script src="./loadHeader.js"></script>
+
+    <title>AI + 人工 - 顺佳出海 Go Global Plus | 双擎驱动出海决策模式</title>
+    <link rel="stylesheet" href="./output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="./header.css">
+    <style>
+        /* 基础重置 */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* 基础动画 */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes dotPulse {
+            0%, 100% {
+                opacity: 0.3;
+                transform: scale(1);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(1.2);
+            }
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.7;
+            }
+        }
+
+        /* 卡片动画 */
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            animation: fadeInUp 0.6s ease-out backwards;
+        }
+
+        .card-hover:nth-child(1) {
+            animation-delay: 0.1s;
+        }
+
+        .card-hover:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .card-hover:nth-child(3) {
+            animation-delay: 0.3s;
+        }
+
+        .card-hover:nth-child(4) {
+            animation-delay: 0.4s;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        /* 原有卡片类保留兼容 */
+        .card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            animation: fadeInUp 0.6s ease-out backwards;
+        }
+
+        .card:nth-child(1) {
+            animation-delay: 0.1s;
+        }
+
+        .card:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .card:nth-child(3) {
+            animation-delay: 0.3s;
+        }
+
+        .card:nth-child(4) {
+            animation-delay: 0.4s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        /* 对比卡片 */
+        .compare-card {
+            transition: all 0.3s ease;
+            animation: fadeInUp 0.5s ease-out backwards;
+        }
+
+        .compare-card:nth-child(1) {
+            animation-delay: 0.1s;
+        }
+
+        .compare-card:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .compare-card:nth-child(3) {
+            animation-delay: 0.3s;
+        }
+
+        .compare-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        /* 高亮卡片 */
+        .highlight-card {
+            background: linear-gradient(135deg, #3b82f6, #10b981);
+        }
+
+        .highlight-card:hover {
+            background: linear-gradient(135deg, #2563eb, #059669);
+        }
+
+        /* 价值卡片 */
+        .value-card {
+            transition: all 0.3s ease;
+            animation: fadeInUp 0.5s ease-out backwards;
+        }
+
+        .value-card:nth-child(1) {
+            animation-delay: 0.1s;
+        }
+
+        .value-card:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .value-card:nth-child(3) {
+            animation-delay: 0.3s;
+        }
+
+        .value-card:nth-child(4) {
+            animation-delay: 0.4s;
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+        }
+
+        /* 滚动条样式 - Webkit */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #3b82f6, #10b981);
+            border-radius: 3px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+
+        /* 滚动条样式 - Firefox */
+        * {
+            scrollbar-width: thin;
+            scrollbar-color: #3b82f6 #f1f1f1;
+        }
+
+        /* 导航栏滚动效果 */
+        .navbar-scrolled {
+            background-color: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        /* 导航下拉菜单 */
+        .dropdown {
+            position: relative;
+        }
+
+        .dropdown-menu {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background: white;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            padding: 0.5rem 0;
+            margin-top: 0.5rem;
+            min-width: 200px;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(10px);
+            transition: all 0.3s ease;
+            z-index: 10;
+        }
+
+        .dropdown:hover .dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .dropdown-item {
+            display: block;
+            padding: 0.75rem 1.5rem;
+            color: #374151;
+            text-decoration: none;
+            transition: background-color 0.2s ease;
+        }
+
+        .dropdown-item:hover {
+            background-color: #f3f4f6;
+        }
+
+        /* 图标脉动效果 */
+        .icon-pulse {
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        /* 按钮点击反馈 */
+        .btn-click:active {
+            transform: scale(0.98);
+        }
+
+        /* 返回顶部按钮 */
+        .back-to-top {
+            position: fixed;
+            right: 24px;
+            bottom: 80px;
+            width: 48px;
+            height: 48px;
+            background-color: #dc2626;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 30;
+        }
+
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* 移动端诊断按钮（仅移动端显示） */
+        .mobile-float-btn {
+            position: fixed;
+            bottom: 6rem;
+            right: 1.5rem;
+            width: 3.5rem;
+            height: 3.5rem;
+            background-color: #dc2626;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
+            z-index: 40;
+        }
+
+        @media (min-width: 1025px) {
+            .mobile-float-btn {
+                display: none;
+            }
+        }
+
+        /* 减少动画选项 */
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-gradient-to-br from-gray-50 to-blue-50/30 text-gray-800">
+<!-- 顶部品牌与导航栏 -->
+<div id="header-container"></div>
+
+<main>
+    <!-- Banner板块 -->
+    <section id="aiPlus-banner" class="relative h-[80vh] min-h-[600px] overflow-hidden" aria-label="AI + 人工横幅">
+
+    </section>
+    <!-- 模块01-07: 主标题区域 -->
+    <section id="ai-empowerment" class="py-16 px-4 md:px-8 lg:px-16 bg-gradient-to-br from-blue-50 to-white">
+        <!--<div class="max-w-7xl mx-auto">
+            &lt;!&ndash; 模块02: H2主标题 &ndash;&gt;
+            <div class="text-center mb-8">
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
+                    AI + 人工,不是替代,而是赋能
+                </h2>
+
+                &lt;!&ndash; 模块03: 副标题 &ndash;&gt;
+                <p class="text-2xl md:text-3xl font-semibold text-blue-600 mb-8">
+                    出海决策的"双擎驱动"模式
+                </p>
+            </div>
+
+            &lt;!&ndash; 模块04: 开场引导文 &ndash;&gt;
+            <div class="max-w-5xl mx-auto mb-12">
+                <p class="text-lg md:text-xl text-gray-700 leading-relaxed text-center">
+                    出海这件事,单凭经验已不足以应对复杂多变的市场,而单靠AI也难以提供完整可靠的决策支持&#45;&#45;&#45;&#45;&#45;&#45;它缺乏深度的商业判断力和明确的决策责任,且输出结果高度依赖输入质量。
+                </p>
+            </div>
+
+            &lt;!&ndash; 模块05: 价值总述 &ndash;&gt;
+            <div class="bg-gradient-to-r from-blue-100 to-emerald-100 rounded-2xl p-8 md:p-12 mb-8">
+                <p class="text-2xl md:text-3xl lg:text-4xl font-bold text-center text-gray-900 leading-relaxed">
+                    真正可靠的出海决策,<br>
+                    需要同时具备 <span class="text-blue-600">数据速度</span> 与 <span
+                        class="text-emerald-600">商业判断力</span>。
+                </p>
+            </div>
+
+            &lt;!&ndash; 模块06: 顺佳方法一句话定义 &ndash;&gt;
+            <div class="text-center mb-12">
+                <p class="text-xl md:text-2xl text-gray-800 leading-relaxed">
+                    顺佳出海采用的是一套经过实战验证的 <span class="font-bold text-blue-600">「AI + 人工」协同模式</span>。
+                </p>
+            </div>
+
+            &lt;!&ndash; 模块07: 模式解释(3点式) &ndash;&gt;
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                <div class="card bg-white rounded-xl p-6 shadow-lg text-center border-t-4 border-blue-500">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-bolt text-3xl text-blue-600 icon-pulse"></i>
+                    </div>
+                    <p class="text-lg font-bold text-gray-900 mb-2">AI 解决</p>
+                    <p class="text-2xl font-bold text-blue-600">"快与全"</p>
+                </div>
+
+                <div class="card bg-white rounded-xl p-6 shadow-lg text-center border-t-4 border-emerald-500">
+                    <div class="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-user-tie text-3xl text-emerald-600 icon-pulse"></i>
+                    </div>
+                    <p class="text-lg font-bold text-gray-900 mb-2">人工解决</p>
+                    <p class="text-2xl font-bold text-emerald-600">"准与稳"</p>
+                </div>
+
+                <div class="card bg-white rounded-xl p-6 shadow-lg text-center border-t-4 border-purple-500">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-chart-line text-3xl text-purple-600 icon-pulse"></i>
+                    </div>
+                    <p class="text-lg font-bold text-gray-900 mb-2">决策从"拍脑袋"变成</p>
+                    <p class="text-xl font-bold text-purple-600">"有依据、可落地、可复盘"</p>
+                </div>
+            </div>
+        </div>-->
+    </section>
+
+    <!-- 分区2: 对比区 -->
+    <section class="py-16 px-4 md:px-8 lg:px-16 bg-white">
+        <div id="aiPlus-contract" class="max-w-7xl mx-auto"></div>
+    </section>
+
+    <!-- 分区3: AI角色说明 -->
+    <section class="py-16 px-4 md:px-8 lg:px-16 bg-gradient-to-br from-blue-50 to-white">
+        <div id="aiPlus-aiRoleDesc" class="max-w-7xl mx-auto">
+        </div>
+    </section>
+
+    <!-- 分区4: 人工角色说明 -->
+    <section class="py-16 px-4 md:px-8 lg:px-16 bg-white">
+        <div id="aiPlus-manualRoleDesc" class="max-w-7xl mx-auto"></div>
+    </section>
+
+    <!-- 分区5: AIC-GO联动区 -->
+    <section class="py-16 px-4 md:px-8 lg:px-16 bg-gradient-to-br from-purple-50 to-blue-50">
+        <div id="aiPlus-linkage" class="max-w-7xl mx-auto">
+        </div>
+    </section>
+
+    <!-- 分区6: 客户价值区 -->
+    <section class="py-16 px-4 md:px-8 lg:px-16 bg-white">
+        <div id="aiPlus-customerValue" class="max-w-7xl mx-auto">
+        </div>
+    </section>
+
+    <!-- 分区7: 责任与信任声明 -->
+    <section class="py-16 px-4 md:px-8 lg:px-16 bg-gradient-to-br from-gray-900 to-gray-800 text-white">
+        <div id="aiPlus-duty" class="max-w-5xl mx-auto"></div>
+    </section>
+
+</main>
+
+<!-- 页脚 - 已按规范修正信息 -->
+<div id="footer-container"></div>
+
+<!-- 功能组件：返回顶部按钮 -->
+<button id="back-to-top" class="back-to-top" aria-label="返回顶部">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- 功能组件：移动端浮动CTA（仅移动端显示） -->
+<a href="/frontend/public#diagnosis-form" class="mobile-float-btn lg:hidden" aria-label="立即预约诊断">
+    <i class="fas fa-clipboard-check text-xl"></i>
+</a>
+
+<script>
+    (function () {
+        'use strict';
+
+        function fetchProtectedApi() {
+            const token = getGlobalToken();
+            // 使用获取到的令牌来请求受保护的API
+            fetch(`${GLOBAL_CONFIG.apiUrl}/api/ai?populate[duty][populate]=*&populate[customerValue][populate]=*&populate[linkage][populate]=*&populate[manualRoleDesc][populate]=*&populate[aido][populate]=*&populate[contract][populate]=*&populate[banner][populate]=*&populate[mainTitle][populate]=*`, {
+                headers: {
+                    'Authorization': `bearer ${token}`
+                }
+            })
+                .then(response => response.json())
+                .then(data => {
+                    const resData = data.data;
+                    renderBanner(resData['banner']);
+                    renderMainTitle(resData['mainTitle']);
+                    renderContract(resData['contract']);
+                    renderAIROleDesc(resData['aido']);
+                    renderManualRoleDesc(resData['manualRoleDesc']);
+                    renderLinkage(resData['linkage']);
+                    renderCustomerValue(resData['customerValue']);
+                    renderDuty(resData['duty']);
+                })
+                .catch(error => {
+                    console.error('请求失败:', error);
+                });
+        }
+
+        fetchProtectedApi()
+
+        function renderBanner(data) {
+            const container = document.getElementById('aiPlus-banner');
+            if (!container) return;
+            const imgUrl = GLOBAL_CONFIG.apiUrl + data.bg.url;
+            if (data) {
+                const card = `<img
+                src="${imgUrl}"
+                alt="AI与人工协同"
+                class="absolute inset-0 w-full h-full object-cover"
+                loading="eager">
+
+        <!-- 遮罩层 -->
+        <div class="absolute inset-0 bg-black/40"></div>
+
+        <!-- 内容 -->
+        <div class="relative h-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-center items-center text-center text-white">
+            <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 leading-tight"
+                style="animation: fadeInUp 0.8s ease-out">
+                ${data.title}
+            </h2>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl" style="animation: fadeInUp 0.8s ease-out 0.2s backwards">
+                ${data.subTitle}
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4" style="animation: fadeInUp 0.8s ease-out 0.4s backwards">
+                <a href="#ai-empowerment"
+                   class="btn-click px-8 py-3 bg-red-600 hover:bg-red-700 text-white font-semibold rounded-xl transition-all shadow-lg hover:shadow-xl">
+                    ${data.mainBtn.label}
+                </a>
+                <a href="/frontend/public#diagnosis-form"
+                   class="btn-click px-8 py-3 bg-white/20 backdrop-blur-sm hover:bg-white/30 text-white font-semibold rounded-xl transition-all border border-white/40">
+                    ${data.minorBtn.label}
+                </a>
+            </div>
+        </div>`
+                container.innerHTML += card
+            }
+        }
+
+        function renderMainTitle(data) {
+            const container = document.getElementById('ai-empowerment');
+            const card = `<div class="max-w-7xl mx-auto">
+            <!-- 模块02: H2主标题 -->
+            <div class="text-center mb-8">
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
+                    ${data.title}
+                </h2>
+
+                <!-- 模块03: 副标题 -->
+                <p class="text-2xl md:text-3xl font-semibold text-blue-600 mb-8">
+                    ${data.subTitle}
+                </p>
+            </div>
+
+            <!-- 模块04: 开场引导文 -->
+            <div class="max-w-5xl mx-auto mb-12">
+                <p class="text-lg md:text-xl text-gray-700 leading-relaxed text-center">
+                    出海这件事,单凭经验已不足以应对复杂多变的市场,而单靠AI也难以提供完整可靠的决策支持------它缺乏深度的商业判断力和明确的决策责任,且输出结果高度依赖输入质量。
+                </p>
+            </div>
+
+            <!-- 模块05: 价值总述 -->
+            <div class="bg-gradient-to-r from-blue-100 to-emerald-100 rounded-2xl p-8 md:p-12 mb-8">
+                <p class="text-2xl md:text-3xl lg:text-4xl font-bold text-center text-gray-900 leading-relaxed">
+                    ${data.value}
+                </p>
+            </div>
+
+            <!-- 模块06: 顺佳方法一句话定义 -->
+            <div class="text-center mb-12">
+                <p class="text-xl md:text-2xl text-gray-800 leading-relaxed">
+                    ${data.definition}
+                </p>
+            </div>
+
+            <!-- 模块07: 模式解释(3点式) -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                <div class="card bg-white rounded-xl p-6 shadow-lg text-center border-t-4 border-blue-500">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-bolt text-3xl text-blue-600 icon-pulse"></i>
+                    </div>
+                    <p class="text-lg font-bold text-gray-900 mb-2">${data.modelList[0].request}</p>
+                    <p class="text-2xl font-bold text-blue-600">${data.modelList[0].answer}</p>
+                </div>
+
+                <div class="card bg-white rounded-xl p-6 shadow-lg text-center border-t-4 border-emerald-500">
+                    <div class="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-user-tie text-3xl text-emerald-600 icon-pulse"></i>
+                    </div>
+                    <p class="text-lg font-bold text-gray-900 mb-2">${data.modelList[1].request}</p>
+                    <p class="text-2xl font-bold text-emerald-600">${data.modelList[1].answer}</p>
+                </div>
+
+                <div class="card bg-white rounded-xl p-6 shadow-lg text-center border-t-4 border-purple-500">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-chart-line text-3xl text-purple-600 icon-pulse"></i>
+                    </div>
+                    <p class="text-lg font-bold text-gray-900 mb-2">${data.modelList[2].request}</p>
+                    <p class="text-xl font-bold text-purple-600">${data.modelList[2].answer}</p>
+                </div>
+            </div>
+        </div>`
+            container.innerHTML += card;
+        }
+
+        function renderContract(data) {
+            const container = document.getElementById('aiPlus-contract');
+            const card = `<div class="text-center mb-12">
+                <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    ${data.title}
+                </h3>
+            </div>
+
+            <!-- 模块09-11: 对比卡片 -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <!-- 对比卡片1: 传统咨询公司 -->
+                <div class="compare-card bg-gray-50 rounded-2xl p-8 shadow-lg border border-gray-200">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center">
+                            <i class="fas fa-briefcase text-xl text-gray-600"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-700">data.card[0].title</h4>
+                    </div>
+                    <ul class="space-y-3">
+                        ${data.card[0].keyPoints.map(item => `<li class="flex items-start gap-3 text-gray-600">
+                            <i class="fas fa-minus text-gray-400 mt-1"></i>
+                            <span>${item}</span>
+                        </li>`).join('')}
+                    </ul>
+                </div>
+
+                <!-- 对比卡片2: 纯AI工具或平台 -->
+                <div class="compare-card bg-gray-50 rounded-2xl p-8 shadow-lg border border-gray-200">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center">
+                            <i class="fas fa-robot text-xl text-gray-600"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-700">data.card[1].title</h4>
+                    </div>
+                    <ul class="space-y-3">
+                    ${data.card[1].keyPoints.map(item => `<li class="flex items-start gap-3 text-gray-600">
+                            <i class="fas fa-minus text-gray-400 mt-1"></i>
+                            <span>${item}</span>
+                        </li>`).join('')}
+                    </ul>
+                </div>
+
+                <!-- 对比卡片3: 顺佳出海(高亮) -->
+                <div class="compare-card highlight-card rounded-2xl p-8 shadow-lg">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center">
+                            <i class="fas fa-star text-xl text-blue-600"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white">data.card[2].title</h4>
+                    </div>
+                    <ul class="space-y-3">
+                        ${data.card[2].keyPoints.map(item => ` <li class="flex items-start gap-3 text-white">
+                            <i class="fas fa-check-circle mt-1"></i>
+                            <span>${item}</span>
+                        </li>`).join('')}
+                    </ul>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 模块12: 区分性总结句 -->
+            <div class="bg-gradient-to-r from-blue-50 to-emerald-50 rounded-2xl p-8 text-center">
+                <p class="text-2xl md:text-3xl font-bold text-gray-900 leading-relaxed">
+                   ${data.summary}
+                </p>
+            </div>`
+            container.innerHTML += card;
+        }
+
+        function renderAIROleDesc(data) {
+            const container = document.getElementById('aiPlus-aiRoleDesc');
+            const card = `<div class="text-center mb-4">
+                <h3 class="text-3xl md:text-4xl font-bold text-gray-900">
+                    ${data.title}
+                </h3>
+            </div>
+
+            <!-- 模块14: 分区副标题 -->
+            <div class="text-center mb-12">
+                <p class="text-lg md:text-xl text-gray-600">
+                    ${data.subTitle}
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- 左侧: AI能力图示 -->
+                <div class="flex items-center justify-center">
+                    <div class="w-64 h-64 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full flex items-center justify-center shadow-2xl">
+                        <i class="fas fa-brain text-9xl text-white"></i>
+                    </div>
+                </div>
+
+                <!-- 右侧: 能力列表 -->
+                <div>
+                    <!-- 模块15: AI能力列表 -->
+                    <div class="space-y-6 mb-8">
+                        <div class="card bg-white rounded-xl p-6 shadow-lg flex items-start gap-4">
+                            <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-globe text-xl text-blue-600"></i>
+                            </div>
+                            <div>
+                                <p class="text-lg font-semibold text-gray-900">${data.abilityList[0]}</p>
+                            </div>
+                        </div>
+
+                        <div class="card bg-white rounded-xl p-6 shadow-lg flex items-start gap-4">
+                            <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-balance-scale text-xl text-blue-600"></i>
+                            </div>
+                            <div>
+                                <p class="text-lg font-semibold text-gray-900">${data.abilityList[1]}</p>
+                            </div>
+                        </div>
+
+                        <div class="card bg-white rounded-xl p-6 shadow-lg flex items-start gap-4">
+                            <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-chart-bar text-xl text-blue-600"></i>
+                            </div>
+                            <div>
+                                <p class="text-lg font-semibold text-gray-900">${data.abilityList[2]}</p>
+                            </div>
+                        </div>
+
+                        <div class="card bg-white rounded-xl p-6 shadow-lg flex items-start gap-4">
+                            <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-route text-xl text-blue-600"></i>
+                            </div>
+                            <div>
+                                <p class="text-lg font-semibold text-gray-900">${data.abilityList[3]}</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 模块16: AI价值量化句 -->
+                    <div class="bg-blue-600 rounded-xl p-6 mb-6 shadow-lg">
+                        <p class="text-xl md:text-2xl font-bold text-white text-center">
+                            ${data.valueQuantification}
+                        </p>
+                    </div>
+
+                    <!-- 模块17: 结果导向补充说明 -->
+                    <div class="bg-blue-50 rounded-xl p-6">
+                        <p class="text-lg text-gray-800 text-center leading-relaxed">
+                            ${data.result}
+                        </p>
+                    </div>
+                </div>
+            </div>`
+            container.innerHTML += card;
+        }
+
+        function renderManualRoleDesc(data) {
+            const container = document.getElementById('aiPlus-manualRoleDesc');
+            const card = `<div class="text-center mb-4">
+                <h3 class="text-3xl md:text-4xl font-bold text-gray-900">
+                    ${data.title}
+                </h3>
+            </div>
+
+            <!-- 模块19: 分区副标题 -->
+            <div class="text-center mb-12">
+                <p class="text-lg md:text-xl text-gray-600">
+                    ${data.subTitle}
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- 左侧: 能力列表 -->
+                <div>
+                    <!-- 模块20: 人工核心动作 -->
+                    <div class="space-y-6 mb-8">
+                        <div class="card bg-white rounded-xl p-6 shadow-lg flex items-start gap-4 border-l-4 border-emerald-600">
+                            <div class="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-check-double text-xl text-emerald-600"></i>
+                            </div>
+                            <div>
+                                <p class="text-lg font-semibold text-gray-900">${data.actions[0]}</p>
+                            </div>
+                        </div>
+
+                        <div class="card bg-white rounded-xl p-6 shadow-lg flex items-start gap-4 border-l-4 border-emerald-600">
+                            <div class="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-shield-alt text-xl text-emerald-600"></i>
+                            </div>
+                            <div>
+                                <p class="text-lg font-semibold text-gray-900">${data.actions[1]}</p>
+                            </div>
+                        </div>
+
+                        <div class="card bg-white rounded-xl p-6 shadow-lg flex items-start gap-4 border-l-4 border-emerald-600">
+                            <div class="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-edit text-xl text-emerald-600"></i>
+                            </div>
+                            <div>
+                                <p class="text-lg font-semibold text-gray-900">${data.actions[2]}</p>
+                            </div>
+                        </div>
+
+                        <div class="card bg-white rounded-xl p-6 shadow-lg flex items-start gap-4 border-l-4 border-emerald-600">
+                            <div class="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-tasks text-xl text-emerald-600"></i>
+                            </div>
+                            <div>
+                                <p class="text-lg font-semibold text-gray-900">${data.actions[3]}</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 模块22: 差异化说明 -->
+                    <div class="bg-emerald-50 rounded-xl p-6">
+                        <p class="text-base text-emerald-900 text-center">
+                            ${data.difference}
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 右侧: 人工图示 -->
+                <div class="flex items-center justify-center">
+                    <div class="w-64 h-64 bg-gradient-to-br from-emerald-500 to-emerald-600 rounded-full flex items-center justify-center shadow-2xl">
+                        <i class="fas fa-user-shield text-9xl text-white"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 模块21: 金句型强调 -->
+            <div class="mt-16 bg-gradient-to-r from-emerald-600 to-blue-600 rounded-2xl p-8 md:p-12 shadow-2xl">
+                <p class="text-2xl md:text-3xl lg:text-4xl font-bold text-white text-center leading-relaxed">
+                    ${data.emphase}
+                </p>
+            </div>`
+            container.innerHTML += card;
+        }
+
+        function renderLinkage(data) {
+            const container = document.getElementById('aiPlus-linkage');
+            const card = `<div class="text-center mb-12">
+                <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-8">
+                    ${data.title}
+                </h3>
+
+                <!-- 模块24: 模型名称 -->
+                <div class="inline-block bg-gradient-to-r from-purple-600 to-blue-600 rounded-2xl px-8 py-6 mb-6 shadow-2xl">
+                    <p class="text-3xl md:text-4xl lg:text-5xl font-bold text-white">
+                        ${data.modelName}
+                    </p>
+                </div>
+
+                <!-- 模块25: 模型说明一句话 -->
+                <p class="text-xl md:text-2xl text-gray-700 mt-6">
+                    ${data.modelDesc}
+                </p>
+            </div>
+
+            <!-- 可视化展示AI+人工协同 -->
+            <div class="flex flex-col md:flex-row items-center justify-center gap-8 mt-12">
+                <div class="bg-blue-600 text-white rounded-2xl p-8 shadow-xl flex-1 max-w-sm">
+                    <div class="text-center">
+                        <i class="fas fa-brain text-6xl mb-4"></i>
+                        <p class="text-2xl font-bold">AI 能力</p>
+                        <p class="text-sm mt-2 opacity-90">数据洞察引擎</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-center">
+                    <i class="fas fa-plus text-4xl text-purple-600"></i>
+                </div>
+
+                <div class="bg-emerald-600 text-white rounded-2xl p-8 shadow-xl flex-1 max-w-sm">
+                    <div class="text-center">
+                        <i class="fas fa-user-tie text-6xl mb-4"></i>
+                        <p class="text-2xl font-bold">人工经验</p>
+                        <p class="text-sm mt-2 opacity-90">专业判断系统</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-center">
+                    <i class="fas fa-arrow-right text-4xl text-purple-600"></i>
+                </div>
+
+                <div class="bg-gradient-to-br from-purple-600 to-blue-600 text-white rounded-2xl p-8 shadow-2xl flex-1 max-w-sm">
+                    <div class="text-center">
+                        <i class="fas fa-rocket text-6xl mb-4"></i>
+                        <p class="text-2xl font-bold">AIC-GO™</p>
+                        <p class="text-sm mt-2 opacity-90">出海决策引擎</p>
+                    </div>
+                </div>
+            </div>`
+            container.innerHTML += card;
+        }
+
+        function renderCustomerValue(data) {
+            const container = document.getElementById('aiPlus-customerValue');
+            const card = `<div class="text-center mb-12">
+                <h3 class="text-3xl md:text-4xl font-bold text-gray-900">
+                    ${data.title}
+                </h3>
+            </div>
+
+            <!-- 模块27-30: 价值卡片 -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- 价值卡片1 -->
+                <div class="value-card bg-gradient-to-br from-blue-50 to-white rounded-2xl p-8 shadow-lg border-t-4 border-blue-600 text-center">
+                    <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-tachometer-alt text-3xl text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-blue-600 mb-3">${data.cardList[0].request}</h4>
+                    <p class="text-gray-700">${data.cardList[0].answer}</p>
+                </div>
+
+                <!-- 价值卡片2 -->
+                <div class="value-card bg-gradient-to-br from-emerald-50 to-white rounded-2xl p-8 shadow-lg border-t-4 border-emerald-600 text-center">
+                    <div class="w-16 h-16 bg-emerald-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-dollar-sign text-3xl text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-emerald-600 mb-3">${data.cardList[1].request}</h4>
+                    <p class="text-gray-700">${data.cardList[1].answer}</p>
+                </div>
+
+                <!-- 价值卡片3 -->
+                <div class="value-card bg-gradient-to-br from-amber-50 to-white rounded-2xl p-8 shadow-lg border-t-4 border-amber-600 text-center">
+                    <div class="w-16 h-16 bg-amber-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-shield-alt text-3xl text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-amber-600 mb-3">${data.cardList[2].request}</h4>
+                    <p class="text-gray-700">${data.cardList[2].answer}</p>
+                </div>
+
+                <!-- 价值卡片4 -->
+                <div class="value-card bg-gradient-to-br from-purple-50 to-white rounded-2xl p-8 shadow-lg border-t-4 border-purple-600 text-center">
+                    <div class="w-16 h-16 bg-purple-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-check-circle text-3xl text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-purple-600 mb-3">${data.cardList[3].request}</h4>
+                    <p class="text-gray-700">${data.cardList[3].answer}</p>
+                </div>
+            </div>`
+            container.innerHTML += card;
+        }
+
+        function renderDuty(data) {
+            const container = document.getElementById('aiPlus-duty');
+            const card = `<div class="text-center mb-8">
+                <h3 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-8">
+                    ${data.emphaseTitle}
+                </h3>
+            </div>
+
+            <!-- 模块32: 补充说明行 -->
+            <div class="text-center mb-12">
+                <p class="text-xl md:text-2xl text-gray-300">
+                    ${data.additionNote}
+                </p>
+            </div>
+
+            <!-- 模块33: 收尾金句 -->
+            <div class="bg-gradient-to-r from-red-600 to-emerald-600 rounded-2xl p-8 md:p-12 shadow-2xl">
+                <p class="text-2xl md:text-3xl lg:text-4xl font-bold text-white text-center leading-relaxed">
+                    ${data.tailText}
+                </p>
+            </div>
+
+            <!-- CTA按钮 -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mt-12">
+                <a href="/frontend/public#diagnosis-form"
+                   class="btn-click w-full sm:w-auto px-8 py-4 bg-red-600 hover:bg-red-700 text-white font-bold rounded-xl transition-all shadow-lg hover:shadow-xl text-lg">
+                    ${data.btns[0].label}
+                </a>
+                <a href="/frontend/public#success-cases"
+                   class="btn-click w-full sm:w-auto px-8 py-4 border-2 border-white text-white hover:bg-white hover:text-gray-900 font-bold rounded-xl transition-all text-lg">
+                    ${data.btns[1].label}
+                </a>
+            </div>`
+            container.innerHTML += card;
+        }
+
+        // 防抖函数
+        function debounce(func, wait) {
+            let timeout;
+            return function (...args) {
+                clearTimeout(timeout);
+                timeout = setTimeout(() => func.apply(this, args), wait);
+            };
+        }
+
+        // 导航栏滚动效果
+        window.addEventListener('scroll', debounce(function () {
+            const navbar = document.getElementById('navbar');
+            const backToTop = document.getElementById('back-to-top');
+
+            if (window.scrollY > 50) {
+                navbar.classList.add('navbar-scrolled');
+            } else {
+                navbar.classList.remove('navbar-scrolled');
+            }
+
+            if (window.scrollY > 500) {
+                backToTop.classList.add('show');
+            } else {
+                backToTop.classList.remove('show');
+            }
+        }, 100));
+
+        // 返回顶部功能
+        const backToTopBtn = document.getElementById('back-to-top');
+        if (backToTopBtn) {
+            backToTopBtn.addEventListener('click', function () {
+                window.scrollTo({top: 0, behavior: 'smooth'});
+            });
+        }
+
+        // 移动端菜单切换
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', function () {
+                const isHidden = mobileMenu.classList.contains('hidden');
+                mobileMenu.classList.toggle('hidden');
+                this.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+
+                // 切换图标
+                const icon = this.querySelector('i');
+                if (isHidden) {
+                    icon.classList.remove('fa-bars');
+                    icon.classList.add('fa-times');
+                } else {
+                    icon.classList.remove('fa-times');
+                    icon.classList.add('fa-bars');
+                }
+            });
+        }
+
+        // 移动端下拉菜单展开/收起
+        const mobileDropdownBtns = document.querySelectorAll('.mobile-dropdown button');
+        mobileDropdownBtns.forEach(btn => {
+            btn.addEventListener('click', function () {
+                const menu = this.nextElementSibling;
+                const icon = this.querySelector('i');
+
+                if (menu.classList.contains('hidden')) {
+                    menu.classList.remove('hidden');
+                    this.setAttribute('aria-expanded', 'true');
+                    icon.style.transform = 'rotate(180deg)';
+                } else {
+                    menu.classList.add('hidden');
+                    this.setAttribute('aria-expanded', 'false');
+                    icon.style.transform = 'rotate(0deg)';
+                }
+            });
+        });
+
+        // 平滑滚动到锚点（带偏移量处理）
+        document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href === '#' || href === '') return;
+
+                const target = document.querySelector(href);
+                if (target) {
+                    e.preventDefault();
+                    const offsetTop = target.offsetTop - 100; // 减去导航栏高度偏移
+                    window.scrollTo({
+                        top: offsetTop,
+                        behavior: 'smooth'
+                    });
+
+                    // 关闭移动菜单(如果打开)
+                    if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                        const icon = mobileMenuBtn.querySelector('i');
+                        icon.classList.remove('fa-times');
+                        icon.classList.add('fa-bars');
+                    }
+                }
+            });
+        });
+
+        // 入场动画观察器（Intersection Observer）
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        // 观察所有卡片和标题元素
+        document.querySelectorAll('.card, .card-hover, .compare-card, .value-card, section h2, section h3').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+            observer.observe(el);
+        });
+
+        // 减少动画偏好检测
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            document.querySelectorAll('.card, .card-hover, .compare-card, .value-card').forEach(el => {
+                el.style.animation = 'none';
+                el.style.opacity = '1';
+                el.style.transform = 'none';
+            });
+        }
+    })();
+</script>
+</body>
+
+</html>

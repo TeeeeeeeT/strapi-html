@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_cooperation_model_page_processes",
+  "info": {
+    "displayName": "process"
+  },
+  "options": {},
+  "attributes": {
+    "process_title": {
+      "type": "string"
+    },
+    "process_steps": {
+      "type": "json"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,30 @@
+{
+  "kind": "collectionType",
+  "collectionName": "insight_categories",
+  "info": {
+    "singularName": "insight-category",
+    "pluralName": "insight-categories",
+    "displayName": "洞察首页-分类insightCategory"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "insight_items": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::insight-item.insight-item",
+      "mappedBy": "category"
+    },
+    "value": {
+      "type": "string"
+    },
+    "color_class": {
+      "type": "string"
+    }
+  }
+}

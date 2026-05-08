@@ -1,0 +1,40 @@
+{
+  "collectionName": "components_news_page_banners",
+  "info": {
+    "displayName": "banner"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "stat1_value": {
+      "type": "string"
+    },
+    "stat1_label": {
+      "type": "string"
+    },
+    "stat2_value": {
+      "type": "string"
+    },
+    "stat2_label": {
+      "type": "string"
+    },
+    "stat3_value": {
+      "type": "string"
+    },
+    "stat3_label": {
+      "type": "string"
+    },
+    "stat4_value": {
+      "type": "string"
+    },
+    "stat4_label": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
